@@ -2016,11 +2016,11 @@ P = {
 
 
 
-    368: dict(n="Josef Henzl", y="před 1794 – po 1840", st="doc",
-              f=["sedlák v Hluboké čp. 15", "∞ Terezie Danielová"],
+    368: dict(n="Josef Henzl", y="cca 1781 – 12. 2. 1861", st="doc",
+              f=["sedlák a půlláník v Hluboké čp. 15", "∞ Terezie Danielová", "† 12. 2. 1861 v Hluboké čp. 15 (80 let)"],
               zam="sedlák v Hluboké čp. 15", bydl="Hluboká čp. 15", puvod="Hluboká čp. 15",
-              r=["hluboka_oddani_jan_henzl_1836", "hluboka_krest_vaclav_henzl_1844"],
-              note="Přímý předek v 9. generaci (č. 368), sedlák a půlláník na gruntu čp. 15 v Hluboké, poddaný k panství Polná. Manžel Terezie roz. Danielové a otec půlláníka Jana Henzla. Doložen v oddacím zápisu syna Jana roku 1836, v úmrtním zápisu dcery Kateřiny 28. 12. 1840 i v křestním zápisu vnuka Václava roku 1844; v úmrtní matrice Hluboké 1837–1869 nenalezen."),
+              r=["hluboka_oddani_jan_henzl_1836", "hluboka_krest_vaclav_henzl_1844", "hluboka_umrti_josef_henzl_1861"],
+              note="Přímý předek v 9. generaci (č. 368), sedlák a půlláník na gruntu čp. 15 v Hluboké, poddaný k panství Polná. Manžel Terezie roz. Danielové (později podruhé ženatý s Magdalenou roz. Holubovou, která zemřela 2. 12. 1860 v čp. 15 ve věku 65 let) a otec půlláníka Jana Henzla. Zemřel 12. 2. 1861 v Hluboké čp. 15 ve věku 80 let (narozen cca 1781)."),
 
     369: dict(n="Terezie Danielová", y="před 1796 – ?", st="doc",
               f=["dcera Jana Daniela", "∞ Josef Henzl"],
@@ -2105,12 +2105,12 @@ P = {
               r=["chlum_krest_jan_podrouzek_1798", "chlum_krest_jan_podrouzek_1829", "chlum_umrti_jan_podrouzek_1851", "chlum_oddani_jan_podrouzek_1855", "chlum_krest_frantiska_podrouzkova_1854"],
               note="Přímý předek v 9. generaci (č. 380), usedlý jako sedlák a půlláník na rodovém gruntě čp. 31 v Chlumu. Narozen 14. 10. 1798 v Chlumu čp. 31 a téhož dne pokřtěn kaplanem Janem Michlíčkem jako syn sedláka Františka Podroužka (č. 760) a Magdaleny rozené Pátkové (č. 761). Manžel Anny roz. Rejnové z Kohoutova a otec půlláníka Jana Podroužka ml. (* 1829). Zemřel 2. 12. 1851 v Chlumu čp. 31 (v matrice zapsán věk 66 let, skutečný věk 53 let; tužkou připsáni sirotci Jan, Josef a Ant.)."),
 
-    381: dict(n="Anna Rejnová", y="* 12. 5. 1795 – ?", st="doc",
+    381: dict(n="Anna Rejnová", y="12. 5. 1795 – 4. 1. 1862", st="doc",
               otec=762, matka=763,
-              f=["* 12. 5. 1795 Kohoutov čp. 5 (křest 12. 5. 1795)", "dcera Františka Rejného a Kateřiny", "∞ Jan Podroužek st."],
+              f=["* 12. 5. 1795 Kohoutov čp. 5 (křest 12. 5. 1795)", "dcera Františka Rejného a Kateřiny", "∞ Jan Podroužek st.", "† 4. 1. 1862 Chlum čp. 33 (udáno 62 let, souchotiny)"],
               roz="Rejnová", bydl="Chlum čp. 31", puvod="Kohoutov čp. 5",
-              r=["kohoutov_krest_anna_rejnova_1795", "chlum_krest_jan_podrouzek_1829", "chlum_oddani_jan_podrouzek_1855", "chlum_krest_frantiska_podrouzkova_1854"],
-              note="Přímá předkyně v 9. generaci (č. 381). Narodila se 12. 5. 1795 v Kohoutově čp. 5 a téhož dne byla pokřtěna kaplanem Janem Michlíčkem jako dcera pololáníka Františka Rejného (č. 762) a Kateřiny (č. 763). Manželka půlláníka Jana Podroužka st. z Chlumu čp. 31 a matka půlláníka Jana Podroužka ml. (* 1829). Doložena v křestní matrice Kohoutova 1795, v křestním zápisu syna Jana roku 1829 i vnučky Františky roku 1854."),
+              r=["kohoutov_krest_anna_rejnova_1795", "chlum_krest_jan_podrouzek_1829", "chlum_oddani_jan_podrouzek_1855", "chlum_krest_frantiska_podrouzkova_1854", "chlum_umrti_anna_podrouzkova_1862"],
+              note="Přímá předkyně v 9. generaci (č. 381). Narodila se 12. 5. 1795 v Kohoutově čp. 5 a téhož dne byla pokřtěna kaplanem Janem Michlíčkem jako dcera pololáníka Františka Rejného (č. 762) a Kateřiny (č. 763). Manželka půlláníka Jana Podroužka st. z Chlumu čp. 31 a matka půlláníka Jana Podroužka ml. (* 1829). Zemřela jako vdova 4. 1. 1862 v Chlumu čp. 33 na souchotiny (v matrice udán věk 62 let, ve skutečnosti 66 let; pohřbena 6. 1. 1862)."),
 
     383: dict(n="Anna Bártová", y="cca 1802 – 26. 11. 1855", st="doc",
               otec=766,
