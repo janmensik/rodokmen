@@ -3301,5 +3301,54 @@
     ],
     "shrnuti": "Dne 24. 1. 1820 zemřel v Poniklé čp. 89 sedlák Jan Skalský ve věku 80 let (* cca 1740) na souchotiny; pohřbil farář František Hoffmann.",
     "odkaz": "https://aron.vychodoceskearchivy.cz/apu/95ed2014-6aa5-485d-a32e-54c74de3de84/dao/95ed2014-6aa5-485d-a32e-54c74de3de84/file/2fb3f711-7e72-4ecc-a6a4-071a41c37398"
+  },
+  {
+    "klic": "dobris_umrti_antonin_grubner_1861",
+    "nazev": "Úmrtí Antonína Grubnera (Dobříš, 1861)",
+    "druh": "Z",
+    "datum": "23. 2. 1861",
+    "obec": "Dobříš čp. 65",
+    "svazek": "ebad_5087",
+    "strana": "pag. 55, sn. 57",
+    "vyrez": "vyrezy/dobris_umrti_antonin_grubner_1861.jpg",
+    "zdroj": "zdroje/dobris_umrti_antonin_grubner_1861.jpg",
+    "osoby": [
+      74
+    ],
+    "shrnuti": "Dne 23. 2. 1861 zemřel náhle v Dobříši čp. 65 mistr krejčovský Antonín Grubner ve věku 51 let (* 28. 6. 1810) na zápal plic; pohřben 25. 2. 1861 farářem Františkem Bartuňkem.",
+    "odkaz": "https://ebadatelna.soapraha.cz/d/5087/57"
+  },
+  {
+    "klic": "dobris_umrti_barbora_grubnerova_1893",
+    "nazev": "Úmrtí Barbory Grubnerové (Dobříš, 1893)",
+    "druh": "Z",
+    "datum": "23. 11. 1893",
+    "obec": "Dobříš čp. 60",
+    "svazek": "ebad_5094",
+    "strana": "pag. 208, sn. 210",
+    "vyrez": "vyrezy/dobris_umrti_barbora_grubnerova_1893.jpg",
+    "zdroj": "zdroje/dobris_umrti_barbora_grubnerova_1893.jpg",
+    "osoby": [
+      75
+    ],
+    "shrnuti": "Dne 23. 11. 1893 zemřela v Dobříši čp. 60 Barbora Grubnerová, vdova po † krejčím Antonínu Grubnerovi, ve věku 79 let (* 6. 9. 1815) na chronickou tuberkulózu a zánět plic; pohřbena 25. 11. 1893 farářem Františkem Pavlíčkem.",
+    "odkaz": "https://ebadatelna.soapraha.cz/d/5094/210"
+  },
+  {
+    "klic": "kralupy_umrti_josef_halik_1899",
+    "nazev": "Úmrtí Josefa Halíka (Kralupy nad Vltavou / Lobeč, 1899)",
+    "druh": "Z",
+    "datum": "30. 4. 1899",
+    "obec": "Lobeč čp. 60 (Kralupy nad Vltavou)",
+    "svazek": "ebad_7214",
+    "strana": "pag. 33, sn. 35",
+    "vyrez": "vyrezy/kralupy_umrti_josef_halik_1899.jpg",
+    "zdroj": "zdroje/kralupy_umrti_josef_halik_1899.jpg",
+    "osoby": [
+      78,
+      79
+    ],
+    "shrnuti": "Dne 30. 4. 1899 zemřel v Lobči čp. 60 bývalý pokladník cukrovaru v Kralupech Josef Halík, vdovec po † Marii roz. Procházkové z Holubic (narozen 17. 5. 1832), ve věku 67 let na sešlost věkem (marasmus); pohřben 2. 5. 1899 v Kralupech (hrobka č. 2) kaplanem K. Zárubou.",
+    "odkaz": "https://ebadatelna.soapraha.cz/d/7214/35"
   }
 ]

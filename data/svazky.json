@@ -1584,5 +1584,29 @@
   "popis": "Chýnov, Debrno, Dolany nad Vltavou, Hleďsebe 1.díl, Holubice, Kozinec, Kralupy nad Vltavou, Lešany, Letky, Libčice nad Vltavou, Lobeč, Lobeček, Minice, Nelahozeves, Otvovice, Strachov",
   "snimku": 95,
   "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/8591"
+ },
+ "ebad_5087": {
+  "archiv": "SOA Praha – Sbírka matrik",
+  "portal": "eBadatelna",
+  "svazek": "Dobříš 29, Z 1854–1870",
+  "popis": "Baba, Brodec, Dobříš, Obora, Rosovice, Stará Huť, Trnová, Voznice",
+  "snimku": 239,
+  "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/5087"
+ },
+ "ebad_5094": {
+  "archiv": "SOA Praha – Sbírka matrik",
+  "portal": "eBadatelna",
+  "svazek": "Dobříš 36, Z 1871–1895",
+  "popis": "Baba, Brodec, Dobříš, Holšiny, Ježovka, Obora, Rosovice, Stará Huť, Svatá Anna, Sychrov, Trnová, Voznice",
+  "snimku": 241,
+  "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/5094"
+ },
+ "ebad_7214": {
+  "archiv": "SOA Praha – Sbírka matrik",
+  "portal": "eBadatelna",
+  "svazek": "Kralupy nad Vltavou 06, Z 1895–1905, Zi 1895–1905",
+  "popis": "Kralupy nad Vltavou, Lobeč",
+  "snimku": 129,
+  "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/7214"
  }
 }
