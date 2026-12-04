@@ -3221,5 +3221,85 @@
     ],
     "shrnuti": "Dne 2. 5. 1795 zemřel v Minicích čp. 14 řezník František Štěpánek ve věku 64 let (* cca 1731) na souchotiny; pohřben 5. 5. 1795 farářem Františkem Patermannem.",
     "odkaz": "https://ebadatelna.soapraha.cz/d/8591/28"
+  },
+  {
+    "klic": "minice_umrti_matej_sara_1809",
+    "nazev": "Úmrtí Matěje Šáry (1809)",
+    "druh": "Z",
+    "datum": "10. 4. 1809",
+    "obec": "Holubice čp. 5",
+    "svazek": "ebad_8564",
+    "strana": "pag. 10, sn. 80",
+    "vyrez": "vyrezy/minice_umrti_matej_sara_1809.jpg",
+    "zdroj": "zdroje/minice_umrti_matej_sara_1809.jpg",
+    "osoby": [
+      636
+    ],
+    "shrnuti": "Dne 10. 4. 1809 zemřel v Holubicích čp. 5 výměnkář Matěj Šára ve věku 70 let (* 1738) na souchotiny; pohřben 12. 4. 1809 kaplanem Janem Fikeisem.",
+    "odkaz": "https://ebadatelna.soapraha.cz/d/8564/80"
+  },
+  {
+    "klic": "minice_umrti_eleonora_stepankova_1801",
+    "nazev": "Úmrtí Eleonory Štěpánkové (1801)",
+    "druh": "Z",
+    "datum": "15. 1. 1801",
+    "obec": "Minice čp. 14",
+    "svazek": "ebad_8584",
+    "strana": "pag. 1, sn. 64",
+    "vyrez": "vyrezy/minice_umrti_eleonora_stepankova_1801.jpg",
+    "zdroj": "zdroje/minice_umrti_eleonora_stepankova_1801.jpg",
+    "osoby": [
+      639
+    ],
+    "shrnuti": "Dne 15. 1. 1801 zemřela v Minicích čp. 14 Eleonora, vdova po † šenkýři Františkovi Štěpánkovi, ve věku 66 let (* cca 1735); pohřbena 17. 1. 1801 farářem Františkem Patermannem.",
+    "odkaz": "https://ebadatelna.soapraha.cz/d/8584/64"
+  },
+  {
+    "klic": "ponikla_umrti_jan_tomicek_1813",
+    "nazev": "Úmrtí Jana Tomíčka (Poniklá, 1813)",
+    "druh": "Z",
+    "datum": "16. 5. 1813",
+    "obec": "Poniklá čp. 91",
+    "svazek": "95ed2014",
+    "strana": "pag. 193, sn. 101",
+    "vyrez": "vyrezy/ponikla_umrti_jan_tomicek_1813.jpg",
+    "zdroj": "zdroje/ponikla_umrti_jan_tomicek_1813.jpg",
+    "osoby": [
+      608
+    ],
+    "shrnuti": "Dne 16. 5. 1813 zemřel v Poniklé čp. 91 vejměník Jan Tomíček ve věku 83 let (* cca 1730) na souchotiny; pohřbil farář František Hoffmann.",
+    "odkaz": "https://aron.vychodoceskearchivy.cz/apu/95ed2014-6aa5-485d-a32e-54c74de3de84/dao/95ed2014-6aa5-485d-a32e-54c74de3de84/file/03afe2b0-1aec-4112-a62f-ce724d5a0a82"
+  },
+  {
+    "klic": "ponikla_umrti_ignac_nosek_1816",
+    "nazev": "Úmrtí Ignáce Noska (Poniklá, 1816)",
+    "druh": "Z",
+    "datum": "12. 5. 1816",
+    "obec": "Poniklá čp. 28",
+    "svazek": "95ed2014",
+    "strana": "pag. 200, sn. 105",
+    "vyrez": "vyrezy/ponikla_umrti_ignac_nosek_1816.jpg",
+    "zdroj": "zdroje/ponikla_umrti_ignac_nosek_1816.jpg",
+    "osoby": [
+      614
+    ],
+    "shrnuti": "Dne 12. 5. 1816 zemřel v Poniklé čp. 28 sedlák Ignác Nosek ve věku 68 let (* cca 1748); zaopatřil kaplan M. Synáček, pohřbil farář František Hoffmann.",
+    "odkaz": "https://aron.vychodoceskearchivy.cz/apu/95ed2014-6aa5-485d-a32e-54c74de3de84/dao/95ed2014-6aa5-485d-a32e-54c74de3de84/file/0422d870-d1fc-468c-9b67-faf18aa7522e"
+  },
+  {
+    "klic": "ponikla_umrti_jan_skalsky_1820",
+    "nazev": "Úmrtí Jana Skalského (Poniklá, 1820)",
+    "druh": "Z",
+    "datum": "24. 1. 1820",
+    "obec": "Poniklá čp. 89",
+    "svazek": "95ed2014",
+    "strana": "pag. 214, sn. 112",
+    "vyrez": "vyrezy/ponikla_umrti_jan_skalsky_1820.jpg",
+    "zdroj": "zdroje/ponikla_umrti_jan_skalsky_1820.jpg",
+    "osoby": [
+      612
+    ],
+    "shrnuti": "Dne 24. 1. 1820 zemřel v Poniklé čp. 89 sedlák Jan Skalský ve věku 80 let (* cca 1740) na souchotiny; pohřbil farář František Hoffmann.",
+    "odkaz": "https://aron.vychodoceskearchivy.cz/apu/95ed2014-6aa5-485d-a32e-54c74de3de84/dao/95ed2014-6aa5-485d-a32e-54c74de3de84/file/2fb3f711-7e72-4ecc-a6a4-071a41c37398"
   }
 ]
