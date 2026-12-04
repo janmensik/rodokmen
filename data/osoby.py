@@ -1580,11 +1580,12 @@ P = {
               r=["vysehorovice_krest_vaclav_hromada_1793", "vysehorovice_krest_vaclav_hromada_1832", "vysehorovice_umrti_magdalena_hromadova_1833"],
               note="Dcera Matěje Burianka z Chýště čp. 10 na panství Chlumec nad Cidlinou. Manželka rychtáře a gruntovníka Matěje Hromady z Vyšehořovic čp. 22. Zemřela 11. 10. 1833 ve Vyšehořovicích čp. 22 jako manželka výměnkáře Matěje Hromady ve věku 75 let na souchotiny (pohřbena 13. 10. 1833)."),
 
-    490: dict(n="Jan Jirkovský", y="* cca 1759 – † 5. 10. 1839", st="doc",
-              f=["* cca 1759", "× Alžběta Špačková", "† 5. 10. 1839 Vyšehořovice čp. 25 (80 let)"],
+    490: dict(n="Jan Jirkovský", y="~ 16. 5. 1750 – † 5. 10. 1839", st="doc",
+              otec=980, matka=981,
+              f=["~ 16. 5. 1750 Vyšehořovice (pokřtěn v Kounicích)", "syn Jiříka Jirkovského a Alžběty", "× Alžběta Špačková", "† 5. 10. 1839 Vyšehořovice čp. 25 (udáno 80 let, ve skutečnosti 89 let)"],
               zam="výminkář ve Vyšehořovicích čp. 25", puvod="Vyšehořovice", bydl="Vyšehořovice čp. 25",
-              r=["vysehorovice_oddani_vaclav_hromada_1817", "vysehorovice_krest_vaclav_hromada_1832", "vysehorovice_umrti_jan_jirkovsky_1839"],
-              note="Hospodář a výminkář ve Vyšehořovicích čp. 25 na kounickém panství, otec Alžběty Hromadové roz. Jirkovské (* cca 1799). Zemřel 5. 10. 1839 ve Vyšehořovicích čp. 25 ve věku 80 let (* cca 1759)."),
+              r=["bristvi_krest_jan_jirkovsky_1750", "vysehorovice_oddani_vaclav_hromada_1817", "vysehorovice_krest_vaclav_hromada_1832", "vysehorovice_umrti_jan_jirkovsky_1839"],
+              note="Hospodář a výminkář ve Vyšehořovicích čp. 25 na kounickém panství, pokřtěn 16. 5. 1750 jako Jan Nepomucký, syn Jiříka Jirkovského a Alžběty z Vyšehořovic; otec Alžběty Hromadové roz. Jirkovské (* cca 1799). Zemřel 5. 10. 1839 ve Vyšehořovicích čp. 25 (udán věk 80 let, ve skutečnosti 89 let)."),
 
     491: dict(n="Alžběta Jirkovská", y="", st="doc",
               f=["× Jan Jirkovský"],
@@ -2509,6 +2510,18 @@ P = {
               bydl="Vyšehořovice", puvod="Vyšehořovice",
               r=["vysehorovice_krest_matej_hromada_1763"],
               note="Přímá předkyně v 10. generaci (č. 977), manželka sedláka Václava Hromady z Vyšehořovic a matka rychtáře Matěje Hromady (* 9. 3. 1763, č. 488)."),
+
+    980: dict(n="Jiřík Jirkovský", y="", st="doc",
+              f=["z Vyšehořovic", "× Alžběta"],
+              bydl="Vyšehořovice", puvod="Vyšehořovice",
+              r=["bristvi_krest_jan_jirkovsky_1750"],
+              note="Přímý předek v 10. generaci (č. 980), otec Jana Nepomuckého Jirkovského (~ 16. 5. 1750), manžel Alžběty z Vyšehořovic."),
+
+    981: dict(n="Alžběta Jirkovská", y="", st="doc",
+              f=["× Jiřík Jirkovský"],
+              bydl="Vyšehořovice", puvod="Vyšehořovice",
+              r=["bristvi_krest_jan_jirkovsky_1750"],
+              note="Přímá předkyně v 10. generaci (č. 981), manželka Jiříka Jirkovského z Vyšehořovic, matka Jana Nepomuckého Jirkovského (~ 16. 5. 1750)."),
 
     1022: dict(n="Jan Černý", y="", st="doc",
                f=["baráčník ze Zbraně čp. 10", "otec Magdaleny Daníčkové roz. Černé (* cca 1787)"],
