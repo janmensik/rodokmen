@@ -1560,5 +1560,29 @@
   "popis": "Bříství, Chudomel, Horká, Kounice, Kozovazy, Mochov, Obora, Sedlčánky, Starý Vestec, Týnice, Vykáň, Vyšehořovice",
   "snimku": 214,
   "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/4296"
+ },
+ "ebad_5351": {
+  "archiv": "SOA Praha – Sbírka matrik",
+  "portal": "eBadatelna",
+  "svazek": "Dřevčice 05, Z 1784–1838",
+  "popis": "Dřevčice, Jenštejn, Popovice",
+  "snimku": 146,
+  "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/5351"
+ },
+ "ebad_11323": {
+  "archiv": "SOA Praha – Sbírka matrik",
+  "portal": "eBadatelna",
+  "svazek": "Tursko 01, N 1665–1770, O 1665–1770, Z 1680–1770",
+  "popis": "Chýnov, Debrno, Dolánky, Dolany nad Vltavou, Kozinec, Kralupy nad Vltavou, Letky, Libčice nad Vltavou, Minice, Otvovice, Tursko",
+  "snimku": 208,
+  "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/11323"
+ },
+ "ebad_8591": {
+  "archiv": "SOA Praha – Sbírka matrik",
+  "portal": "eBadatelna",
+  "svazek": "Minice 17, Z 1778–1806, Zi 1778–1806",
+  "popis": "Chýnov, Debrno, Dolany nad Vltavou, Hleďsebe 1.díl, Holubice, Kozinec, Kralupy nad Vltavou, Lešany, Letky, Libčice nad Vltavou, Lobeč, Lobeček, Minice, Nelahozeves, Otvovice, Strachov",
+  "snimku": 95,
+  "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/8591"
  }
 }

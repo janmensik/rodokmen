@@ -3153,5 +3153,73 @@
     ],
     "shrnuti": "Dne 16. 5. 1750 byl v kounickém komendírovaném kostele sv. Jakuba Většího pokřtěn Jan Nepomucký, syn Jiříka Jirkovského z Vyšehořovic a jeho manželky Alžběty; levans Jan Podhajský sladký z Mochova.",
     "odkaz": "https://ebadatelna.soapraha.cz/d/4296/36"
+  },
+  {
+    "klic": "drevcice_umrti_anna_zarubova_1833",
+    "nazev": "Úmrtí Anny Zárubové (1833)",
+    "druh": "Z",
+    "datum": "21. 8. 1833",
+    "obec": "Dřevčice čp. 10",
+    "svazek": "ebad_5351",
+    "strana": "pag. 40, sn. 42",
+    "vyrez": "vyrezy/drevcice_umrti_anna_zarubova_1833.jpg",
+    "zdroj": "zdroje/drevcice_umrti_anna_zarubova_1833.jpg",
+    "osoby": [
+      629
+    ],
+    "shrnuti": "Dne 21. 8. 1833 zemřela v Dřevčicích čp. 10 výměnkářka Anna Zárubová ve věku 72 let (ve skutečnosti 73 let, * 1760) na souchotiny a sešlost věkem; pohřbena 23. 8. 1833 lokalistou Janem Přibilou.",
+    "odkaz": "https://ebadatelna.soapraha.cz/d/5351/42"
+  },
+  {
+    "klic": "tursko_oddani_matej_sara_1758",
+    "nazev": "Sňatek Matěje Šáry a Marie Magdaleny Jelínkové (1758)",
+    "druh": "O",
+    "datum": "19. 11. 1758",
+    "obec": "Tursko",
+    "svazek": "ebad_11323",
+    "strana": "pag. 67, sn. 165",
+    "vyrez": "vyrezy/tursko_oddani_matej_sara_1758.jpg",
+    "zdroj": "zdroje/tursko_oddani_matej_sara_1758.jpg",
+    "osoby": [
+      636,
+      637,
+      1272,
+      1274
+    ],
+    "shrnuti": "Dne 19. 11. 1758 se v Tursku oženil Matěj Šára, syn Jana Šáry z Holubic, s Marií Magdalenou Jelínkovou, pozůstalou dcerou po † Václavu Jelínkovi z Turska (oba poddaní k panství nelahozevskému).",
+    "odkaz": "https://ebadatelna.soapraha.cz/d/11323/165"
+  },
+  {
+    "klic": "minice_umrti_magdalena_sarova_1785",
+    "nazev": "Úmrtí Magdaleny Šárové roz. Jelínkové (1785)",
+    "druh": "Z",
+    "datum": "28. 9. 1785",
+    "obec": "Holubice čp. 4",
+    "svazek": "ebad_8591",
+    "strana": "pag. 145, sn. 55",
+    "vyrez": "vyrezy/minice_umrti_magdalena_sarova_1785.jpg",
+    "zdroj": "zdroje/minice_umrti_magdalena_sarova_1785.jpg",
+    "osoby": [
+      637,
+      636
+    ],
+    "shrnuti": "Dne 28. 9. 1785 zemřela v Holubicích čp. 4 Magdalena, manželka sedláka Matěje Šáry, ve věku 49 let (* cca 1736); pohřbena 30. 9. 1785 farářem Františkem Patermannem.",
+    "odkaz": "https://ebadatelna.soapraha.cz/d/8591/55"
+  },
+  {
+    "klic": "minice_umrti_frantisek_stepanek_1795",
+    "nazev": "Úmrtí Františka Štěpánka (1795)",
+    "druh": "Z",
+    "datum": "2. 5. 1795",
+    "obec": "Minice čp. 14",
+    "svazek": "ebad_8591",
+    "strana": "pag. 47, sn. 28",
+    "vyrez": "vyrezy/minice_umrti_frantisek_stepanek_1795.jpg",
+    "zdroj": "zdroje/minice_umrti_frantisek_stepanek_1795.jpg",
+    "osoby": [
+      638
+    ],
+    "shrnuti": "Dne 2. 5. 1795 zemřel v Minicích čp. 14 řezník František Štěpánek ve věku 64 let (* cca 1731) na souchotiny; pohřben 5. 5. 1795 farářem Františkem Patermannem.",
+    "odkaz": "https://ebadatelna.soapraha.cz/d/8591/28"
   }
 ]
