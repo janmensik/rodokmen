@@ -3398,5 +3398,44 @@
     ],
     "shrnuti": "Dne 12. 4. 1786 zemřel v Dobříši čp. 53 Karel Klouda (Klauda) ve věku 76 let (* cca 1710) na hlavničku; zaopatřen a pohřben farářem Václavem Hürdtlem.",
     "odkaz": "https://ebadatelna.soapraha.cz/d/5081/5"
+  },
+  {
+    "klic": "zleby_krest_josef_jarolim_1812",
+    "nazev": "Křest Josefa Jarolíma (1812)",
+    "druh": "N",
+    "datum": "22. 7. 1812",
+    "obec": "Žleby čp. 13",
+    "svazek": "ebad_10111",
+    "strana": "pag. 29, sn. 17",
+    "vyrez": "vyrezy/zleby_krest_josef_jarolim_1812.jpg",
+    "zdroj": "zdroje/zleby_krest_josef_jarolim_1812.jpg",
+    "osoby": [
+      170,
+      340,
+      341
+    ],
+    "shrnuti": "Dne 22. 7. 1812 se ve Žlebech čp. 13 narodil a 23. 7. 1812 byl pokřtěn Josef Jarolím, manželský syn ševcovského mistra Josefa Jarolíma a Alžběty, dcery řezníka Pavla Režného a Anny.",
+    "odkaz": "https://ebadatelna.soapraha.cz/d/10111/17"
+  },
+  {
+    "klic": "zleby_oddani_josef_jarolim_1836",
+    "nazev": "Sňatek Josefa Jarolíma a Kateřiny Táborské (1836)",
+    "druh": "O",
+    "datum": "8. 11. 1836",
+    "obec": "Žleby čp. 7",
+    "svazek": "ebad_10120",
+    "strana": "pag. 78, sn. 42",
+    "vyrez": "vyrezy/zleby_oddani_josef_jarolim_1836.jpg",
+    "zdroj": "zdroje/zleby_oddani_josef_jarolim_1836.jpg",
+    "osoby": [
+      170,
+      171,
+      340,
+      341,
+      342,
+      343
+    ],
+    "shrnuti": "Dne 8. 11. 1836 byli ve Žlebech oddáni obuvnický mistr Josef Jarolím (* 22. 7. 1812, syn Josefa Jarolíma ze Žlebů čp. 52 a Alžběty roz. Režného ze Žlebů čp. 13) a Kateřina Táborská (* 28. 10. 1812, dcera Josefa Táborského ze Žlebů čp. 7 a Anny roz. Holubkové z Hostovlic čp. 18).",
+    "odkaz": "https://ebadatelna.soapraha.cz/d/10120/42"
   }
 ]

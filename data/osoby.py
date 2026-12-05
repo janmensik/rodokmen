@@ -1029,25 +1029,19 @@ P = {
               r=["minice_krest_barbora_sarova_1797", "minice_oddani_vaclav_prochazka_1820", "minice_krest_marie_prochazkova_1833", "minice_oddani_josef_halik_1855", "minice_krest_anna_halikova_1857", "holubice_umrti_barbora_prochazkova_1861"],
               note="Praprababička MUDr. Ludmily Menšíkové. Narozena 3. 12. 1797 v Holubicích čp. 4 (pokřtěna 4. 12.) jako manželská dcera sedláka Jana Šáry a Anny roz. Růžankové/Růžkové z Minic čp. 23 (katolického vyznání). Dne 9. 2. 1820 se (v matrice psána s odhadnutým věkem 20 let) v Holubicích provdala za Václava Procházku; matka Marie Procházkové provdané Halíkové. Zemřela 27. 6. 1861 v Holubicích čp. 4 jako výminkářka a vdova po + Václavu Procházkovi (udáno 67 let, skutečný věk 63 let)."),
 
-    170: dict(n="Josef Jarolím", y="* cca 1812 – † 12. 4. 1886", st="doc",
+    170: dict(n="Josef Jarolím", y="* 22. 7. 1812 – † 12. 4. 1886", st="doc",
+              otec=340, matka=341,
+              f=["* 22. 7. 1812 Žleby čp. 13 (pokřtěn 23. 7. 1812)", "mistr obuvnický ve Žlebech čp. 52, 7 a 126", "× 8. 11. 1836 Žleby čp. 7 (Kateřina Táborská)", "† 12. 4. 1886 Žleby čp. 197 (74 let, sešlost věkem)"],
+              zam="obuvník, později obyvatel a žebrák", bydl="Žleby čp. 126 / čp. 197", puvod="Žleby čp. 13 / čp. 52",
+              r=["zleby_krest_josef_jarolim_1812", "zleby_oddani_josef_jarolim_1836", "zleby_krest_jan_jarolim_1863", "zleby_umrti_katerina_jarolimova_1886", "zleby_umrti_josef_jarolim_1886", "zleby_krest_emilie_jarolimova_1899"],
+              note="Otec Barbory Jarolímové, obuvnický mistr a obyvatel ve Žlebech. Narozen 22. 7. 1812 ve Žlebech čp. 13 (pokřtěn 23. 7. 1812, Žleby 05, pag. 29, sn. 17) jako syn ševcovského mistra Josefa Jarolíma a Alžběty roz. Režné. Dne 8. 11. 1836 se ve Žlebech čp. 7 oženil s Kateřinou roz. Táborskou (Žleby 14, pag. 78, sn. 42). Zemřel jako žebrák 12. 4. 1886 ve Žlebech čp. 197 ve věku 74 let na sešlost věkem."),
 
-              f=["* cca 1812", "× Kateřina Táborská", "† 12. 4. 1886 Žleby čp. 197 (74 let, sešlost věkem)"],
-
-              zam="obuvník, později obyvatel a žebrák", bydl="Žleby čp. 126 / čp. 197",
-
-              r=["zleby_krest_jan_jarolim_1863", "zleby_umrti_katerina_jarolimova_1886", "zleby_umrti_josef_jarolim_1886", "zleby_krest_emilie_jarolimova_1899"],
-
-              note="Otec Barbory Jarolímové, obuvník a obyvatel ve Žlebech čp. 126; doložen v křestních zápisech dcery, vnuka Jana i pravnučky Emilie. Zemřel jako žebrák 12. 4. 1886 ve Žlebech čp. 197 ve věku 74 let (* cca 1812) na sešlost věkem."),
-
-    171: dict(n="Kateřina Táborská", y="* cca 1813 – † 26. 1. 1886", st="doc",
-
-              f=["* cca 1813 Žleby čp. 11", "× Josef Jarolím", "dcera Josefa Táborského", "† 26. 1. 1886 Žleby čp. 126 (73 let, sešlost stářím)"],
-
-              bydl="Žleby čp. 11 / čp. 126",
-
-              r=["zleby_krest_jan_jarolim_1863", "zleby_umrti_katerina_jarolimova_1886", "zleby_krest_emilie_jarolimova_1899"],
-
-              note="Matka Barbory Jarolímové, dcera Josefa Táborského ze Žleb čp. 11. Zemřela 26. 1. 1886 ve Žlebech čp. 126 jako manželka Josefa Jarolíma ve věku 73 let (* cca 1813) na sešlost stářím."),
+    171: dict(n="Kateřina Táborská", y="* 28. 10. 1812 – † 26. 1. 1886", st="doc",
+              otec=342, matka=343,
+              f=["* 28. 10. 1812 Žleby", "× 8. 11. 1836 Žleby čp. 7 (Josef Jarolím)", "dcera Josefa Táborského a Anny roz. Holubkové", "† 26. 1. 1886 Žleby čp. 126 (73 let, sešlost stářím)"],
+              bydl="Žleby čp. 7 / čp. 11 / čp. 126", puvod="Žleby čp. 7",
+              r=["zleby_oddani_josef_jarolim_1836", "zleby_krest_jan_jarolim_1863", "zleby_umrti_katerina_jarolimova_1886", "zleby_krest_emilie_jarolimova_1899"],
+              note="Matka Barbory Jarolímové, narozena 28. 10. 1812 (datum doloženo oddacím zápisem 8. 11. 1836, Žleby 14, pag. 78, sn. 42), dcera souseda Josefa Táborského ze Žlebů čp. 7 a Anny roz. Holubkové z Hostovlic čp. 18. Zemřela 26. 1. 1886 ve Žlebech čp. 126 jako manželka Josefa Jarolíma ve věku 73 let na sešlost stářím."),
 
     172: dict(n="Martin Havel", y="cca 1770–1776 – 18. 6. 1847", st="doc",
               otec=344,
@@ -1412,11 +1406,26 @@ P = {
               roz="Štěpánková / Růžková", bydl="Holubice čp. 4", puvod="Minice čp. 14 / 23",
               r=["minice_oddani_jan_sara_1786", "minice_umrti_anna_sarova_1843", "minice_krest_marie_prochazkova_1833"],
               note="Předek v 8. generaci MUDr. Ludmily Menšíkové (prapraprababička). Narozena 21. 7. 1766 v Minicích. Dne 27. 2. 1786 se v Minicích čp. 14 provdala jako 19letá dcera sedláka Františka Štěpánka za Jana Šáru z Holubic (v křestní matrice vnučky Marie Procházkové r. 1833 je uvedena jako rozená Růžková / Růžanck z Minic čp. 23). Zemřela jako vdova 19. 10. 1843 v Holubicích čp. 4 ve věku 77 let."),
+    340: dict(n="Josef Jarolím", y="", st="doc",
+              f=["mistr ševcovský a podruh ve Žlebech čp. 13 a čp. 52", "∞ Alžběta Režná", "otec obuvníka Josefa Jarolíma (* 22. 7. 1812)"],
+              zam="mistr ševcovský", bydl="Žleby čp. 13 / čp. 52", puvod="Žleby",
+              r=["zleby_krest_josef_jarolim_1812", "zleby_oddani_josef_jarolim_1836"],
+              note="Mistr ševcovský a podruh ve Žlebech čp. 13 a čp. 52, manžel Alžběty roz. Režné a otec Josefa Jarolíma (* 22. 7. 1812)."),
+    341: dict(n="Alžběta Jarolímová", y="", st="doc",
+              f=["rozená Režná, dcera řezníka Pavla Režného ze Žlebů čp. 13 a Anny", "∞ Josef Jarolím", "matka obuvníka Josefa Jarolíma (* 22. 7. 1812)"],
+              roz="Režná", bydl="Žleby čp. 13 / čp. 52", puvod="Žleby čp. 13",
+              r=["zleby_krest_josef_jarolim_1812", "zleby_oddani_josef_jarolim_1836"],
+              note="Dcera Pavla Režného, řezníka a souseda ze Žlebů čp. 13, a matky Anny. Manželka ševcovského mistra Josefa Jarolíma a matka Josefa Jarolíma (* 22. 7. 1812)."),
     342: dict(n="Josef Táborský", y="cca 1786 – 24. 5. 1846", st="doc",
-              f=["měšťan ve Žlebech čp. 7", "evangelík helvetského vyznání", "† 24. 5. 1846 Žleby čp. 7 (60 let)"],
+              f=["měšťan a soused ve Žlebech čp. 7", "∞ Anna Holubková", "evangelík helvetského vyznání", "† 24. 5. 1846 Žleby čp. 7 (60 let)"],
               bydl="Žleby čp. 7 / čp. 126",
-              r=["zleby_umrti_josef_taborsky_1846", "zleby_krest_jan_jarolim_1863", "zleby_krest_emilie_jarolimova_1899"],
-              note="Měšťan ve Žlebech čp. 7, evangelík helvetského vyznání; zemřel 24. 5. 1846 ve věku 60 let na zatvrdnutí jater. Doložen také v křestních zápisech vnuka Jana a pravnučky Emilie Jarolímových."),
+              r=["zleby_oddani_josef_jarolim_1836", "zleby_umrti_josef_taborsky_1846", "zleby_krest_jan_jarolim_1863", "zleby_krest_emilie_jarolimova_1899"],
+              note="Měšťan a soused ve Žlebech čp. 7, manžel Anny roz. Holubkové z Hostovlic čp. 18, evangelík helvetského vyznání; zemřel 24. 5. 1846 ve věku 60 let na zatvrdnutí jater. Doložen také v oddacím zápisu dcery Kateřiny (1836) a křestních zápisech vnuka Jana a pravnučky Emilie Jarolímových."),
+    343: dict(n="Anna Táborská", y="", st="doc",
+              f=["rozená Holubková, dcera sedláka Mikuláše Holubka z Hostovlic čp. 18", "∞ Josef Táborský", "matka Kateřiny Jarolímové roz. Táborské (* 28. 10. 1812)"],
+              roz="Holubková", bydl="Žleby čp. 7", puvod="Hostovlice čp. 18",
+              r=["zleby_oddani_josef_jarolim_1836"],
+              note="Dcera sedláka Mikuláše Holubka z Hostovlic čp. 18, manželka žlebského souseda Josefa Táborského a matka Kateřiny Jarolímové roz. Táborské (* 28. 10. 1812)."),
 
     344: dict(n="Jiří Havel", y="† před 17. 11. 1811", st="doc",
               f=["z Dolní Krupé", "† před 17. 11. 1811", "otec krejčího Martina Havla"],

@@ -1624,5 +1624,21 @@
   "popis": "Baba, Dobříš, Rosovice, Stará Huť, Trnová, Voznice",
   "snimku": 20,
   "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/5081"
+ },
+ "ebad_10120": {
+  "archiv": "SOA Praha – Sbírka matrik",
+  "portal": "eBadatelna",
+  "svazek": "Žleby 14, O 1830–1847",
+  "popis": "Chrastice, Hostačov, Hostovlice, Kamenné Mosty, Licoměřice, Lipovec, Okřesaneč, Skryje, Tuchov, Vinaře, Vinice, Vrdy, Zehuby, Žlebská Lhotka, Žleby",
+  "snimku": 244,
+  "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/10120"
+ },
+ "ebad_10111": {
+  "archiv": "SOA Praha – Sbírka matrik",
+  "portal": "eBadatelna",
+  "svazek": "Žleby 05, N 1807–1822",
+  "popis": "Chrastice, Horky, Hostačov, Hostovlice, Kamenné Mosty, Koudelov, Licoměřice, Lipovec, Okřesaneč, Skryje, Tuchov, Vinaře, Vinice, Vrdy, Zehuby, Žlebská Lhotka, Žleby",
+  "snimku": 204,
+  "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/10111"
  }
 }
