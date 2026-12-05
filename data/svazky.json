@@ -1446,7 +1446,7 @@
   "archiv": "SOA Praha – Sbírka matrik",
   "portal": "eBadatelna",
   "svazek": "Solopysky 14, O 1784–1831",
-  "popis": "Chotouchov, Hrádek, Jindřichovice, Křečovice, Miletín, Poďousy, Pučery, Solopysky",
+  "popis": "Červený Hrádek, Chotouchov, Jindice, Křečovice, Mančice, Miletín, Poďousy, Pučery, Rašovice, Solopysky",
   "snimku": 118,
   "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/12291"
  },
@@ -1608,5 +1608,13 @@
   "popis": "Kralupy nad Vltavou, Lobeč",
   "snimku": 129,
   "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/7214"
+ },
+ "ebad_10757": {
+  "archiv": "SOA Praha – Sbírka matrik",
+  "portal": "eBadatelna",
+  "svazek": "Osov 18, Z 1800–1825",
+  "popis": "Lážovice, Malý Chlumec, Nové Dvory, Osov, Osovec, Skřipel, Velký Chlumec, Vižina",
+  "snimku": 70,
+  "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/10757"
  }
 }
