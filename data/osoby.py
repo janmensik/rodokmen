@@ -1303,11 +1303,11 @@ P = {
               r=["bojiste_oddani_vaclav_kos_1835", "bojiste_krest_barbora_kosova_1835", "bojiste_oddani_vaclav_mestanek_1858", "bojiste_krest_josef_mestanek_1859", "koncice_oddani_josef_mestanek_1883", "koncice_krest_marie_mestankova_1885"],
               note="Tovaryš tesařský a domkář v Bojišti čp. 10 na Kolínsku, syn Jana Kosa, tovaryše tesařského a baráčníka ze Svrabova (dnes Svatbín u Kostelce nad Černými lesy) čp. 35 a Kateřiny roz. Fukalkové ze Škvorce čp. 9. Dne 13. 1. 1835 se ve věku 24 let v Pečkách oženil s Marií Kollářovou z Peček/Bojiště. Dne 4. 10. 1858 byl osobně přítomen na svatbě dcery Barbory s Václavem Měšťánkem v Pečkách a připojil svůj otcovský souhlas. Dědeček Josefa Měšťánka (* 1859)."),
 
-    251: dict(n="Marie Kosová", y="* cca 1808", st="doc",
-              f=["* cca 1807–1808 Pečky", "× 13. 1. 1835 Pečky (farnost Nebovidy pro Bojiště čp. 10) Václav Kos"],
-              roz="Kollářová", bydl="Bojiště čp. 10", puvod="Pečky čp. 55",
-              r=["bojiste_oddani_vaclav_kos_1835", "bojiste_krest_barbora_kosova_1835", "bojiste_oddani_vaclav_mestanek_1858", "bojiste_krest_josef_mestanek_1859"],
-              note="Pocházela ze stavení čp. 55 v Pečkách (Červené Pečky) na Kolínsku, dcera po zemřelém baráčníkovi Melicharu Kollářovi a Anny roz. Pomyjové z Peček čp. 52. Dne 13. 1. 1835 se ve věku 27 let v Pečkách provdala za tovaryše tesařského Václava Kosa a žila s ním v Bojišti čp. 10. Matka Barbory provdané Měšťánkové a babička Josefa Měšťánka (* 1859)."),
+    251: dict(n="Marie Kosová", y="* cca 1808–1810 – † 16. 6. 1841", st="doc",
+              f=["* cca 1808–1810 Pečky", "× 13. 1. 1835 Pečky (farnost Nebovidy pro Bojiště čp. 10) Václav Kos", "† 16. 6. 1841 Bojiště čp. 10 (30 let 7 měsíců 10 dní, Nervenfieber)"],
+              roz="Kollářová", bydl="Bojiště čp. 10", puvod="Pečky čp. 55 / 63",
+              r=["bojiste_oddani_vaclav_kos_1835", "bojiste_krest_barbora_kosova_1835", "bojiste_umrti_marie_kosova_1841", "bojiste_oddani_vaclav_mestanek_1858", "bojiste_krest_josef_mestanek_1859"],
+              note="Pocházela ze stavení čp. 55 (při úmrtí psána z Peček čp. 63) v Pečkách (Červené Pečky) na Kolínsku, dcera po zemřelém baráčníkovi Melicharu Kollářovi a Anny roz. Pomyjové z Peček čp. 52. Dne 13. 1. 1835 se ve věku 27 let v Pečkách provdala za tovaryše tesařského Václava Kosa a žila s ním v Bojišti čp. 10. Zemřela 16. 6. 1841 o půlnoci v Bojišti čp. 10 ve věku 30 let, 7 měsíců a 10 dní na horkou nemoc s krevním zánětem (Nervenfieber) a 18. 6. byla pohřbena (Nebovidy 09, pag. 344, sn. 174). Matka Barbory provdané Měšťánkové a babička Josefa Měšťánka (* 1859)."),
 
     254: dict(n="Jiří Ouzký", y="17. 12. 1813 – 27. 3. 1881", st="doc",
               otec=508, matka=509,
