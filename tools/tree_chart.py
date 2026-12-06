@@ -324,9 +324,9 @@ def place_siblings(ulist):
                 cur_edge -= su["width"] + UNIT_GAP
 
 
-def sync_node_positions():
+def sync_node_positions(row_y_map=None):
     for g, ulist in units_by_g.items():
-        y = (max_g - g) * ROW_STEP + 240
+        y = row_y_map[g] if row_y_map else (max_g - g) * ROW_STEP + 240
         for u in ulist:
             nids = u["nodes"]
             if len(nids) == 1:
@@ -340,10 +340,11 @@ def sync_node_positions():
 
 
 # Iterative relaxation (bottom-up + top-down, anchored on starting point in the center)
-for it in range(160):
+for it in range(240):
     sync_node_positions()
     # 1. Bottom-up: align ancestor couples above ALL their children (direct + side siblings),
-    #    with pull toward their own parents, then place top-level siblings right next to their anchor couple
+    #    with per-generation pull toward their own parents so wider upper generations (e.g. Gen 8)
+    #    spread smoothly downward without long horizontal dog-leg crossings
     for g in range(1, max_g + 1):
         ulist = units_by_g[g]
         for u in ulist:
@@ -360,7 +361,7 @@ for it in range(160):
                     ch_target = None
                 pxs = [units[f"u_couple_{kk}"]["x"] for kk in (2 * m, 2 * m + 1) if f"u_couple_{kk}" in units]
                 if ch_target is not None and pxs:
-                    w_ch = 0.85 if g >= 8 else (0.50 if g <= 6 else 0.70)
+                    w_ch = 0.85 if g >= 9 else (0.50 if g == 8 else (0.28 if g in (6, 7) else 0.48))
                     u["x"] = w_ch * ch_target + (1.0 - w_ch) * (sum(pxs) / len(pxs))
                 elif ch_target is not None:
                     u["x"] = ch_target
@@ -387,8 +388,10 @@ for it in range(160):
                     ch_target = None
                 pxs = [units[f"u_couple_{kk}"]["x"] for kk in (2 * m, 2 * m + 1) if f"u_couple_{kk}" in units]
                 if pxs and ch_target is not None:
-                    w_ch = 0.75 if g >= 8 else (0.45 if g <= 6 else 0.65)
+                    w_ch = 0.78 if g >= 9 else (0.45 if g == 8 else (0.25 if g in (6, 7) else 0.42))
                     u["x"] = w_ch * ch_target + (1.0 - w_ch) * (sum(pxs) / len(pxs))
+                elif pxs:
+                    u["x"] = sum(pxs) / len(pxs)
         by_parent = {}
         for u in ulist:
             if u["parents_unit"] and not u["id"].startswith("u_couple_") and not u["sibling_anchor_k"]:
@@ -410,8 +413,8 @@ for it in range(160):
         u["x"] -= anchor_x
     sync_node_positions()
 
-# Final bottom-up pass for sparse upper generations (g >= 8) so leaf ancestor rows sit directly over their child
-for g in range(8, max_g + 1):
+# Final bottom-up pass for sparse upper generations (g >= 9) so leaf ancestor rows sit directly over their child
+for g in range(9, max_g + 1):
     ulist = units_by_g[g]
     for u in ulist:
         if u["id"].startswith("u_couple_"):
@@ -424,18 +427,60 @@ for g in range(8, max_g + 1):
 
 sync_node_positions()
 
-# Compute canvas bounds with dedicated left margin for generation labels
+# Compute horizontal canvas bounds (generation labels sit cleanly in band header strip above cards)
 all_left = min(n["x"] - BOX_W / 2 for n in nodes.values())
 all_right = max(n["x"] + BOX_W / 2 for n in nodes.values())
-PAD_LEFT = 370
-PAD_RIGHT = 120
+PAD_LEFT = 100
+PAD_RIGHT = 100
 SHIFT_X = PAD_LEFT - all_left
 for u in units.values():
     u["x"] += SHIFT_X
 sync_node_positions()
 
+# Pre-assign optimal non-overlapping busbar levels per generation gap (shortest spans first)
+# and compute dynamic vertical row positions so busbars NEVER clamp or overlap cards/headers!
+BUS_STEP = 14
+BAND_TOP_PAD = 36   # header strip inside each generation band above cards
+BAND_BOT_PAD = 18
+bus_assignments = {}   # g -> list of (u, px, xmin, xmax, level)
+max_level_by_g = {}
+for g in range(1, max_g + 1):
+    fams = [u for u in units_by_g[g] if u["children"]]
+    fam_spans = []
+    for u in fams:
+        px = u["x"]
+        cxs = [nodes[cid]["x"] for _, cid in u["children"]]
+        fam_spans.append((min([px] + cxs), max([px] + cxs), u, px))
+    # Shortest spans first so short local connectors stay on the cleanest top tracks
+    fam_spans.sort(key=lambda t: (t[1] - t[0], t[0]))
+    placed = []
+    assigned = []
+    for xmin, xmax, u, px in fam_spans:
+        level = 0
+        while any(l == level and not (xmax < a - 20 or xmin > b + 20) for a, b, l in placed):
+            level += 1
+        placed.append((xmin, xmax, level))
+        assigned.append((u, px, xmin, xmax, level))
+    bus_assignments[g] = assigned
+    max_level_by_g[g] = max((l for _, _, l in placed), default=0)
+
+# Dynamic y-center per generation (top = max_g, bottom = 0)
+row_y = {}
+cur_y = 250.0
+for g in range(max_g, -1, -1):
+    row_y[g] = cur_y
+    if g > 0:
+        # Vertical gap between bottom of cards in row g and top of cards in row g-1:
+        # BAND_BOT_PAD (18) + busbar tracks + BAND_TOP_PAD (36) + clearance
+        n_tracks = max_level_by_g.get(g, 0) + 1
+        bus_zone = max(56, 20 + n_tracks * BUS_STEP + 20)
+        gap_between_cards = BAND_BOT_PAD + bus_zone + BAND_TOP_PAD
+        cur_y += BOX_H + gap_between_cards
+
+sync_node_positions(row_y)
+
 W = int(all_right - all_left + PAD_LEFT + PAD_RIGHT)
-H = (max_g + 1) * ROW_STEP + 380
+H = int(row_y[0] + BOX_H / 2 + BAND_BOT_PAD + 90)
 
 # Helper for embedding portrait image
 def portrait_href(img_key):
@@ -469,13 +514,13 @@ GEN_LABELS = {
 }
 
 for g in range(max_g + 1):
-    y_center = (max_g - g) * ROW_STEP + 240
-    band_y = y_center - BOX_H / 2 - 18
-    band_h = BOX_H + 36
+    y_center = row_y[g]
+    band_y = y_center - BOX_H / 2 - BAND_TOP_PAD
+    band_h = BOX_H + BAND_TOP_PAD + BAND_BOT_PAD
     bg = "#F5F0E6" if g % 2 == 0 else "#EFE9DC"
     bg_bands.append(f'<rect x="40" y="{band_y:.1f}" width="{W - 80}" height="{band_h:.1f}" rx="14" fill="{bg}" opacity="0.65"/>')
     lbl = GEN_LABELS.get(g, f"{g}. generace")
-    bg_bands.append(f'<text x="68" y="{band_y + 26:.1f}" font-size="15" font-weight="600" fill="#8C7B68" letter-spacing="1">{html.escape(lbl.upper())}</text>')
+    bg_bands.append(f'<text x="64" y="{band_y + 22:.1f}" font-size="14" font-weight="600" fill="#8C7B68" letter-spacing="1">{html.escape(lbl.upper())}</text>')
 
 # Draw marriage connectors and parent-child orthogonal lines
 for g in range(max_g + 1):
@@ -490,23 +535,12 @@ for g in range(max_g + 1):
             conn_lines.append(f'<circle cx="{mx:.1f}" cy="{my:.1f}" r="11" fill="#FBF8F2" stroke="#8C7A66" stroke-width="1.8"/>')
             conn_lines.append(f'<text x="{mx:.1f}" y="{my + 4.5:.1f}" text-anchor="middle" font-size="14" font-weight="700" fill="#6E5D4B">∞</text>')
 
-    # Parent -> children busbars between row g and row g-1
-    fams = [u for u in ulist if u["children"]]
-    # Assign non-overlapping busbar levels for overlapping horizontal spans
-    spans = []
-    for u in fams:
-        px = u["x"]
-        cxs = [nodes[cid]["x"] for _, cid in u["children"]]
-        xmin, xmax = min([px] + cxs), max([px] + cxs)
-        level = 0
-        while any(l == level and not (xmax < a - 15 or xmin > b + 15) for a, b, l in spans):
-            level += 1
-        spans.append((xmin, xmax, level))
+    # Parent -> children busbars between row g and row g-1 (placed in dedicated inter-band channel!)
+    for u, px, xmin, xmax, level in bus_assignments.get(g, []):
         y_parent = nodes[u["nodes"][0]]["y"]
-        y_start = y_parent if len(u["nodes"]) == 2 else y_parent + BOX_H / 2
+        y_start = y_parent + 11 if len(u["nodes"]) == 2 else y_parent + BOX_H / 2
         y_child_top = nodes[u["children"][0][1]]["y"] - BOX_H / 2
-        y_bus = y_parent + BOX_H / 2 + 28 + level * 12
-        y_bus = min(y_bus, y_child_top - 14)
+        y_bus = y_parent + BOX_H / 2 + BAND_BOT_PAD + 16 + level * BUS_STEP
         stroke = "#7A6A58" if u["id"].startswith("u_couple_") else "#9A8B7A"
         sw = "2.4" if u["id"].startswith("u_couple_") else "2.0"
         conn_lines.append(f'<line x1="{px:.1f}" y1="{y_start:.1f}" x2="{px:.1f}" y2="{y_bus:.1f}" stroke="{stroke}" stroke-width="{sw}"/>')
@@ -559,22 +593,32 @@ for nid, n in nodes.items():
     sub = n["sub"]
     maiden = n.get("maiden", "")
     yrs_disp = f"{yrs} · roz. {maiden}" if maiden and yrs else (f"roz. {maiden}" if maiden else yrs)
-    if len(sub) > 34:
-        sub = sub[:32] + "…"
-    fs_name = min(16.5, max(12.5, avail_w / (0.58 * max(len(name), 1))))
+    # Fit name, years, and subtitle strictly inside avail_w so text never overflows card borders
+    fs_name = min(16.0, max(11.0, avail_w / (0.58 * max(len(name), 1))))
+    max_name_ch = max(14, int(avail_w / (0.56 * fs_name)))
+    name_disp = name if len(name) <= max_name_ch else name[:max_name_ch - 1].rstrip() + "…"
+
+    fs_yr = min(13.0, max(10.5, avail_w / (0.55 * max(len(yrs_disp), 1)))) if yrs_disp else 12.5
+    max_yr_ch = max(14, int(avail_w / (0.54 * fs_yr)))
+    if len(yrs_disp) > max_yr_ch:
+        yrs_disp = yrs_disp[:max_yr_ch - 1].rstrip() + "…"
+
+    fs_sub = 11.5
+    max_sub_ch = max(14, int(avail_w / (0.54 * fs_sub)))
+    if len(sub) > max_sub_ch:
+        sub = sub[:max_sub_ch - 1].rstrip() + "…"
     italic = ' font-style="italic"' if n["is_unk"] else ""
 
     inner = [
         f'<rect x="{x0:.1f}" y="{y0:.1f}" width="{BOX_W}" height="{BOX_H}" rx="10" fill="{bg_card}" stroke="{stroke_card}" stroke-width="1.6"{dash}/>',
         f'<rect x="{x0:.1f}" y="{y0:.1f}" width="7" height="{BOX_H}" rx="3.5" fill="{col}"/>',
         photo_svg,
-        f'<text x="{tx:.1f}" y="{y0 + 30:.1f}" font-size="{fs_name:.1f}" font-weight="700" fill="{fg_name}"{italic}>{html.escape(name)}</text>',
+        f'<text x="{tx:.1f}" y="{y0 + 30:.1f}" font-size="{fs_name:.1f}" font-weight="700" fill="{fg_name}"{italic}>{html.escape(name_disp)}</text>',
     ]
     if yrs_disp:
-        fs_yr = 12 if len(yrs_disp) > 18 else 13.5
-        inner.append(f'<text x="{tx:.1f}" y="{y0 + 51:.1f}" font-size="{fs_yr}" font-weight="500" fill="{fg_yr}">{html.escape(yrs_disp)}</text>')
+        inner.append(f'<text x="{tx:.1f}" y="{y0 + 51:.1f}" font-size="{fs_yr:.1f}" font-weight="500" fill="{fg_yr}">{html.escape(yrs_disp)}</text>')
     if sub:
-        inner.append(f'<text x="{tx:.1f}" y="{y0 + 70:.1f}" font-size="12" fill="{fg_sub}">{html.escape(sub)}</text>')
+        inner.append(f'<text x="{tx:.1f}" y="{y0 + 70:.1f}" font-size="{fs_sub:.1f}" fill="{fg_sub}">{html.escape(sub)}</text>')
 
     href_url = HREFS.get(str(n["k_link"])) if WEB and n["k_link"] is not None else None
     title_name = f'{name}{f" (roz. {maiden})" if maiden else ""}'

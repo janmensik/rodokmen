@@ -1,6 +1,6 @@
 {
   "Praha": {
-    "re": "Prah",
+    "re": "Prah|Smíchov|Braník|Dejvice|Malá Strana|Staré Město|Nové Město",
     "dotaz": "Praha, Česko",
     "lat": 50.0755,
     "lon": 14.4378
@@ -388,7 +388,7 @@
     "lon": 14.8286
   },
   "Škvorec": {
-    "re": "Škvorc|Sskworc",
+    "re": "Škvor|Sskwor",
     "dotaz": "Škvorec, okres Praha-východ, Česko",
     "lat": 50.0469,
     "lon": 14.7339
@@ -566,5 +566,95 @@
     "dotaz": "Matějovice, okres Jindřichův Hradec / Morava, Česko",
     "lat": 49.1389,
     "lon": 15.3014
+  },
+  "Zbyšov": {
+    "re": "Zbyšov",
+    "dotaz": "Zbyšov, okres Kutná Hora, Česko",
+    "lat": 49.8117,
+    "lon": 15.3522
+  },
+  "Lenešice": {
+    "re": "Lenešic",
+    "dotaz": "Lenešice, okres Louny, Česko",
+    "lat": 50.3719,
+    "lon": 13.7606
+  },
+  "Žichov": {
+    "re": "Žichov",
+    "dotaz": "Žichov, Měrunice, Česko",
+    "lat": 50.4717,
+    "lon": 13.8017
+  },
+  "Tursko": {
+    "re": "Tursk",
+    "dotaz": "Tursko, okres Praha-západ, Česko",
+    "lat": 50.1908,
+    "lon": 14.3247
+  },
+  "Gründelhütten (Horní Rakousy)": {
+    "re": "Gründelhütten|Horní Rakous",
+    "dotaz": "Horní Rakousy, Rakousko",
+    "lat": 48.3069,
+    "lon": 14.2858
+  },
+  "Studnice (Dlouhý mlýn)": {
+    "re": "Dlouhý mlýn|Dlouhá čp|Studnic",
+    "dotaz": "Studnice, okres Chrudim, Česko",
+    "lat": 49.7444,
+    "lon": 15.8997
+  },
+  "Ždírec nad Doubravou": {
+    "re": "Ždírc|Ždírec",
+    "dotaz": "Ždírec nad Doubravou, Česko",
+    "lat": 49.6989,
+    "lon": 15.8147
+  },
+  "Nymburk": {
+    "re": "Nymburk",
+    "dotaz": "Nymburk, Česko",
+    "lat": 50.1861,
+    "lon": 15.0417
+  },
+  "Kamenné Žehrovice": {
+    "re": "Kamenné Žehrovice|Žehrovic",
+    "dotaz": "Kamenné Žehrovice, okres Kladno, Česko",
+    "lat": 50.1419,
+    "lon": 14.0303
+  },
+  "Příbram": {
+    "re": "Příbram",
+    "dotaz": "Příbram, Česko",
+    "lat": 49.6899,
+    "lon": 14.0104
+  },
+  "Duby (Sedlec)": {
+    "re": "Duby čp|Dusy",
+    "dotaz": "Sedlec, Kutná Hora, Česko",
+    "lat": 49.9606,
+    "lon": 15.2889
+  },
+  "Strančice": {
+    "re": "Stránčic|Strančic",
+    "dotaz": "Strančice, okres Praha-východ, Česko",
+    "lat": 49.9469,
+    "lon": 14.6775
+  },
+  "Hostovlice": {
+    "re": "Hostovlic",
+    "dotaz": "Hostovlice, okres Kutná Hora, Česko",
+    "lat": 49.8586,
+    "lon": 15.5125
+  },
+  "Březiny": {
+    "re": "Březin",
+    "dotaz": "Březiny, okres Svitavy, Česko",
+    "lat": 49.7019,
+    "lon": 16.1208
+  },
+  "Borová": {
+    "re": "Borov[áé]",
+    "dotaz": "Borová, okres Svitavy, Česko",
+    "lat": 49.7406,
+    "lon": 16.1617
   }
 }

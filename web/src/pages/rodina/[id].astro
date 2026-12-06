@@ -36,7 +36,7 @@ const title = [father?.name ?? (f.fatherUnknown ? 'otec neuveden' : 'neznámý o
   {f.marriage.length > 0 && (
     <>
       <h2>Sňatek</h2>
-      <ul class="facts">{f.marriage.map((m) => <li>{m.replace(/^×\s*/, '')}</li>)}</ul>
+      <ul class="facts">{f.marriage.map((m) => <li>{m.replace(/^[×∞]\s*/, '')}</li>)}</ul>
     </>
   )}
 

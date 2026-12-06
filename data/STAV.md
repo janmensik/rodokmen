@@ -636,6 +636,10 @@ pak konec `research_log.md` a sekci „Rozpracováno“.
     - Zvláštní hodnota zápisu: otec nevěsty Jan Kasal byl přítomen a připojil vlastnoruční podpis *„Jan Kasal Otec“*. Zápis upřesňuje věk obou snoubenců a odhaluje mateřské linie v 10. generaci (Martin Pátek v Krucemburku čp. 122 a František Kasal v Krucemburku čp. 43).
     - V rodokmenu celkem evidováno **245 osob** (z toho **73 doložených primárních zápisů** v **86 svazcích**, **98 řádků deníku hledání**).
 
+- 6. 12. 2026: Komplexní kontrola a sjednocení všech textových dat po dokončení 18 badatelských kol:
+  - V rodokmenu celkem evidováno **366 osob** (12 generací, 200 rodin), **278 doložených primárních zápisů** v **200 svazcích**, **319 řádků deníku hledání**.
+  - Sjednoceny zápisy sňatků (`∞` / `I. ×` / `II. ×` → `×`), opraveno formátování let v `fakta.py` a `fan_chart.py`, normalizovány všechny přepisy v `prepisy.json`, opraveny generace v poznámkách, doplněna chybějící místa na mapu, opraveny odkazy v článcích a vylepšeno rozvržení SVG stromu.
+
 - Další kroky k prozkoumání:
   1. Původ hajného Leopolda Sýse (č. 58), narození jeho dcery Františky Sýsové (* cca 1880–1885) a její sňatek s mistrem kolářským Otakarem Janem Krejzkem (* 6. 5. 1877 Blažkov čp. 20) před r. 1905 – např. prostřednictvím sčítacích operátů 1921 pro Bystřici n. P. – Nové Dvory čp. 147 (SOkA Žďár nad Sázavou).
   2. Slovenská řeckokatolická větev Čáki a Bubanec v matrikách farností Dúbrava, Ruský Hrabovec a Strihovce (Štátny archív v Prešove / FamilySearch): křestní jméno dědečka Čákiho († 5. 10. 1926 Dúbrava čp. 42), rodná příjmení Maryi Čákiové (* 21. 10. 1896 Strihovce) a Júlie Čákiové (* 15. 9. 1868 Strihovce) a potvrzení rodiny Marie Bubancové v Šmigovci (čp. 10 vs. čp. 34).

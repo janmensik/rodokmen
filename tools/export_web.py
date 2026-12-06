@@ -273,8 +273,32 @@ def main():
         fs, ms = slugs.get(f), slugs.get(m)
         fid = "-a-".join(x for x in (fs, ms) if x) if fs and ms else (fs or ms) + "-rodina"
         surname = (P[m]["n"].split()[-1] if m in P else "").strip("()?")
-        mfacts = [x for x in P.get(f, {}).get("f", []) + P.get(m, {}).get("f", []) if x.startswith("×")]
-        marriage = [x for x in mfacts if surname and surname[:5] in x] or mfacts
+        m_roz = (P[m].get("roz", "") if m in P else "").strip("()?")
+        f_surname = (P[f]["n"].split()[-1] if f in P else "").strip("()?")
+        if f_surname in ("st.", "ml.") and len(P[f]["n"].split()) >= 2:
+            f_surname = P[f]["n"].split()[-2].strip("()?")
+        def norm_marr(x):
+            x = x.strip()
+            if x.startswith(("×", "∞")):
+                return "× " + x[1:].strip()
+            mm = re.match(r"^(?:I{1,3}|[1-3])\.\s*[×∞]\s*(.*)$", x)
+            if mm:
+                return "× " + mm.group(1).strip()
+            return None
+        f_marrs = [norm_marr(x) for x in P.get(f, {}).get("f", [])]
+        f_marrs = [x for x in f_marrs if x]
+        m_marrs = [norm_marr(x) for x in P.get(m, {}).get("f", [])]
+        m_marrs = [x for x in m_marrs if x]
+        # Prefer marriage entries matching the actual partner (mother's surname/roz in father's facts, or father's surname in mother's facts)
+        def matches_target(entry, targets):
+            low = entry.lower()
+            return any(t and len(t) >= 3 and t[:min(5, len(t))].lower() in low for t in targets)
+        matched_f = [x for x in f_marrs if matches_target(x, [surname, m_roz])]
+        matched_m = [x for x in m_marrs if matches_target(x, [f_surname])]
+        # Pick best single marriage line (prefer one with a full date)
+        candidates = matched_f + matched_m or f_marrs + m_marrs
+        candidates_dated = [x for x in candidates if re.search(r"\d{4}", x)]
+        marriage = (candidates_dated or candidates)[:1]
         frec = P.get(f, {}).get("r", []) + P.get(m, {}).get("r", [])
         child_rec = [r for r in P[k].get("r", []) if r in recs and recs[r]["kind"] == "N"]
         rlist = [r for r in dict.fromkeys(frec) if r in recs and recs[r]["kind"] == "O"] + child_rec

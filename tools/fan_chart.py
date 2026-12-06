@@ -4,6 +4,11 @@ Použití: fan_chart.py <out_dir>                         (plakát: SVG + HTML s
          fan_chart.py <out_file.svg> --web <hrefs.json>  (holé klikací SVG pro web – volá ho export_web.py)"""
 import html, json, math, os, re, subprocess, sys
 
+TOOLS = os.path.dirname(os.path.abspath(__file__))
+if TOOLS not in sys.path:
+    sys.path.insert(0, TOOLS)
+import fakta
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.abspath(sys.argv[1]) if len(sys.argv) > 1 else os.path.join(ROOT, "vystupy")
 WEB = "--web" in sys.argv
@@ -39,20 +44,7 @@ def mix(hex_, t):
 
 
 def years(y):
-    y = (y or "").strip()
-    ys = re.findall(r"\d{4}", y)
-    if not ys:
-        return ""
-    approx = "≈" if re.match(r"^(asi|≈)", y) else ""
-    if y.startswith(("?", "†")):   # neznámé narození: ukázat jen úmrtí („? – před 1743“ → „† před 1743“)
-        return "† " + ("před " if "před" in y else "") + ys[-1]
-    if y.startswith("*"):
-        return ", ".join("* " + x for x in ys) if "–" not in y else "* " + ys[0]
-    if len(ys) == 1:
-        return approx + ys[0] + ("–?" if "–" in y or " – " in y else "")
-    tail = y.split("–")[-1]
-    second = "?" if "před" in tail else ("≈" if re.search(r"(asi|≈)", tail) else "") + ys[-1]
-    return f"{approx}{ys[0]}–{second}"
+    return fakta.years(y)
 
 
 def pt(r, a):

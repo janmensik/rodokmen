@@ -36,28 +36,42 @@ def parse_name(full_name, roz, sex):
     """Rozdělí celé jméno na tituly, křestní jméno, příjmení a vyvdané příjmení."""
     name = full_name.strip()
     title_before = ""
-    title_match = re.match(r"^((?:(?:Mgr|Ing|JUDr|PhDr|MUDr|doc|RNDr|Fr)\.?\s*)+)", name, re.IGNORECASE)
+    title_match = re.match(r"^((?:(?:Mgr|Ing|JUDr|PhDr|MUDr|doc|RNDr|arch|prof|Bc|MVDr|Ph\.D)\.\s*)+)", name, re.IGNORECASE)
     if title_match:
         title_before = title_match.group(1).strip()
         name = name[len(title_match.group(0)):].strip()
 
     name = re.sub(r"\s*\(?roz\.\s*[^)]+\)?$", "", name, flags=re.IGNORECASE).strip()
 
+    # Keep trailing suffixes like "st." / "ml." or alias "(Růžka)" out of surname slot
+    suffix = ""
+    sm = re.search(r"\s+(st\.|ml\.)$", name)
+    if sm:
+        suffix = sm.group(1)
+        name = name[:sm.start()].strip()
+    alias_m = re.search(r"\s+(\([^)]+\))$", name)
+    if alias_m:
+        suffix = (alias_m.group(1) + (" " + suffix if suffix else "")).strip()
+        name = name[:alias_m.start()].strip()
+
     parts = name.split()
     if len(parts) == 1:
         return {
             "titleBefore": title_before or None,
-            "firstName": parts[0],
+            "firstName": parts[0] + (f" {suffix}" if suffix else ""),
             "lastName": roz or parts[0],
             "marriedSurname": None
         }
 
     first_name = " ".join(parts[:-1])
     last_name = parts[-1]
+    if suffix:
+        last_name = f"{last_name} {suffix}"
     married_surname = None
 
     if sex == "F" and roz:
-        if roz.lower() != last_name.lower():
+        base_last = parts[-1]
+        if roz.lower() != base_last.lower():
             married_surname = last_name
             last_name = roz
 
@@ -244,26 +258,38 @@ def build_strom_data():
     # 3. Convert families / partnerships
     partnerships = {}
     for fam_id, fam in site.get("families", {}).items():
-        p1 = fam.get("father") or fam.get("mother")
-        p2 = fam.get("mother") or fam.get("father")
-        if not p1 or not p2:
+        p1 = fam.get("father")
+        p2 = fam.get("mother")
+        if not p1 or not p2 or p1 == p2:
             continue
 
         start_date = None
         start_place = None
         if fam.get("marriage") and len(fam["marriage"]) > 0:
             m_str = fam["marriage"][0]
-            # format e.g. "× 12. 9. 2009 Zvíkov Mgr. Julie Menšík Čákiová"
-            m_clean = re.sub(r"^[×xX]\s*", "", m_str).strip()
-            # extract date
-            dm = re.match(r"^(\d{1,2}\.\s*\d{1,2}\.\s*\d{4})\s*(.*)$", m_clean)
+            # format e.g. "× 12. 9. 2009 Zvíkov Mgr. Julie Menšík Čákiová" or "× 17. 11. 1811 Dolní Krupá čp. 3 (Magdalena Dolanská)"
+            m_clean = re.sub(r"^[×∞xX]\s*", "", m_str).strip()
+            dm = re.match(r"^((?:asi|kolem|cca|před|po)?\s*(?:\d{1,2}\.\s*\d{1,2}\.\s*)?\d{4}(?:[–-]\d{4})?)\s*(.*)$", m_clean, re.IGNORECASE)
             if dm:
                 start_date, _ = parse_event_str(dm.group(1))
                 rem = dm.group(2).strip()
-                # place is before partner name if present
-                words = rem.split()
-                if words:
-                    start_place = words[0]
+                # Strip parenthesized spouse name or trailing spouse name
+                rem = re.sub(r"\([^)]*\)\s*$", "", rem).strip()
+                for sp_slug in (p1, p2):
+                    sp_p = site.get("people", {}).get(sp_slug, {})
+                    sp_name = sp_p.get("name", "")
+                    sp_roz = sp_p.get("roz", "")
+                    for tok in (sp_name, sp_roz):
+                        if tok and tok in rem:
+                            rem = rem[:rem.index(tok)].strip(" ,")
+                    # Also strip by first name of spouse if present
+                    sp_parts = [w for w in sp_name.split() if not w.endswith(".") and len(w) >= 3]
+                    if sp_parts and sp_parts[0] in rem:
+                        idx_sp = rem.find(sp_parts[0])
+                        if idx_sp > 0:
+                            rem = rem[:idx_sp].strip(" ,")
+                if rem and not re.match(r"^(?:Mgr|Ing|JUDr|PhDr|MUDr|doc|RNDr)\.", rem):
+                    start_place = rem
 
         partnership_obj = {
             "id": fam_id,

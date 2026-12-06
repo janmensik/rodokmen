@@ -28,26 +28,66 @@ TITLE_ONLY = re.compile(r"^(?:(?:Mgr|Ing|Bc|JUDr|MUDr|PhDr|RNDr|doc|prof|arch|MV
 def years(y):
     """Roky pro přehledy (chip na stránce osoby, strom, vějíř): „1854–?“, „* 1980“, „† 1888“…"""
     y = (y or "").strip()
+    if not y:
+        return ""
+    if y.lower().startswith("fl."):
+        ys = re.findall(r"\d{4}", y)
+        return f"fl. {ys[0]}" if ys else y
     ys = re.findall(r"\d{4}", y)
     if not ys:
         return ""
-    approx = "≈" if re.match(r"^(asi|≈|cca)", y) else ""
 
     def qual(t):   # „před 1888“ / „po 1914“ / „≈1720“
-        return "před " if re.search(r"\bpřed\b", t) else "po " if re.search(r"\bpo\b", t) else \
-            "≈" if re.search(r"(asi|≈|cca)", t) else ""
+        if re.search(r"\bpřed\b", t):
+            return "před "
+        if re.search(r"\bpo\b", t):
+            return "po "
+        if re.search(r"(asi|≈|cca|kolem)", t):
+            return "≈"
+        return ""
+
     if y.startswith(("?", "†")):   # neznámé narození: ukázat jen úmrtí („? – před 1743“ → „† před 1743“)
         return "† " + qual(y) + ys[-1]
-    if y.startswith("*"):
-        segs = [s for s in y.split(",") if re.search(r"\d{4}", s)] if "–" not in y else [y.split("–")[0]]
-        return ", ".join("* " + qual(s) + re.search(r"\d{4}", s).group() for s in segs)
-    if len(ys) == 1:
-        return approx + ys[0] + ("–?" if "–" in y else "")
-    tail = y.split("–")[-1]
-    q = qual(tail)
-    if q in ("před ", "po "):
-        return f"{approx}{ys[0]} – {q}{ys[-1]}"
-    return f"{approx}{ys[0]}–{q}{ys[-1]}"
+
+    # Split into birth / death halves on spaced en-dash or " – " or "–†" or "–?" or "–" between two distinct dates
+    # Careful: "* cca 1812–1815 – † 13. 2. 1867" has an inner range "1812–1815" and an outer separator " – "
+    birth_part, death_part = y, None
+    if " – " in y:
+        birth_part, death_part = y.split(" – ", 1)
+    elif "–" in y:
+        left, right = y.split("–", 1)
+        # Check if right side is a death part (starts with †, ?, po, před, or a full date, or is > 20 yrs after left)
+        lys = re.findall(r"\d{4}", left)
+        rys = re.findall(r"\d{4}", right)
+        is_birth_uncertainty = (
+            y.startswith("*")
+            and "†" not in right and "?" not in right
+            and not re.search(r"\b(před|po)\b", right)
+            and lys and rys and abs(int(rys[-1]) - int(lys[0])) <= 15
+        )
+        if not is_birth_uncertainty:
+            birth_part, death_part = left, right
+
+    if death_part is None:
+        # Birth only (or multiple children years separated by commas)
+        if y.startswith(("*", "~")):
+            segs = [s for s in y.split(",") if re.search(r"\d{4}", s)]
+            return ", ".join("* " + qual(s) + re.search(r"\d{4}", s).group() for s in segs)
+        return qual(y) + ys[0]
+
+    # Both birth and death sides exist
+    bys = re.findall(r"\d{4}", birth_part)
+    dys = re.findall(r"\d{4}", death_part)
+    b_str = qual(birth_part) + bys[0] if bys else "?"
+    dp = death_part.strip()
+    if dp == "?" or (not dys and "?" in dp):
+        return f"* {b_str}" if birth_part.strip().startswith(("*", "~")) else f"{b_str}–?"
+    if not dys:
+        return f"* {b_str}" if birth_part.strip().startswith(("*", "~")) else b_str
+    dq = qual(death_part)
+    if dq in ("před ", "po "):
+        return f"{b_str} – {dq}{dys[-1]}"
+    return f"{b_str}–{dq}{dys[-1]}"
 
 
 def split_event(text):
@@ -74,10 +114,16 @@ def structure(p):
         f = f.strip()
         if f.startswith("† (pohřeb)"):
             s["burial"] = s["burial"] or f[len("† (pohřeb)"):].strip()
-        elif f.startswith("*") and not s["birth"]:
-            s["birth"] = event_text(f[1:])
-        elif f.startswith("×"):
+        elif re.match(r"^pohřben[ao]?\b", f, re.IGNORECASE) and not s["burial"]:
+            s["burial"] = re.sub(r"^pohřben[ao]?\s*", "", f, flags=re.IGNORECASE).strip()
+        elif f.startswith(("*", "~")) and not s["birth"]:
+            prefix = "křest " if f.startswith("~") else ""
+            s["birth"] = prefix + event_text(f[1:])
+        elif f.startswith(("×", "∞")):
             s["marriages"].append(f[1:].strip())
+        elif re.match(r"^(?:I{1,3}|[1-3])\.\s*[×∞]\s*", f):
+            m_ord = re.match(r"^((?:I{1,3}|[1-3])\.)\s*[×∞]\s*(.*)$", f)
+            s["marriages"].append(f"{m_ord.group(2).strip()} ({m_ord.group(1)} sňatek)")
         elif f.startswith("†") and not s["death"]:
             s["death"] = event_text(f[1:])
         elif f.startswith("roz. ") and not s["roz"]:
@@ -92,7 +138,7 @@ def structure(p):
 
 def birth_years(p):
     for f in p.get("f", []):
-        if f.strip().startswith("*"):
+        if f.strip().startswith(("*", "~")):
             m = re.search(r"\d{4}", f)
             if m:
                 return "* " + m.group()
@@ -101,7 +147,7 @@ def birth_years(p):
 
 def birth_place(p):
     for f in p.get("f", []):
-        if f.strip().startswith("*"):
+        if f.strip().startswith(("*", "~")):
             return split_event(f.strip()[1:])[1]
     return ""
 

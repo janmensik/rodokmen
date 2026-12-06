@@ -37,9 +37,16 @@ function parseDateParts(raw) {
 const knownYears = {};
 const peopleEntries = Object.entries(people);
 
+function birthSourceFor(p) {
+  if (p.details?.birth) return p.details.birth;
+  const rawY = (p.y || p.years || '').trim();
+  if (!rawY || rawY.startsWith('†') || rawY.startsWith('?') || rawY.toLowerCase().startsWith('fl.')) return '';
+  return rawY.split('–')[0];
+}
+
 for (const [slug, p] of peopleEntries) {
-  const b = parseDateParts(p.details?.birth || p.y || p.years);
-  const d = parseDateParts(p.details?.death);
+  const b = parseDateParts(birthSourceFor(p));
+  const d = parseDateParts(p.details?.death || ((p.y || '').trim().startsWith('†') ? p.y : ''));
   if (b.year) knownYears[slug] = b.year;
   else if (d.year) knownYears[slug] = d.year - 65;
 }
@@ -63,13 +70,13 @@ for (let pass = 0; pass < 3; pass++) {
 const peopleData = [];
 
 for (const [slug, p] of peopleEntries) {
-  const bInfo = parseDateParts(p.details?.birth || p.y || p.years);
-  const dInfo = parseDateParts(p.details?.death);
+  const bInfo = parseDateParts(birthSourceFor(p));
+  const dInfo = parseDateParts(p.details?.death || ((p.y || '').trim().startsWith('†') ? p.y : ''));
 
   const birthYear = bInfo.year || knownYears[slug];
   if (!birthYear) continue;
 
-  const isLiving = (p.gen === 0) || (birthYear >= 1935 && !dInfo.year);
+  const isLiving = (p.gen === 0) || (p.k === 11) || (birthYear >= 1935 && !dInfo.year);
   const startStr = bInfo.dateStr || `${birthYear}-01-01`;
   let endStr;
   let estimated = false;
