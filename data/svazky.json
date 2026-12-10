@@ -1664,5 +1664,29 @@
   "popis": "Poděbrady",
   "snimku": 166,
   "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/15572"
+ },
+ "ebad_14605": {
+  "archiv": "SOA Praha – Sbírka matrik",
+  "portal": "eBadatelna",
+  "svazek": "Poděbrady-čs 01, Z 1922–1946, Zi 1922–1946",
+  "popis": "Běrunice, Choťánky, Chvalovice, Hradčany, Hradištko, Kanín, Kluk, Kostelní Lhota, Kouty, Křečkov, Libice nad Cidlinou, Městec Králové, Odřepsy, Okřínek, Opolany, Pátek, Pečky, Písková Lhota, Písty, Poděbrady, Podmoky, Polabec, Předhradí, Přední Lhota, Ratenice, Sadská, Sány, Senice, Skochovice …",
+  "snimku": 128,
+  "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/14605"
+ },
+ "ebad_15577": {
+  "archiv": "SOA Praha – Sbírka matrik",
+  "portal": "eBadatelna",
+  "svazek": "Poděbrady-ev 08, Zi 1895–1949",
+  "popis": "Kluk, Kouty, Křečkov, Malé Zboží, Poděbrady, Polabec, Přední Lhota, Velké Zboží, Vrbová Lhota",
+  "snimku": 63,
+  "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/15577"
+ },
+ "ebad_15552": {
+  "archiv": "SOA Praha – Sbírka matrik",
+  "portal": "eBadatelna",
+  "svazek": "Poděbrady 77, O 1891–1949",
+  "popis": "Kluk, Křečkov, Malé Zboží, Obora, Pátek, Polabec, Přední Lhota, Velké Zboží",
+  "snimku": 327,
+  "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/15552"
  }
 }
