@@ -1252,12 +1252,12 @@ P = {
               r=["luzec_oddani_josef_michl_1835", "vlkov_umrti_josef_michl_1855", "vlkov_oddani_frantisek_cerny_1856", "dobsice_krest_jan_cerny_1860", "podebrady_oddani_jan_cerny_1885"],
               note="Mistr kovářský ve Vlkově čp. 13, syn Josefa Michla z Lovčic čp. 14 a Magdaleny roz. Ježkové. Dne 17. 5. 1835 se v Lužci nad Cidlinou čp. 12 (udán věk 49 let, * cca 1786) oženil s Annou roz. Fialovou z Lužce čp. 12. Zemřel 21. 11. 1855 ve Vlkově čp. 13 (udán věk 80 let, * cca 1775; zaopatřen a pohřben farářem hrabětem Jiřím Kolowratem). Otec Kateřiny provdané Černé a dědeček kováře Jana Černého."),
 
-    243: dict(n="Anna Michlová", y="cca 1813–?", st="doc",
+    243: dict(n="Anna Michlová", y="17. 11. 1813 – po 1855", st="doc",
               otec=486, matka=487,
-              f=["* cca 1813", "× 17. 5. 1835 Lužec nad Cidlinou čp. 12 (Josef Michl)", "dcera Václava Fialy, sedláka v Lužci čp. 12, a Magdaleny roz. Dušánkové"],
+              f=["* 17. 11. 1813 Lužec nad Cidlinou čp. 12 (křest 18. 11. 1813)", "× 17. 5. 1835 Lužec nad Cidlinou čp. 12 (Josef Michl)", "dcera Václava Fialy, sedláka v Lužci čp. 12, a Magdaleny roz. Jiřího Dušánka z Lužce čp. 5"],
               roz="Fialová", bydl="Vlkov čp. 13", puvod="Lužec nad Cidlinou čp. 12",
-              r=["luzec_oddani_josef_michl_1835", "vlkov_oddani_frantisek_cerny_1856", "dobsice_krest_jan_cerny_1860"],
-              note="Narozena kolem r. 1813, dcera sedláka Václava Fialy z Lužce nad Cidlinou čp. 12 a Magdaleny roz. Dušánkové z Lužce čp. 5 (v pozdějších dobšických a vlkovských zápisech 1856/1860 uváděna jako z Lužan). Dne 17. 5. 1835 se v Lužci nad Cidlinou čp. 12 ve věku 22 let provdala za kováře Josefa Michla z Vlkova čp. 13; matka Kateřiny provdané Černé a babička kováře Jana Černého."),
+              r=["luzec_krest_anna_fialova_1813", "luzec_oddani_josef_michl_1835", "vlkov_oddani_frantisek_cerny_1856", "dobsice_krest_jan_cerny_1860"],
+              note="Narozena 17. 11. 1813 (pokřtěna 18. 11. 1813) v Lužci nad Cidlinou čp. 12, dcera sedláka Václava Fialy a Magdaleny roz. Jiřího Dušánka z Lužce čp. 5 (v pozdějších dobšických a vlkovských zápisech 1856/1860 uváděna jako z Lužan). Dne 17. 5. 1835 se v Lužci nad Cidlinou čp. 12 ve věku 22 let provdala za kováře Josefa Michla z Vlkova čp. 13; matka Kateřiny provdané Černé a babička kováře Jana Černého. V úmrtní matrice Vlkova nad Lesy do roku 1871 (sign. 95-13) nenalezena."),
 
     244: dict(n="Václav Hromada st.", y="7. 7. 1793 – 24. 7. 1838", st="doc",
               f=["* 7. 7. 1793 Vyšehořovice čp. 7", "× 4. 2. 1817 Vyšehořovice Alžběta Jirkovská", "† 24. 7. 1838 Vyšehořovice čp. 22 (úbytě)"],
