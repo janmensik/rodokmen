@@ -3558,5 +3558,39 @@
     ],
     "shrnuti": "Dne 17. 11. 1813 se v Lužci nad Cidlinou čp. 12 narodila a 18. 11. 1813 byla pokřtěna Anna Fialová, manželská dcera sedláka Václava Fialy a Magdaleny roz. Jiřího Dušánka z Lužce čp. 5.",
     "odkaz": "https://aron.vychodoceskearchivy.cz/apu/92e97d06-e16e-4cac-a527-9caa5e64a0c8"
+  },
+  {
+    "klic": "ransko_umrti_filipina_holankova_1870",
+    "nazev": "Úmrtí Filipíny (Barbory) Holánkové roz. Slámové (Staré Ransko, 1870)",
+    "druh": "Z",
+    "datum": "12. 10. 1870",
+    "obec": "Staré Ransko čp. 53",
+    "svazek": "89e725fd",
+    "strana": "pag. 298, sn. 153",
+    "vyrez": "vyrezy/ransko_umrti_filipina_holankova_1870.jpg",
+    "zdroj": "zdroje/ransko_umrti_filipina_holankova_1870.jpg",
+    "osoby": [
+      177,
+      176
+    ],
+    "shrnuti": "Dne 12. 10. 1870 zemřela ve Starém Ransku čp. 53 a 14. 10. 1870 byla pohřbena Filipína Holánková (75 let, sešlost věkem), vdova po + Josefovi Holánkovi, zámečníku na Ransku čp. 53.",
+    "odkaz": "https://aron.vychodoceskearchivy.cz/apu/89e725fd-c3ca-4ad0-ad2d-c3a13646dfc0"
+  },
+  {
+    "klic": "dobris_umrti_eva_klaudyova_1843",
+    "nazev": "Úmrtí Evy Klaudyové roz. Patraškové (Dobříš, 1843)",
+    "druh": "Z",
+    "datum": "4. 1. 1843",
+    "obec": "Dobříš čp. 53",
+    "svazek": "ebad_5086",
+    "strana": "pag. 25, sn. 15",
+    "vyrez": "vyrezy/dobris_umrti_eva_klaudyova_1843.jpg",
+    "zdroj": "zdroje/dobris_umrti_eva_klaudyova_1843.jpg",
+    "osoby": [
+      151,
+      150
+    ],
+    "shrnuti": "Dne 4. 1. 1843 zemřela v Dobříši čp. 53 a 6. 1. 1843 byla pohřbena Eva Klaudyová (69 let, sešlost věkem), vdova po + Antonínu Klaudovi, tesaři, rozená Patrašková.",
+    "odkaz": "https://ebadatelna.soapraha.cz/d/5086/15"
   }
 ]
