@@ -3608,5 +3608,38 @@
     ],
     "shrnuti": "Dne 1. 2. 1828 zemřel ve Starém Ransku čp. 33 a 3. 2. 1828 byl pohřben Jan Sláma, tesař, ve věku 75 let (* cca 1753), příčina úmrtí věkem.",
     "odkaz": "https://aron.vychodoceskearchivy.cz/apu/89e725fd-c3ca-4ad0-ad2d-c3a13646dfc0"
+  },
+  {
+    "klic": "vlkov_umrti_magdalena_michlova_1825",
+    "nazev": "Úmrtí Magdaleny Michlové (Vlkov, 1825)",
+    "druh": "Z",
+    "datum": "25. 9. 1825",
+    "obec": "Vlkov nad Lesy čp. 13",
+    "svazek": "1c91af54",
+    "strana": "pag. 61, sn. 60",
+    "vyrez": "vyrezy/vlkov_umrti_magdalena_michlova_1825.jpg",
+    "zdroj": "zdroje/vlkov_umrti_magdalena_michlova_1825.jpg",
+    "osoby": [
+      485,
+      484
+    ],
+    "shrnuti": "Dne 25. 9. 1825 zemřela ve Vlkově nad Lesy čp. 13 a 27. 9. 1825 byla pohřbena Magdalena, manželka výměnkáře Josefa Michla, ve věku 68 let (* cca 1757).",
+    "odkaz": "https://aron.vychodoceskearchivy.cz/apu/1c91af54-d72b-4a4a-8ed7-fbd5a4702f35"
+  },
+  {
+    "klic": "vlkov_umrti_josef_michl_1828",
+    "nazev": "Úmrtí Josefa Michla st. (Vlkov, 1828)",
+    "druh": "Z",
+    "datum": "18. 3. 1828",
+    "obec": "Vlkov nad Lesy čp. 13",
+    "svazek": "1c91af54",
+    "strana": "sn. 61",
+    "vyrez": "vyrezy/vlkov_umrti_josef_michl_1828.jpg",
+    "zdroj": "zdroje/vlkov_umrti_josef_michl_1828.jpg",
+    "osoby": [
+      484
+    ],
+    "shrnuti": "Dne 18. 3. 1828 zemřel ve Vlkově nad Lesy čp. 13 a 20. 3. 1828 byl pohřben Josef Michl, zasloužilý kovář a obyvatel ve Vlkově (udán zjevně nadsazený věk 105 let, příčina úmrtí stářím).",
+    "odkaz": "https://aron.vychodoceskearchivy.cz/apu/1c91af54-d72b-4a4a-8ed7-fbd5a4702f35"
   }
 ]

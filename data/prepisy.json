@@ -1353,5 +1353,15 @@
   "ransko_umrti_jan_slama_1828": {
     "prepis": "Annus Domini 1828 | Feb. 1 | 3 | Nro. 33 | Jan Slama tesař | kat. 1 | muž. 1 | 75 let | č. 4 | wěkem | providit Joan. Hajek Cap., sepel. Fr. Schuberth Curatus.",
     "preklad": ""
+  },
+  "vlkov_umrti_magdalena_michlova_1825": {
+    "jazyk": "čeština/latina",
+    "transkripce": "Septembr. 25 m. / 27 p. | Nro 13. | Magdalena manželka Jozefa Michla wegměnkáře. | 1 [katolička], 1 [ženského], 68 [let] | wěkem ut sched. Nro XXXIX. | sacr. prov. ac. sepel. idem.",
+    "preklad": "25. září 1825 zemřela, 27. pohřbena, čp. 13: Magdalena, manželka výměnkáře Josefa Michla; katolička, 68 let, příčina úmrtí věkem (dle úmrtního lístku č. XXXIX); zaopatřil a pohřbil týž."
+  },
+  "vlkov_umrti_josef_michl_1828": {
+    "jazyk": "čeština/latina",
+    "transkripce": "Anno 1828. Martius m. 18 / sep. 20 | Nro 13 | Jozef Michel zaslužilý ... bitý [bývalý] obzwláště na Wlkowě | 1 [katolík], 1 [mužského], 105 [let] | Stářj. ut scheda Nro 31. | sac: prov: et sepel: P. Wen: Rychtera",
+    "preklad": "18. března 1828 zemřel, 20. pohřben, čp. 13: Josef Michl, zasloužilý (bývalý) obyvatel zvláště ve Vlkově; katolík, udáno 105 let, příčina úmrtí stářím (dle úmrtního lístku č. 31); zaopatřil a pohřbil P. Václav Rychtera."
   }
 }
