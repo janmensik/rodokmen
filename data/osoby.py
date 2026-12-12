@@ -798,25 +798,25 @@ P = {
 
     # 7. generace (128–143, 170–175, 242–255)
 
-    128: dict(n="František Menšík", y="", st="doc",
+    128: dict(n="František Menšík", y="* ~1758/1760 – † 6. 4. 1822", st="doc",
 
-              f=["× Anna Dvořáková"],
+              f=["~ 21. 2. 1758 (?) Jistebnice", "× 14. 11. 1785 Jistebnice čp. 119 (Anna Dvořáková)", "† 6. 4. 1822 Jistebnice čp. 165 (62 let, zapálení koliky)"],
 
-              zam="měšťan a řezník v Jistebnici", puvod="Jistebnice",
+              zam="měšťan a řezník v Jistebnici", bydl="Jistebnice čp. 119 a 165", puvod="Jistebnice",
 
-              r=["jistebnice_krest_josef_mensik_1800", "jistebnice_krest_josef_mensik_1832", "jistebnice_oddani_josef_mensik_1865"],
+              r=["jistebnice_krest_frantisek_mensik_1758", "jistebnice_oddani_frantisek_mensik_1785", "jistebnice_krest_josef_mensik_1800", "jistebnice_umrti_frantisek_mensik_1822", "jistebnice_krest_josef_mensik_1832", "jistebnice_oddani_josef_mensik_1865"],
 
-              note="Měšťan a řezník v Jistebnici (čp. 119), otec pekaře Josefa Menšíka. V křtu syna Josefa 1800 zapsán František Menšík (Franz Menssjk), v křtu vnuka Josefa 1832 Faustin, v oddací matrice vnuka 1865 František."),
+              note="Měšťan a řezník v Jistebnici (čp. 119, později čp. 165), otec pekaře Josefa Menšíka. Dne 14. 11. 1785 se v Jistebnici čp. 119 (uveden věk 24 let) oženil s 18letou Annou Dvořákovou; zemřel náhle 6. 4. 1822 v čp. 165 ve věku 62 let na zapálení koliky (pohřben 8. 4. u sv. Michala). Jediným Františkem Menšíkem v jistebnickém indexu narozených 1754–1770 je Franciscus Ferdinandus (~ 21. 2. 1758, syn Josefa Menšíka a Alžběty; rozdíl 2–3 let oproti sňatku a úmrtí). V křtu syna Josefa 1800 zapsán František Menšík (Franz Menssjk), v křtu vnuka Josefa 1832 Faustin, v oddací matrice vnuka 1865 František."),
 
-    129: dict(n="Anna Menšíková", y="", st="doc",
+    129: dict(n="Anna Menšíková", y="* cca 1767 – † 3. 5. 1827", st="doc",
 
-              f=["× František Menšík"],
+              f=["* cca 1767", "× 14. 11. 1785 Jistebnice čp. 119 (František Menšík)", "† 3. 5. 1827 Jistebnice čp. 165 (vdova, 60 let)"],
 
-              roz="Dvořáková", puvod="Jistebnice",
+              roz="Dvořáková", bydl="Jistebnice čp. 119 a 165", puvod="Jistebnice",
 
-              r=["jistebnice_krest_josef_mensik_1800", "jistebnice_krest_josef_mensik_1832", "jistebnice_oddani_josef_mensik_1865"],
+              r=["jistebnice_oddani_frantisek_mensik_1785", "jistebnice_krest_josef_mensik_1800", "jistebnice_umrti_anna_mensikova_1827", "jistebnice_krest_josef_mensik_1832", "jistebnice_oddani_josef_mensik_1865"],
 
-              note="Manželka řezníka Františka Menšíka z Jistebnice, matka pekaře Josefa Menšíka."),
+              note="Manželka řezníka Františka Menšíka z Jistebnice (oddáni 14. 11. 1785 v čp. 119, nevěsta 18 let), matka pekaře Josefa Menšíka. Zemřela jako vdova a zdejší sousedka dne 3. 5. 1827 v Jistebnici čp. 165 ve věku 60 let (* cca 1767; v matrice narozených dvě kandidátky: Anna Ludmila * 26. 9. 1765 město Jistebnice a Anna * 7. 12. 1767 Modlíkov)."),
 
     130: dict(n="František Horych", y="* 1768", st="doc",
 
@@ -1326,6 +1326,26 @@ P = {
 
 
     # 8. generace (144–147, 260, 262, 264, 266, 310, 311, 316–319, 342, 352–363, 510)
+
+    256: dict(n="Josef Menšík", y="před 1738–?", st="prob",
+
+              f=["× Alžběta", "otec Františka Ferdinanda Menšíka (~ 21. 2. 1758 Jistebnice)"],
+
+              puvod="Jistebnice",
+
+              r=["jistebnice_krest_frantisek_mensik_1758"],
+
+              note="Pravděpodobný otec řezníka Františka Menšíka (#128): v matrice Jistebnice 6 (sn. 119) je 21. 2. 1758 pokřtěn Franciscus Ferdinandus, jediný František Menšík v jistebnickém indexu 1754–1770, jako syn Josefa Menšíka a Alžběty z Jistebnice. Vedeno jako prob do ověření věku #128 z jeho úmrtního zápisu (při sňatku 1785 udáno 24 let, což je o 3 roky méně)."),
+
+    257: dict(n="Alžběta Menšíková", y="před 1740–?", st="prob",
+
+              f=["× Josef Menšík", "matka Františka Ferdinanda Menšíka (~ 21. 2. 1758 Jistebnice)"],
+
+              puvod="Jistebnice",
+
+              r=["jistebnice_krest_frantisek_mensik_1758"],
+
+              note="Manželka Josefa Menšíka z Jistebnice, pravděpodobná matka řezníka Františka Menšíka (#128, ~ 21. 2. 1758). Vedeno jako prob do ověření úmrtí #128."),
 
     260: dict(n="Jan Horych", y="před 1748–?", st="doc",
 

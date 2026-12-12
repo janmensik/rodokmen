@@ -3641,5 +3641,45 @@
     ],
     "shrnuti": "Dne 18. 3. 1828 zemřel ve Vlkově nad Lesy čp. 13 a 20. 3. 1828 byl pohřben Josef Michl, zasloužilý kovář a obyvatel ve Vlkově (udán zjevně nadsazený věk 105 let, příčina úmrtí stářím).",
     "odkaz": "https://aron.vychodoceskearchivy.cz/apu/1c91af54-d72b-4a4a-8ed7-fbd5a4702f35"
+  },
+  {
+    "klic": "jistebnice_oddani_frantisek_mensik_1785",
+    "svazek": "trebon_4515",
+    "snimek": 3,
+    "druh": "O",
+    "datum": "14. 11. 1785",
+    "nazev": "Sňatek Františka Menšíka a Anny Dvořákové",
+    "shrnuti": "František Menšík (24 let, svobodný, * cca 1761, Jistebnice čp. 119) a Anna Dvořáková (18 let, svobodná, * cca 1767). Oddáni 14. 11. 1785 v Jistebnici P. Demetriem Minoritou; svědkové hejtman P. Jozef Maděra a soused Václav Hron.",
+    "odkaz": "https://digi.ceskearchivy.cz/4515/3"
+  },
+  {
+    "klic": "jistebnice_krest_frantisek_mensik_1758",
+    "svazek": "trebon_4503",
+    "snimek": 119,
+    "druh": "N",
+    "datum": "21. 2. 1758",
+    "nazev": "Křest Františka Ferdinanda Menšíka (kandidát #128)",
+    "shrnuti": "Dne 21. 2. 1758 pokřtěn v Jistebnici Franciscus Ferdinandus, manželský syn Josefa Menšíka (Josephi Menschik) a Alžběty (Elisabethae), poddaných jistebnických; kmotr pan František Roth, svědkové Ferdinand Strnad, Veronika Jelínková, František Baušek a Anna Partschová. Jediný František Menšík v rejstříku Jistebnice 1754–1770 (při sňatku 1785 udáno 24 let = rozdíl 3 roky).",
+    "odkaz": "https://digi.ceskearchivy.cz/4503/119"
+  },
+  {
+    "klic": "jistebnice_umrti_frantisek_mensik_1822",
+    "svazek": "trebon_4523",
+    "snimek": 23,
+    "druh": "Z",
+    "datum": "6. 4. 1822",
+    "nazev": "Úmrtí Františka Menšíka",
+    "shrnuti": "Dne 6. 4. 1822 zemřel v Jistebnici čp. 165 (pohřben 8. 4. u sv. Michala kurátem Janem Pavlem Kaffkou) František Menšík, zdejší měšťan, ve věku 62 let (* cca 1760), na zapálení koliky (nezaopatřen).",
+    "odkaz": "https://digi.ceskearchivy.cz/4523/23"
+  },
+  {
+    "klic": "jistebnice_umrti_anna_mensikova_1827",
+    "svazek": "trebon_4523",
+    "snimek": 34,
+    "druh": "Z",
+    "datum": "3. 5. 1827",
+    "nazev": "Úmrtí Anny Menšíkové",
+    "shrnuti": "Dne 3. 5. 1827 zemřela v Jistebnici čp. 165 (pohřbena 5. 5. kurátem Janem Pavlem Kaffkou) Anna ovdovělá Menšíková, zdejší sousedka, ve věku 60 let (* cca 1767), na náhlé nastuzení / nachladnější nastažení (nezaopatřena).",
+    "odkaz": "https://digi.ceskearchivy.cz/4523/34"
   }
 ]

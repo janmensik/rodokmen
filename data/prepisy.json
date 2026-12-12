@@ -1363,5 +1363,21 @@
     "jazyk": "čeština/latina",
     "transkripce": "Anno 1828. Martius m. 18 / sep. 20 | Nro 13 | Jozef Michel zaslužilý ... bitý [bývalý] obzwláště na Wlkowě | 1 [katolík], 1 [mužského], 105 [let] | Stářj. ut scheda Nro 31. | sac: prov: et sepel: P. Wen: Rychtera",
     "preklad": "18. března 1828 zemřel, 20. pohřben, čp. 13: Josef Michl, zasloužilý (bývalý) obyvatel zvláště ve Vlkově; katolík, udáno 105 let, příčina úmrtí stářím (dle úmrtního lístku č. 31); zaopatřil a pohřbil P. Václav Rychtera."
+  },
+  "jistebnice_oddani_frantisek_mensik_1785": {
+    "orig": "[Rok, měsíc, den] 1785, November 14.\n[Nro domu] 119\n[Ženich] František Mensík | katolického 1 | léta věku 24 | svobodný 1\n[Nevěsta] Anna Dwořákowa | katolického 1 | léta věku 18 | svobodná 1\n[Oddávající] copulavit P. Demetrius Minorita\n[Svědkové] P. Jozef Maděra, Hejtman; Wácslaw Hron, Soused.",
+    "cs": "Dne 14. listopadu 1785 byli v Jistebnici (čp. 119) oddáni František Menšík (katolík, 24 let, svobodný, * cca 1761) a Anna Dvořáková (katolička, 18 let, svobodná, * cca 1767). Oddal je P. Demetrius, minorita; svědky byli pan Jozef Maděra (hejtman) a Václav Hron (soused)."
+  },
+  "jistebnice_krest_frantisek_mensik_1758": {
+    "orig": "[Ao 1758, Mense Februario] 21. Baptizatus est Franciscus Ferdinandus filius legitimus Josephi Menschik et Elisabethæ cjugis [conjugis] ejus subditor[um] Gistebnitzium. Levans D. Franciscus Roth. Testes Ferdinandus Strnad, Veronica Gelinkova, Franciscus Bauschek, Anna Partschova. [Okraj: Gistebnitz]",
+    "cs": "Dne 21. února 1758 byl v Jistebnici pokřtěn František Ferdinand, manželský syn Josefa Menšíka a jeho manželky Alžběty, poddaných jistebnických. Kmotrem (levans) byl pan František Roth, svědky Ferdinand Strnad, Veronika Jelínková, František Baušek a Anna Partschová."
+  },
+  "jistebnice_umrti_frantisek_mensik_1822": {
+    "orig": "[Rok 1822, Aprilis] 6. [úmrtí] 8. [pohřeb] | Nro 165 | [Místo] Gistebnica [Detto] | [Jméno zemřelého] Frantjssek Menssjk zdeyssj Messtian | [Pohlaví] m. 1 | [Stáří] Léta 62 | [Nemoc neb způsob smrti] Umřel na Zapalenj Coliky | [Kdo zaopatřoval] 0 | [Kdo pochovával] Idem [Joannes Paulus Kaffka curatus] | [Kde] u S. Michala.",
+    "cs": "Dne 6. dubna 1822 zemřel v Jistebnici čp. 165 a 8. dubna byl u sv. Michala kurátem Janem Pavlem Kaffkou pohřben František Menšík, zdejší měšťan, ve věku 62 let, na zapálení koliky (zemřel náhle bez zaopatření)."
+  },
+  "jistebnice_umrti_anna_mensikova_1827": {
+    "orig": "[Rok 1827, Majus] 3. [úmrtí] 5. [pohřeb] | Nro 165 | [Jméno zemřelého] Anna owdowila Menssykowa Sausedka zdeyssy | [Náboženství] kat. 1 | [Pohlaví] ž. 1 | [Stáří] Léta 60 | [Nemoc neb způsob smrti] Umřela Nachladneyssj (?) Nastazenj | [Kdo zaopatřoval] 0 | [Kdo pochovával] Sepelivi ego Joannes Paulus Kaffka curatus.",
+    "cs": "Dne 3. května 1827 zemřela v Jistebnici čp. 165 a 5. května byla kurátem Janem Pavlem Kaffkou pohřbena Anna ovdovělá Menšíková, zdejší sousedka, ve věku 60 let (* cca 1767), na náhlé nastuzení / nachladnější nastažení (nezaopatřena)."
   }
 }
