@@ -1668,5 +1668,41 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "blazkov_oddani_frantisek_falsky_1819": {
+  "boxes": [
+   [
+    0.01,
+    0.4,
+    0.99,
+    0.92
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "zvole_oddani_frantisek_hamrik_1802": {
+  "boxes": [
+   [
+    0.01,
+    0.04,
+    0.99,
+    0.95
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "blazkov_krest_frantisek_hamrik_1827": {
+  "boxes": [
+   [
+    0.01,
+    0.04,
+    0.99,
+    0.96
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }

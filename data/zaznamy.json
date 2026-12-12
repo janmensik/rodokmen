@@ -3681,5 +3681,35 @@
     "nazev": "Úmrtí Anny Menšíkové",
     "shrnuti": "Dne 3. 5. 1827 zemřela v Jistebnici čp. 165 (pohřbena 5. 5. kurátem Janem Pavlem Kaffkou) Anna ovdovělá Menšíková, zdejší sousedka, ve věku 60 let (* cca 1767), na náhlé nastuzení / nachladnější nastažení (nezaopatřena).",
     "odkaz": "https://digi.ceskearchivy.cz/4523/34"
+  },
+  {
+    "klic": "blazkov_oddani_frantisek_falsky_1819",
+    "svazek": "mza_7349",
+    "snimek": 75,
+    "druh": "O",
+    "datum": "27. 2. 1819",
+    "nazev": "Sňatek Františka Falského a Kateřiny Mišníčkové",
+    "shrnuti": "Dne 27. 2. 1819 oddáni v Blažkově (čp. 10) František Falský (25 let, * cca 1794, syn Jana Falského, hostinského ze Zvole čp. 10) a Kateřina Mišníčková (32 let, * cca 1787, dcera po + Ignáci Mišníčkovi, svobodníkovi z Blažkova čp. 28). Svědkové František Hamřík (svobodník z Blažkova) a Matěj Ondruška (svobodník z Olešné).",
+    "odkaz": "https://www.mza.cz/actapublica/matrika/detail/7349?strana=75"
+  },
+  {
+    "klic": "zvole_oddani_frantisek_hamrik_1802",
+    "svazek": "mza_7347",
+    "snimek": 86,
+    "druh": "O",
+    "datum": "23. 11. 1802",
+    "nazev": "Sňatek Františka Hamříka a Terezie Maučkové",
+    "shrnuti": "Dne 23. 11. 1802 oddáni ve Zvoli (čp. 14) František Hamřík (21 let, * cca 1781, syn Jana Hamříka, svobodného zahradníka z Blažkova) a Terezie Maučková (18 let, * cca 1784, evangelická dcera Václava Maučky, mlynáře z Dolní Zvole čp. 65). Svědkové Šimon Děkan (?) svobodný sedlák a Josef Bílý rychtář ze Zvole.",
+    "odkaz": "https://www.mza.cz/actapublica/matrika/detail/7347?strana=86"
+  },
+  {
+    "klic": "blazkov_krest_frantisek_hamrik_1827",
+    "svazek": "mza_7349",
+    "snimek": 43,
+    "druh": "N",
+    "datum": "14. 10. 1827",
+    "nazev": "Narození a křest Františka Hamříka ml.",
+    "shrnuti": "Dne 14. 10. 1827 narozen a 15. 10. pokřtěn v Blažkově čp. 14 František Hamřík, manželský syn svobodníka Františka Hamříka a Terezie, dcery zesnulého Václava Maučky, mlynáře ze Zvole (opravuje dřívější mylné čtení jména matky jako Augustina Valoušková).",
+    "odkaz": "https://www.mza.cz/actapublica/matrika/detail/7349?strana=43"
   }
 ]
