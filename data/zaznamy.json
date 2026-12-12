@@ -3851,5 +3851,55 @@
     "nazev": "Narození a křest Anny Šatavové (Šatrové)",
     "shrnuti": "Dne 6. 1. 1789 pokřtěna v Koupě čp. 43 (farnost Bělčice) kurátem Jakubem Kočem Anna, manželská dcera podruha Pavla Šatavy (#282) a Alžběty (#283, roz. Křížkové). Kmotři Kateřina Šatavová selka z Koupě a Jan.",
     "odkaz": "https://digi.ceskearchivy.cz/2091/116"
+  },
+  {
+    "klic": "olesenka_oddani_tomas_sima_1807",
+    "svazek": "3e8de13b",
+    "snimek": 112,
+    "druh": "O",
+    "datum": "18. 1. 1807",
+    "nazev": "Sňatek Tomáše Šímy a Marie Halíkové",
+    "shrnuti": "Dne 18. 1. 1807 oddáni v Olešence čp. 25 (farnost Přibyslav): Tomáš Šíma (30 let, * cca 1777, syn + Vojtěcha Šímy) a Marie (20 let, * 6. 2. 1785, dcera Ondřeje Halíka). Svědkové Martin Strašil a Vít Dušek.",
+    "odkaz": "https://aron.vychodoceskearchivy.cz/apu/3e8de13b-d35f-45e3-9c4f-827af504aa81/dao/3e8de13b-d35f-45e3-9c4f-827af504aa81/file/8ef745b3-746d-4f8d-b07f-b53343090e32"
+  },
+  {
+    "klic": "olesenka_krest_marie_halikova_1785",
+    "svazek": "3e8de13b",
+    "snimek": 4,
+    "druh": "N",
+    "datum": "6. 2. 1785",
+    "nazev": "Narození a křest Marie Anny Halíkové",
+    "shrnuti": "Dne 6. 2. 1785 pokřtěna v Olešence čp. 25 (farnost Přibyslav) kaplanem Františkem Rossolem Marie Anna Halíková, manželská dcera sedláka Ondřeje Halíka (#362) a Kateřiny roz. Duškové (#363).",
+    "odkaz": "https://aron.vychodoceskearchivy.cz/apu/3e8de13b-d35f-45e3-9c4f-827af504aa81/dao/3e8de13b-d35f-45e3-9c4f-827af504aa81/file/5c46ec2c-1ec5-4239-85fd-2bab41a01489"
+  },
+  {
+    "klic": "ponikla_krest_michal_tomicek_1759",
+    "svazek": "83667bdd",
+    "snimek": 60,
+    "druh": "N",
+    "datum": "31. 8. 1759",
+    "nazev": "Narození a křest Jana Michala Tomíčka",
+    "shrnuti": "Dne 31. 8. 1759 pokřtěn v Poniklé kaplanem Ignácem Rudolfem Jan Michal (Michal Tomíček, #304), manželský syn sedláka Jana Tomíčka (#608) a Johany (#609).",
+    "odkaz": "https://aron.vychodoceskearchivy.cz/apu/83667bdd-dfc6-4a3a-8551-162e7f2d68b8/dao/83667bdd-dfc6-4a3a-8551-162e7f2d68b8/file/6474d5e0-5ae2-4178-adb9-59e756423daa"
+  },
+  {
+    "klic": "ponikla_krest_jerolim_skalsky_1769",
+    "svazek": "83667bdd",
+    "snimek": 149,
+    "druh": "N",
+    "datum": "1. 7. 1769",
+    "nazev": "Narození a křest Jerolíma Skalského",
+    "shrnuti": "Dne 1. 7. 1769 pokřtěn v Poniklé Jerolím Skalský (#306), vlastní syn Jana Skalského (#612) a matky Alžběty (#613).",
+    "odkaz": "https://aron.vychodoceskearchivy.cz/apu/83667bdd-dfc6-4a3a-8551-162e7f2d68b8/dao/83667bdd-dfc6-4a3a-8551-162e7f2d68b8/file/3fc9eba8-13c7-4121-bcb3-2746f403e2ba"
+  },
+  {
+    "klic": "ponikla_krest_johana_noskova_1777",
+    "svazek": "b89947bc",
+    "snimek": 56,
+    "druh": "N",
+    "datum": "19. 8. 1777",
+    "nazev": "Narození a křest Johany Alžběty Noskové",
+    "shrnuti": "Dne 19. 8. 1777 pokřtěna v Poniklé čp. 28 kaplanem P. Josefem Bílým Johana Alžběta Nosková (#307), manželská dcera chalupníka Ignáce Noska (#614) a Marie (#615).",
+    "odkaz": "https://aron.vychodoceskearchivy.cz/apu/b89947bc-dc0e-49b4-8449-f4abeae3813a/dao/b89947bc-dc0e-49b4-8449-f4abeae3813a/file/afdbd06a-48ae-419a-bc70-87797ffd8aa8"
   }
 ]
