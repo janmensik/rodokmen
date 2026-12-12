@@ -1788,5 +1788,29 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "chlumetin_krest_anna_novakova_1814": {
+  "boxes": [
+   [
+    0.01,
+    0.05,
+    0.99,
+    0.95
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "svratouch_oddani_frantisek_novak_1805": {
+  "boxes": [
+   [
+    0.01,
+    0.05,
+    0.99,
+    0.95
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }

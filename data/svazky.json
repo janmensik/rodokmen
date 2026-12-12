@@ -1744,5 +1744,21 @@
     "popis": "Matrika farnosti Zvole (Zvole, Olešínky; 150 snímků)",
     "snimku": 150,
     "url": "https://www.mza.cz/actapublica/matrika/detail/7347"
+  },
+  "mza_7102": {
+    "archiv": "MZA Brno – Actapublica",
+    "portal": "www.mza.cz/actapublica",
+    "svazek": "Svratka sign. 16272 • N 1784–1819",
+    "popis": "Kniha narozených římskokatolické farnosti Svratka (233 snímků)",
+    "snimku": 233,
+    "url": "https://www.mza.cz/actapublica/matrika/detail/7102"
+  },
+  "mza_7112": {
+    "archiv": "MZA Brno – Actapublica",
+    "portal": "www.mza.cz/actapublica",
+    "svazek": "Svratka sign. 16289 • O 1784–1819",
+    "popis": "Kniha oddaných římskokatolické farnosti Svratka (72 snímků)",
+    "snimku": 72,
+    "url": "https://www.mza.cz/actapublica/matrika/detail/7112"
   }
 }
