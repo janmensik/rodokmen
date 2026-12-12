@@ -818,25 +818,19 @@ P = {
 
               note="Manželka řezníka Františka Menšíka z Jistebnice (oddáni 14. 11. 1785 v čp. 119, nevěsta 18 let), matka pekaře Josefa Menšíka. Zemřela jako vdova a zdejší sousedka dne 3. 5. 1827 v Jistebnici čp. 165 ve věku 60 let (* cca 1767; v matrice narozených dvě kandidátky: Anna Ludmila * 26. 9. 1765 město Jistebnice a Anna * 7. 12. 1767 Modlíkov)."),
 
-    130: dict(n="František Horych", y="* 1768", st="doc",
-
-              f=["* 1. 8. 1768 Jistebnice", "× 18. 1. 1791 Jistebnice (Barbora Dědová)"],
-
+    130: dict(n="František Horych", y="* 31. 7. 1769", st="doc",
+              otec=260, matka=261,
+              f=["* 31. 7. 1769, ~ 1. 8. 1769 Jistebnice", "× 18. 1. 1791 Jistebnice (Barbora Dědová)"],
               zam="mistr zednický a měšťan v Jistebnici", puvod="Jistebnice",
+              r=["jistebnice_krest_frantisek_horych_1769", "jistebnice_oddani_frantisek_horych_1791", "jistebnice_krest_josef_mensik_1800", "jistebnice_oddani_josef_mensik_1828", "jistebnice_krest_josef_mensik_1832", "jistebnice_oddani_josef_mensik_1865"],
+              note="Měšťan a mistr zednický v Jistebnici (čp. 136 a čp. 86), syn zednického mistra Jana Horycha a Anny. Narozen 31. 7. 1769 (pokřtěn 1. 8. 1769 jako František Jan v chrámu sv. Michala v Jistebnici). Dne 18. 1. 1791 byl v Jistebnici oddán s Barborou Dědovou. V roce 1800 byl kmotrem při křtu Josefa Menšíka st. (* 1800 čp. 119), který se později v roce 1828 oženil s jeho dcerou Barborou."),
 
-              r=["jistebnice_oddani_frantisek_horych_1791", "jistebnice_krest_josef_mensik_1800", "jistebnice_oddani_josef_mensik_1828", "jistebnice_krest_josef_mensik_1832", "jistebnice_oddani_josef_mensik_1865"],
-
-              note="Měšťan a mistr zednický v Jistebnici (čp. 136 a čp. 86), syn zednického mistra Jana Horycha. Narozen 1. 8. 1768 v Jistebnici. Dne 18. 1. 1791 byl ve věku 22 let v chrámu sv. Michaela v Jistebnici oddán s 24letou Barborou Dědovou. V roce 1800 byl kmotrem při křtu Josefa Menšíka st. (* 1800 čp. 119), který se později v roce 1828 oženil s jeho dcerou Barborou."),
-
-    131: dict(n="Barbora Horychová", y="* 1766", st="doc",
-
-              f=["* 2. 12. 1766 Jistebnice čp. 136", "× 18. 1. 1791 Jistebnice (František Horych)"],
-
+    131: dict(n="Barbora Horychová", y="* 1. 12. 1767", st="doc",
+              otec=262, matka=263,
+              f=["* 1. 12. 1767, ~ 2. 12. 1767 Jistebnice čp. 136", "× 18. 1. 1791 Jistebnice (František Horych)"],
               roz="Dědová", puvod="Jistebnice čp. 136",
-
-              r=["jistebnice_oddani_frantisek_horych_1791", "jistebnice_oddani_josef_mensik_1828", "jistebnice_krest_josef_mensik_1832", "jistebnice_oddani_josef_mensik_1865"],
-
-              note="Manželka zednického mistra Františka Horycha z Jistebnice, dcera jistebnického měšťana Jana Děda z čp. 136. Narozena 2. 12. 1766 v Jistebnici. Dne 18. 1. 1791 byla v Jistebnici oddána s 22letým Františkem Horychem. Matka Barbory Menšíkové roz. Horychové (* 1801)."),
+              r=["jistebnice_krest_barbora_dedova_1767", "jistebnice_oddani_frantisek_horych_1791", "jistebnice_oddani_josef_mensik_1828", "jistebnice_krest_josef_mensik_1832", "jistebnice_oddani_josef_mensik_1865"],
+              note="Manželka zednického mistra Františka Horycha z Jistebnice, dcera jistebnického měšťana Jana Děda a Terezie. Narozena 1. 12. 1767 (pokřtěna 2. 12. 1767 jako Barbora Anna v Jistebnici). Dne 18. 1. 1791 byla v Jistebnici oddána s Františkem Horychem. Matka Barbory Menšíkové roz. Horychové (* 1801)."),
 
     132: dict(n="Antonín Šmedla st.", y="* cca 1771", st="doc",
 
@@ -848,15 +842,12 @@ P = {
 
               note="Mistr punčochářský v Jistebnici, původem z Brandýsa nad Labem, syn zemřelého Josefa Šmedly. Oddán 17. 11. 1793 v Jistebnici s Annou Kostkovou (v matrice zapsán ve věku 22 let). Otec punčocháře a kostelníka Antonína Šmedly ml."),
 
-    133: dict(n="Anna Šmedlová", y="* cca 1769", st="doc",
-
-              f=["* cca 1769 Jistebnice", "× 17. 11. 1793 Jistebnice Antonín Šmedla"],
-
+    133: dict(n="Anna Šmedlová", y="* 8. 3. 1766", st="doc",
+              otec=266, matka=267,
+              f=["* 8. 3. 1766, ~ 9. 3. 1766 Jistebnice čp. 30", "× 17. 11. 1793 Jistebnice Antonín Šmedla"],
               roz="Kostková", puvod="Jistebnice",
-
-              r=["jistebnice_oddani_antonin_smedla_1793", "jistebnice_krest_marie_smedlova_1835", "jistebnice_oddani_josef_mensik_1865"],
-
-              note="Dcera Jana Kostky z Jistebnice čp. 30. Oddána 17. 11. 1793 v Jistebnici ve věku 24 let s punčochářem Antonínem Šmedlou z Brandýsa."),
+              r=["jistebnice_krest_anna_kostkova_1766", "jistebnice_oddani_antonin_smedla_1793", "jistebnice_krest_marie_smedlova_1835", "jistebnice_oddani_josef_mensik_1865"],
+              note="Manželka punčocháře Antonína Šmedly, dcera jistebnického měšťana Jana Kostky a Kateřiny. Narozena 8. 3. 1766 (pokřtěna 9. 3. 1766 jako Anna Marie). Dne 17. 11. 1793 se v Jistebnici čp. 30 provdala za punčocháře Antonína Šmedlu (v oddací matrice zapsán věk 24 let)."),
 
     134: dict(n="Václav Šebele", y="", st="doc",
 
@@ -1354,25 +1345,29 @@ P = {
 
               note="Manželka Josefa Menšíka z Jistebnice, pravděpodobná matka řezníka Františka Menšíka (#128, ~ 21. 2. 1758). Vedeno jako prob do ověření úmrtí #128."),
 
-    260: dict(n="Jan Horych", y="před 1748–?", st="doc",
-
-              f=["měšťan a mistr zednický v Jistebnici", "otec Františka Horycha (* 1768)"],
-
+    260: dict(n="Jan Horych", y="před 1749–?", st="doc",
+              f=["× Anna", "měšťan a mistr zednický v Jistebnici", "otec Františka Horycha (* 31. 7. 1769)"],
               zam="měšťan a mistr zednický v Jistebnici", puvod="Jistebnice",
+              r=["jistebnice_krest_frantisek_horych_1769", "jistebnice_oddani_frantisek_horych_1791"],
+              note="Měšťan a mistr zednický v Jistebnici, poddaný k jistebnickému panství, manžel Anny. Otec zednického mistra Františka Horycha (* 31. 7. 1769)."),
 
-              r=["jistebnice_oddani_frantisek_horych_1791"],
-
-              note="Měšťan a mistr zednický v Jistebnici, poddaný k jistebnickému panství. Otec jistebnického zednického mistra Františka Horycha (* 1768). Doložen v synově oddacím zápisu roku 1791 (Horich Joan. civis murarius)."),
+    261: dict(n="Anna Horychová", y="před 1751–?", st="doc",
+              f=["× Jan Horych", "matka Františka Horycha (* 31. 7. 1769)"],
+              bydl="Jistebnice", puvod="Jistebnice",
+              r=["jistebnice_krest_frantisek_horych_1769"],
+              note="Manželka zednického mistra Jana Horycha v Jistebnici, matka Františka Jana Horycha (* 31. 7. 1769)."),
 
     262: dict(n="Jan Děd", y="† před 1791", st="doc",
-
-              f=["měšťan v Jistebnici čp. 136", "† před 18. 1. 1791", "otec Barbory provdané Horychové (* 1766)"],
-
+              f=["× Terezie", "měšťan v Jistebnici čp. 136", "† před 18. 1. 1791", "otec Barbory provdané Horychové (* 1. 12. 1767)"],
               bydl="Jistebnice čp. 136", puvod="Jistebnice",
+              r=["jistebnice_krest_barbora_dedova_1767", "jistebnice_oddani_frantisek_horych_1791"],
+              note="Měšťan v Jistebnici čp. 136, manžel Terezie, otec Barbory Horychové roz. Dědové (* 1. 12. 1767). V době svatby dcery v lednu 1791 již po smrti."),
 
-              r=["jistebnice_oddani_frantisek_horych_1791"],
-
-              note="Měšťan v Jistebnici čp. 136, otec Barbory Dědové (* 1766) provdané Horychové. V oddacím zápise své dcery z 18. 1. 1791 je doložen jako již zemřelý (defunctus Joannes Děd, civis Jistebnicensis)."),
+    263: dict(n="Terezie Dědová", y="před 1749–?", st="doc",
+              f=["× Jan Děd", "matka Barbory Horychové roz. Dědové (* 1. 12. 1767)"],
+              bydl="Jistebnice čp. 136", puvod="Jistebnice",
+              r=["jistebnice_krest_barbora_dedova_1767"],
+              note="Manželka Jana Děda v Jistebnici, matka Barbory Anny Dědové (* 1. 12. 1767)."),
 
     264: dict(n="Josef Šmedla", y="† před 1793", st="doc",
 
@@ -1384,13 +1379,15 @@ P = {
 
               note="Měšťan v Brandýse nad Labem, otec punčocháře Antonína Šmedly st. V oddacím zápisu syna 1793 v Jistebnici uveden jako již zemřelý."),
 
-    266: dict(n="Jan Kostka", y="", st="doc",
+    266: dict(n="Jan Kostka", y="před 1746–?", st="doc",
+              f=["× Kateřina", "měšťan v Jistebnici čp. 30", "otec Anny Šmedlové roz. Kostkové (* 8. 3. 1766)"], puvod="Jistebnice", bydl="Jistebnice čp. 30",
+              r=["jistebnice_krest_anna_kostkova_1766", "jistebnice_oddani_antonin_smedla_1793"],
+              note="Měšťan v Jistebnici čp. 30, manžel Kateřiny, otec Anny Šmedlové roz. Kostkové (* 8. 3. 1766)."),
 
-              f=[], puvod="Jistebnice", bydl="Jistebnice čp. 30",
-
-              r=["jistebnice_oddani_antonin_smedla_1793"],
-
-              note="Měšťan v Jistebnici čp. 30, otec Anny Šmedlové roz. Kostkové."),
+    267: dict(n="Kateřina Kostková", y="před 1748–?", st="doc",
+              f=["× Jan Kostka", "matka Anny Šmedlové roz. Kostkové (* 8. 3. 1766)"], puvod="Jistebnice", bydl="Jistebnice čp. 30",
+              r=["jistebnice_krest_anna_kostkova_1766"],
+              note="Manželka Jana Kostky v Jistebnici, matka Anny Marie Kostkové (* 8. 3. 1766)."),
 
     310: dict(n="Josef Schreber", y="† před 1823", st="doc",
               f=["vrchnostenský úředník (Amtmann / hejtman)", "× Klára Schreberová", "† před květnem 1823"],

@@ -1812,5 +1812,41 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "jistebnice_krest_frantisek_horych_1769": {
+  "boxes": [
+   [
+    0.01,
+    0.04,
+    0.99,
+    0.95
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "jistebnice_krest_barbora_dedova_1767": {
+  "boxes": [
+   [
+    0.01,
+    0.04,
+    0.99,
+    0.95
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "jistebnice_krest_anna_kostkova_1766": {
+  "boxes": [
+   [
+    0.01,
+    0.04,
+    0.99,
+    0.95
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }
