@@ -889,25 +889,19 @@ P = {
               r=["sv_frantisek_oddani_frantisek_jirkovsky_1852", "hastal_krest_alois_jirkovsky_1859"],
               note="Pradlena a ošetřovatelka v Praze, původem ze Smíchova (dcera Marie roz. Wolitzké ze Smíchova). Svobodná matka Aloisie Jirkovské roz. Franzové (* 1825)."),
 
-    140: dict(n="Josef Tichý", y="", st="doc",
+    140: dict(n="Josef Tichý", y="* cca 1783", st="doc",
+              otec=280,
+              f=["* cca 1783 Hudčice čp. 8", "× 24. 11. 1818 Koupě čp. 41 (Anna Šatavová)", "vysloužilý voják, později služebný v Březnici"],
+              zam="vysloužilý voják a služebný v Březnici", puvod="Hudčice čp. 8", bydl="Březnice (Předměstí čp. 8)",
+              r=["koupe_oddani_josef_tichy_1818", "breznice_krest_frantisek_tichy_1819", "apolinar_krest_aloisie_ticha_1858"],
+              note="Vysloužilý voják z Hudčic čp. 8 (syn Vojtěcha Tichého z Hudčic), později služebný a vrchnostenský poddaný v Březnici (Předměstí čp. 8). Dne 24. 11. 1818 se ve věku 35 let v Koupi čp. 41 (farnost Bělčice) oženil s Annou Šatavovou (Šatrovou)."),
 
-              f=["× Anna Šatrová (Satrová)"],
-
-              zam="služebný a vrchnostenský poddaný v Březnici", puvod="Březnice", bydl="Březnice (Předměstí čp. 8)",
-
-              r=["breznice_krest_frantisek_tichy_1819", "apolinar_krest_aloisie_ticha_1858"],
-
-              note="Služebný a vrchnostenský poddaný v Březnici (Předměstí čp. 8), otec pražského mistra krejčovského Františka Tichého (* 1819)."),
-
-    141: dict(n="Anna Tichá", y="", st="doc",
+    141: dict(n="Anna Tichá", y="* 6. 1. 1789", st="doc",
               otec=282, matka=283,
-              f=["× Josef Tichý"],
-
-              roz="Šatrová (Satrová)", puvod="Koupě", bydl="Březnice / Koupě",
-
-              r=["breznice_krest_frantisek_tichy_1819", "apolinar_krest_aloisie_ticha_1858"],
-
-              note="Manželka Josefa Tichého, rozená Šatrová (Satrová), dcera Havla Šatry z Koupě a Alžběty roz. Balkové z Hutě. Matka Františka Tichého (* 1819)."),
+              f=["~ 6. 1. 1789 Koupě čp. 43", "× 24. 11. 1818 Koupě čp. 41 (Josef Tichý)"],
+              roz="Šatavová (Šatrová)", puvod="Koupě čp. 43", bydl="Březnice / Koupě",
+              r=["koupe_krest_anna_satavova_1789", "koupe_oddani_josef_tichy_1818", "breznice_krest_frantisek_tichy_1819", "apolinar_krest_aloisie_ticha_1858"],
+              note="Pokřtěna 6. 1. 1789 v Koupi čp. 43 (farnost Bělčice) jako Anna Šatavová, dcera Pavla Šatavy a Alžběty roz. Křížkové (v březnickém křtu syna Františka 1819 zkomoleně zapsána jako dcera Havla Šatry a Alžběty Balkové). Dne 24. 11. 1818 oddána v Koupi čp. 41 s Josefem Tichým."),
 
     142: dict(n="Václav Svoboda", y="", st="doc",
 
@@ -2373,16 +2367,22 @@ P = {
               roz="Wolitzká", bydl="Smíchov", puvod="Smíchov",
               r=["sv_frantisek_oddani_frantisek_jirkovsky_1852"],
               note="Přímá předkyně v 8. generaci (č. 279), rozená Wolitzká ze Smíchova. Matka Barbory Franzové (č. 139)."),
-    282: dict(n="Havel Šatra", y="", st="doc",
-              f=["hospodář z Koupě", "× Alžběta Balková"],
-              zam="hospodář", bydl="Koupě", puvod="Koupě",
-              r=["breznice_krest_frantisek_tichy_1819"],
-              note="Přímý předek v 8. generaci (č. 282), hospodář v Koupi (farnost Bělčice). Manžel Alžběty roz. Balkové z Hutě a otec Anny Tiché roz. Šatrové (č. 141)."),
-    283: dict(n="Alžběta Šatrová", y="", st="doc",
-              f=["× Havel Šatra"],
-              roz="Balková", bydl="Koupě", puvod="Hutě",
-              r=["breznice_krest_frantisek_tichy_1819"],
-              note="Přímá předkyně v 8. generaci (č. 283), rozená Balková z Hutě. Manželka Havla Šatry z Koupě a matka Anny Tiché roz. Šatrové (č. 141)."),
+    280: dict(n="Vojtěch Tichý", y="před 1765–?", st="doc",
+              f=["z Hudčic čp. 8 (panství Březnice)", "otec Josefa Tichého (* cca 1783)"],
+              bydl="Hudčice čp. 8", puvod="Hudčice čp. 8",
+              r=["koupe_oddani_josef_tichy_1818"],
+              note="Obyvatel Hudčic čp. 8 na březnickém panství, otec vysloužilého vojáka Josefa Tichého (oddán 24. 11. 1818 v Koupi čp. 41)."),
+
+    282: dict(n="Pavel Šatava (Havel Šatra)", y="před 1770–?", st="doc",
+              f=["podruh a domkař v Koupi čp. 43 (farnost Bělčice)", "× Alžběta Křížková"],
+              zam="podruh a domkař", bydl="Koupě čp. 43", puvod="Koupě čp. 43",
+              r=["koupe_krest_anna_satavova_1789", "koupe_oddani_josef_tichy_1818", "breznice_krest_frantisek_tichy_1819"],
+              note="Přímý předek v 8. generaci (č. 282), podruh (1789) a domkař (1818) v Koupi čp. 43 (farnost Bělčice). Manžel Alžběty roz. Křížkové a otec Anny Tiché roz. Šatavové (* 6. 1. 1789). V březnické matrice 1819 zapsán chybně jako Havel Šatra."),
+    283: dict(n="Alžběta Šatavová", y="před 1770–?", st="doc",
+              f=["× Pavel Šatava"],
+              roz="Křížková (Balková?)", bydl="Koupě čp. 43", puvod="Koupě čp. 43",
+              r=["koupe_krest_anna_satavova_1789", "koupe_oddani_josef_tichy_1818", "breznice_krest_frantisek_tichy_1819"],
+              note="Přímá předkyně v 8. generaci (č. 283), manželka domkaře Pavla Šatavy v Koupi čp. 43. V oddacím zápisu dcery 1818 v Bělčicích uvedena jako Alžběta rozená Křížková (v březnické matrice 1819 jako Balková z Hutě)."),
     292: dict(n="Karel Boháček", y="před 1745–?", st="doc",
               f=["z Čechtic", "× Anna", "otec sklenáře Jakuba Boháčka (* 21. 7. 1765)"],
               bydl="Čechtice", puvod="Čechtice",

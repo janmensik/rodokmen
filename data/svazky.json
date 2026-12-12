@@ -1760,5 +1760,21 @@
     "popis": "Kniha oddaných římskokatolické farnosti Svratka (72 snímků)",
     "snimku": 72,
     "url": "https://www.mza.cz/actapublica/matrika/detail/7112"
+  },
+  "trebon_2097": {
+    "archiv": "SOA Třeboň – Sbírka matrik",
+    "portal": "digi.ceskearchivy.cz",
+    "svazek": "Bělčice 10 • O 1784–1846",
+    "popis": "Kniha oddaných farnosti Bělčice (včetně obce Koupě, 157 snímků)",
+    "snimku": 157,
+    "url": "https://digi.ceskearchivy.cz/2097"
+  },
+  "trebon_2091": {
+    "archiv": "SOA Třeboň – Sbírka matrik",
+    "portal": "digi.ceskearchivy.cz",
+    "svazek": "Bělčice 4 • N 1784–1824",
+    "popis": "Kniha narozených farnosti Bělčice (včetně obce Koupě, 253 snímků)",
+    "snimku": 253,
+    "url": "https://digi.ceskearchivy.cz/2091"
   }
 }
