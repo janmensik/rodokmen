@@ -1728,5 +1728,65 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "blazkov_oddani_jan_hamrik_1778": {
+  "boxes": [
+   [
+    0.01,
+    0.04,
+    0.99,
+    0.96
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "blazkov_krest_frantisek_hamrik_1780": {
+  "boxes": [
+   [
+    0.01,
+    0.05,
+    0.99,
+    0.95
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "zvole_krest_jan_maucka_1791": {
+  "boxes": [
+   [
+    0.01,
+    0.22,
+    0.99,
+    0.96
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "blazkov_krest_katerina_misnickova_1788": {
+  "boxes": [
+   [
+    0.01,
+    0.04,
+    0.99,
+    0.95
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "blazkov_krest_josefa_misnickova_1790": {
+  "boxes": [
+   [
+    0.01,
+    0.04,
+    0.99,
+    0.95
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }

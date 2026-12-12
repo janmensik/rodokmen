@@ -3731,5 +3731,55 @@
     "nazev": "Sňatek Václava Procházky a vdovy Terezie Kropáčkové (roz. Zubánkové)",
     "shrnuti": "Dne 4. 5. 1797 oddáni v Josefově čp. 5 evangelickým pastorem z Prosetína Václav Procházka (evangelík, 28 let, * cca 1769, syn Tomáše Procházky z Prosetína) a vdova Terezie Kropáčková (roz. Zubánková, evangelička, 30 let, * cca 1767, vdova po Karlu Kropáčkovi † 15. 2. 1797 v čp. 5). Svědek Vavřinec (Lorenz) Zubánek, kolonista z Janovic.",
     "odkaz": "https://www.mza.cz/actapublica/matrika/detail/7015?strana=75"
+  },
+  {
+    "klic": "blazkov_oddani_jan_hamrik_1778",
+    "svazek": "mza_7349",
+    "snimek": 63,
+    "druh": "O",
+    "datum": "1. 9. 1778",
+    "nazev": "Sňatek Jana Hamříka a Emerenciany Wenigerové",
+    "shrnuti": "Dne 1. 9. 1778 oddáni v Blažkově čp. 14 (s dispenzí od 4. stupně příbuzenství rovného) Jan Hamřík (syn Jana Hamříka, svobodníka z Blažkova) a Emerenciana (dcera Josefa Wenigera, svobodníka z Horní Rožičky). Svědkové Václav Kobza a Jan Palla z Horní Rožičky.",
+    "odkaz": "https://www.mza.cz/actapublica/matrika/detail/7349?strana=63"
+  },
+  {
+    "klic": "blazkov_krest_frantisek_hamrik_1780",
+    "svazek": "mza_7349",
+    "snimek": 6,
+    "druh": "N",
+    "datum": "24. 11. 1780",
+    "nazev": "Křest Františka Hamříka st.",
+    "shrnuti": "Dne 24. 11. 1780 pokřtěn v Blažkově čp. 14 František, manželský syn svobodníka Jana Hamříka a Emerenciany. Kmotři Jan Azrsa (svobodník z Vojtína) a Anna Klímová (hostinská ze Zvole).",
+    "odkaz": "https://www.mza.cz/actapublica/matrika/detail/7349?strana=6"
+  },
+  {
+    "klic": "zvole_krest_jan_maucka_1791",
+    "svazek": "mza_7347",
+    "snimek": 23,
+    "druh": "N",
+    "datum": "4. 1. 1791",
+    "nazev": "Křest Jana Maučky (bratra Terezie Maučkové #229)",
+    "shrnuti": "Dne 4. 1. 1791 pokřtěn v Dolní Zvoli čp. 65 Jan (evangelík), syn mlynáře Václava Maučky (#458) a Veroniky rozené Homolákové (#459); kmotrem Ignác Macháček/Mišníček (#462), svobodník z Blažkova.",
+    "odkaz": "https://www.mza.cz/actapublica/matrika/detail/7347?strana=23"
+  },
+  {
+    "klic": "blazkov_krest_katerina_misnickova_1788",
+    "svazek": "mza_7349",
+    "snimek": 10,
+    "druh": "N",
+    "datum": "5. 6. 1788",
+    "nazev": "Křest Kateřiny Mišníčkové / Macháčkové",
+    "shrnuti": "Dne 5. 6. 1788 pokřtěna novoměstským evangelickým pastorem Aaronem Štětinou v Blažkově čp. 28 Kateřina, dcera svobodníka Ignáce Macháčka (Mišníčka) a Viktorie.",
+    "odkaz": "https://www.mza.cz/actapublica/matrika/detail/7349?strana=10"
+  },
+  {
+    "klic": "blazkov_krest_josefa_misnickova_1790",
+    "svazek": "mza_7349",
+    "snimek": 12,
+    "druh": "N",
+    "datum": "15. 8. 1790",
+    "nazev": "Křest Josefy Macháčkové / Mišníčkové (sestry #231)",
+    "shrnuti": "Dne 15. 8. 1790 pokřtěna pastorem Aaronem Štětinou v Blažkově čp. 28 Josefa, dcera svobodníka Ignáce Macháčka/Mišníčka (#462) a Viktorie rozené Erdmannové (#463); kmotrou Veronika Maučková (#459), mlynářka z Dolní Zvole.",
+    "odkaz": "https://www.mza.cz/actapublica/matrika/detail/7349?strana=12"
   }
 ]
