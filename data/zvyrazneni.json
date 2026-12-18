@@ -1968,5 +1968,17 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "zleby_oddani_frantisek_jarolim_1782": {
+  "boxes": [
+   [
+    0.02,
+    0.02,
+    0.98,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }
