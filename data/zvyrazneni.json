@@ -1944,5 +1944,17 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "zleby_krest_alzbeta_rezna_1790": {
+  "boxes": [
+   [
+    0.02,
+    0.02,
+    0.98,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }
