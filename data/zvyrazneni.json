@@ -1932,5 +1932,17 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "zleby_oddani_josef_jarolim_1811": {
+  "boxes": [
+   [
+    0.02,
+    0.02,
+    0.98,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }
