@@ -1992,5 +1992,17 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "bristvi_oddani_vaclav_hromada_1753": {
+  "boxes": [
+   [
+    0.02,
+    0.02,
+    0.98,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }
