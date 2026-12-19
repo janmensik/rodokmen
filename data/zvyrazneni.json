@@ -2028,5 +2028,17 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "dobroviz_krest_vaclav_jelinek_1703": {
+  "boxes": [
+   [
+    0.02,
+    0.02,
+    0.98,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }
