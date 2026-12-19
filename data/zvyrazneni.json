@@ -2004,5 +2004,29 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "tursko_krest_magdalena_jelinkova_1735": {
+  "boxes": [
+   [
+    0.02,
+    0.02,
+    0.98,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
+ },
+ "tursko_oddani_vaclav_jelinek_1732": {
+  "boxes": [
+   [
+    0.02,
+    0.02,
+    0.98,
+    0.98
+   ]
+  ],
+  "status": "ok",
+  "note": ""
  }
 }
