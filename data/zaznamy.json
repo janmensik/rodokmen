@@ -4001,5 +4001,60 @@
     "nazev": "Narození a křest Jana Šáry v Holubicích",
     "shrnuti": "Dne 13. 7. 1689 pokřtěn v Holubicích (fara Minice) Jan (#1272), syn Františka Šáry (#2544) a Magdaleny (#2545). Kmotři Václav Raška ze Zákolan, Václav Hubáček z Turska a Kateřina Pohaňka z Holubic.",
     "odkaz": "https://ebadatelna.soapraha.cz/d/8558/71"
+  },
+  {
+   "klic": "zichov_krest_vaclav_jirkovsky_1787",
+   "nazev": "Křest Václava Jirkovského (Zichov, 1787)",
+   "druh": "N",
+   "datum": "20. 11. 1787",
+   "obec": "Zichov čp. 8 (fara Koloveč)",
+   "svazek": "pf_kolovec-11",
+   "snimek": "fol. 51v, sn. 52",
+   "odkaz": "https://www.portafontium.eu/iipimage/30063962/kolovec-11_0520-n",
+   "shrnuti": "Dne 20. 11. 1787 se v Zichově (Žichově) čp. 8 narodil a byl pokřtěn Václav Jirkovský (Wenzl Girkowsky), manželský syn domkaře Petra Jirkovského a Zuzany."
+  },
+  {
+   "klic": "kolovec_oddani_petr_jirkovsky_1776",
+   "nazev": "Sňatek Petra Jirkovského a Zuzany Málkové (Koloveč, 1776)",
+   "druh": "O",
+   "datum": "19. 11. 1776",
+   "obec": "Koloveč čp. 36 (Močerady / Slatina)",
+   "svazek": "pf_kolovec-04",
+   "snimek": "fol. 48v, sn. 50",
+   "odkaz": "https://www.portafontium.eu/iipimage/30063955/kolovec-04_0500-o",
+   "shrnuti": "Dne 19. 11. 1776 byli v Kolovči oddáni Petr, manželský syn po zemřelém sedlákovi Tomáši Jirkovském z Močerad čp. 18, a Zuzana, dcera Markéty Málkové ze Slatiny čp. 36 (oba poddaní panství Chudenice)."
+  },
+  {
+   "klic": "praha_prihlaska_frantisek_tichy_1860",
+   "nazev": "Pražská policejní přihláška Františka Tichého a Anny Svobodové (1860–1868)",
+   "druh": "S",
+   "datum": "17. 4. 1860",
+   "obec": "Praha II (Nové Město čp. 556, 351, 391, 379, 382)",
+   "svazek": "nacr_prihlasky",
+   "snimek": "karton 645, obr. 129 (Lit. Tich, Pag. 25)",
+   "odkaz": "https://digi.nacr.cz/prihlasky2/index.php?action=link&ref=czarch:CZ-100000010:874&karton=645&folium=129",
+   "shrnuti": "Policejní přihláška rodiny mistra krejčovského Františka Tichého (* 1819 Březnice) a manželky Anny roz. Svobodové (* 1830 Praha, oddáni 7. 5. 1849 u sv. Haštala) s dětmi Annou (1850), Václavem (1853), Josefem (1854), Františkem (1857), Aloisií (1858) a Antonínem (1860, † 3. 4. 1860)."
+  },
+  {
+   "klic": "praha_prihlaska_frantisek_jirkovsky_1860",
+   "nazev": "Pražská policejní přihláška Františka Jirkovského a Aloisie (1860–1890)",
+   "druh": "S",
+   "datum": "18. 5. 1860",
+   "obec": "Praha I a V (mj. čp. 12-I)",
+   "svazek": "nacr_prihlasky",
+   "snimek": "karton 236, obr. 446 (Lit. Jir, Pag. 15)",
+   "odkaz": "https://digi.nacr.cz/prihlasky2/index.php?action=link&ref=czarch:CZ-100000010:874&karton=236&folium=446",
+   "shrnuti": "Policejní přihláška hrnčířského tovaryše Františka Jirkovského (* 1826 Kutná Hora, příslušný do Zichova/Žichova, † 29. 4. 1881) a manželky Aloisie (* 1826 Praha, zaps. Kaukal, odd. 15. 2. 1852 u sv. Františka) s dětmi Annou (1849, † 22. 10. 1888), Pavlínou (1855), Janem (1857, †) a Aloisem (1859, † 27. 11. 1925)."
+  },
+  {
+   "klic": "praha_prihlaska_vaclav_jirkovsky_1850",
+   "nazev": "Pražská policejní přihláška Václava Jirkovského a Anny (1850–1855)",
+   "druh": "S",
+   "datum": "26. 1. 1851",
+   "obec": "Praha (čp. 101 / 159 / 227-III)",
+   "svazek": "nacr_prihlasky",
+   "snimek": "karton 236, obr. 550",
+   "odkaz": "https://digi.nacr.cz/prihlasky2/index.php?action=link&ref=czarch:CZ-100000010:874&karton=236&folium=550",
+   "shrnuti": "Policejní přihláška patentního invalidy Václava Jirkovského (zaps. * 1785 Zichov/Žichov, domovský list Zichov 26. 12. 1850) a manželky Anny (* 1802 Kutná Hora, † 12. 8. 1855) s osmi dětmi (Marie 1823, František 1826, Josef 1829, Anna 1832, Karolína 1834, Karel 1836, Josefa 1838, Pavel 1841)."
   }
 ]

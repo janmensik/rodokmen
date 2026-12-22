@@ -1848,5 +1848,28 @@
   "popis": "Chvatěruby, Chýnov, Debrno, Dolany nad Vltavou, Hleďsebe 1.díl, Holubice, Kozinec, Kralupy nad Vltavou, Lešany, Letky, Libčice nad Vltavou, Lobeč, Mikovice, Minice, Nelahozeves, Olovnice, Otvovice, Strachov, Svrkyně, Tursko, Zeměchy, Zlončice",
   "snimku": 111,
   "url": "https://ebadatelna.soapraha.cz/pages/MatrikaPage/matrikaId/8558"
+ },
+ "pf_kolovec-11": {
+  "archiv": "SOA Plzeň – Sbírka matrik západních Čech",
+  "portal": "Porta fontium",
+  "svazek": "Koloveč 11, Matrika narozených Matrika oddaných Matrika zemřelých",
+  "popis": "Kaničky (Kanitschek), Zichov (Sichhof, Bzíchov, Síchov, Zíchov, Žichov, Žvichov); Sichof Nro 5 L: F. (tužkou později přisána číslice 11) ; novodobý šítek: ONV - Stod, fara: Koloveč",
+  "snimku": 122,
+  "url": "https://www.portafontium.eu/register/soap-pn/kolovec-11"
+ },
+ "pf_kolovec-04": {
+  "archiv": "SOA Plzeň – Sbírka matrik západních Čech",
+  "portal": "Porta fontium",
+  "svazek": "Koloveč 04, Matrika narozených Matrika oddaných Matrika zemřelých",
+  "popis": "Hradiště (Hradischt), Kanice (Kanitz), Kaničky (Kanitschek), Koloveč (Kollautschen), Lštění (Elschtin, Elstin), Poděvousy (Podiefusz), Srbice (Serbitz), Strýčkovice (Stritschkowitz, Strejčkovice), Těšovice (Tieschowitz), Zichov (Sichhof, Bzíchov, Síchov, Zíchov, Žichov, Žvichov); Novodobý štítek: ON",
+  "snimku": 281,
+  "url": "https://www.portafontium.eu/register/soap-pn/kolovec-04"
+ },
+ "nacr_prihlasky": {
+  "archiv": "Národní archiv (NAČR)",
+  "portal": "digi.nacr.cz/prihlasky2",
+  "svazek": "Policejní ředitelství I, konskripce (1850–1914)",
+  "popis": "Pražské policejní přihlášky obyvatelstva 1850–1914 (fond Policejní ředitelství I, konskripce).",
+  "url": "https://digi.nacr.cz/prihlasky2/"
  }
 }

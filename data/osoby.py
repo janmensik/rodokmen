@@ -341,15 +341,15 @@ P = {
 
              note="Narozena i pokřtěna 18. 6. 1835 v Jistebnici čp. 48. Dcera Antonína Šmedly, punčocháře a pozdějšího kostelníka v Jistebnici čp. 48, a Františky roz. Šebelové z Vlasenic."),
 
-    34: dict(n="Alois Jirkovský", y="* 1859", st="doc",
+    34: dict(n="Alois Jirkovský", y="1859–1925", st="doc",
 
-             f=["* 7. 4. 1859 Praha (křest u sv. Haštala)", "× 19. 1. 1885 Praha (Týnský chrám) Aloisie Marie Tichá"],
+             f=["* 7. 4. 1859 Praha (křest u sv. Haštala)", "× 19. 1. 1885 Praha (Týnský chrám) Aloisie Marie Tichá", "† 27. 11. 1925 Praha"],
 
              zam="kamnář v Praze", bydl="Praha I čp. 12",
 
-             r=["hastal_krest_alois_jirkovsky_1859", "tyn_oddani_alois_jirkovsky_1885", "tyn_krest_pavlina_jirkovska_1882", "tyn_oddani_frantisek_mensik_1902"],
+             r=["hastal_krest_alois_jirkovsky_1859", "praha_prihlaska_frantisek_jirkovsky_1860", "tyn_oddani_alois_jirkovsky_1885", "tyn_krest_pavlina_jirkovska_1882", "tyn_oddani_frantisek_mensik_1902"],
 
-             note="Kamnářský dělník a kamnář v Praze na Starém Městě čp. 12. Narozen 7. 4. 1859 v Praze (pokřtěn ve farnosti sv. Haštala). Syn Františka Jirkovského, hrnčířského tovaryše v Praze (rodilého z Kutné Hory) a Aloisie roz. Franzové z Prahy. Oddán 19. 1. 1885 u Týna s Aloisií Marií Tichou. Jeho sestra Pavlína Berta Jirkovská (* 1854) se v roce 1883 provdala za mlynářského Jana Linharta a stala se matkou odbojářů bratří Linhartových."),
+             note="Kamnářský dělník a kamnář v Praze na Starém Městě čp. 12. Narozen 7. 4. 1859 v Praze (pokřtěn ve farnosti sv. Haštala), zemřel 27. 11. 1925 (připsáno na pražské policejní přihlášce). Syn Františka Jirkovského, hrnčířského tovaryše v Praze (rodilého z Kutné Hory) a Aloisie roz. Franzové z Prahy. Oddán 19. 1. 1885 u Týna s Aloisií Marií Tichou. Jeho sestra Pavlína Berta Jirkovská (* 1854/1855) se v roce 1883 provdala za mlynářského Jana Linharta a stala se matkou odbojářů bratří Linhartových."),
 
     35: dict(n="Aloisie Marie Jirkovská", y="* 1858", st="doc",
 
@@ -547,45 +547,45 @@ P = {
 
              note="Dcera Václava Šebeleho, správčího ve Vlasenicích, a jeho choti Apolonie."),
 
-    68: dict(n="František Jirkovský", y="1826–před 1882", st="doc",
+    68: dict(n="František Jirkovský", y="1826–1881", st="doc",
 
-             f=["* 17. 2. 1826 Kutná Hora (Čech čp. 43)", "× 15. 2. 1852 Praha (sv. František) Aloisie Franzová", "† před 2. 11. 1882"],
+             f=["* 17. 2. 1826 Kutná Hora (Čech čp. 43)", "× 15. 2. 1852 Praha (sv. František) Aloisie Franzová", "† 29. 4. 1881 Praha"],
 
-             zam="hrnčířský tovaryš a kamnář v Praze", puvod="Kutná Hora (předměstí Čech čp. 43)", bydl="Praha I čp. 783",
+             zam="hrnčířský tovaryš a kamnář v Praze", puvod="Kutná Hora (předměstí Čech čp. 43); domovská obec Zichov", bydl="Praha I čp. 783 / čp. 12",
 
-             r=["kutna_hora_krest_frantisek_jirkovsky_1826", "sv_frantisek_oddani_frantisek_jirkovsky_1852", "hastal_krest_alois_jirkovsky_1859", "tyn_oddani_alois_jirkovsky_1885", "tyn_krest_pavlina_jirkovska_1882"],
+             r=["kutna_hora_krest_frantisek_jirkovsky_1826", "praha_prihlaska_vaclav_jirkovsky_1850", "sv_frantisek_oddani_frantisek_jirkovsky_1852", "hastal_krest_alois_jirkovsky_1859", "praha_prihlaska_frantisek_jirkovsky_1860", "tyn_oddani_alois_jirkovsky_1885", "tyn_krest_pavlina_jirkovska_1882"],
 
-             note="Hrnčířský tovaryš v Praze, narozený 17. 2. 1826 v Kutné Hoře (předměstí Čech čp. 43). Syn Václava Jirkovského (invalidy v Kutné Hoře, později patentního invalidy v Čáslavi, původem ze Zbyšova/Žichova) a Anny roz. Tomášové/Tomašíkové (v pozdějším zápisu z r. 1859 uvedena jako Pilzová). Oddán 15. 2. 1852 u sv. Františka v Praze s Aloisií Franzovou. K listopadu 1882 již zemřelý."),
+             note="Hrnčířský tovaryš v Praze, narozený 17. 2. 1826 v Kutné Hoře (předměstí Čech čp. 43), domovskou příslušností do Zichova (Žichova u Kdyně, okres Domažlice). Syn Václava Jirkovského (* 20. 11. 1787 Zichov) a Anny roz. Tomašíkové. Oddán 15. 2. 1852 u sv. Františka v Praze s Aloisií Franzovou. Zemřel 29. 4. 1881 (připsáno na pražské policejní přihlášce)."),
 
     69: dict(n="Aloisie Jirkovská", y="* 28. 12. 1825", st="doc",
 
              f=["* 28. 12. 1825 Praha", "× 15. 2. 1852 Praha (sv. František) František Jirkovský"],
 
-             roz="Franzová", puvod="Praha", bydl="Praha I čp. 783",
+             roz="Franzová", puvod="Praha", bydl="Praha I čp. 783 / čp. 12",
 
-             r=["sv_frantisek_oddani_frantisek_jirkovsky_1852", "hastal_krest_alois_jirkovsky_1859", "tyn_oddani_alois_jirkovsky_1885", "tyn_krest_pavlina_jirkovska_1882"],
+             r=["sv_frantisek_oddani_frantisek_jirkovsky_1852", "hastal_krest_alois_jirkovsky_1859", "praha_prihlaska_frantisek_jirkovsky_1860", "tyn_oddani_alois_jirkovsky_1885", "tyn_krest_pavlina_jirkovska_1882"],
 
-             note="Manželka hrnčířského tovaryše Františka Jirkovského v Praze, narozená 28. 12. 1825 v Praze jako nemanželská dcera Barbory Franzové, pradleny a ošetřovatelky původem ze Smíchova. Oddána 15. 2. 1852 u sv. Františka. Matka kamnáře Aloise Jirkovského."),
+             note="Manželka hrnčířského tovaryše Františka Jirkovského v Praze, narozená 28. 12. 1825 v Praze jako nemanželská dcera Barbory Franzové, pradleny a ošetřovatelky původem ze Smíchova (na pražské policejní přihlášce z r. 1860 zapsána příjmením Kaukal). Oddána 15. 2. 1852 u sv. Františka. Matka kamnáře Aloise Jirkovského."),
 
     70: dict(n="František Tichý", y="1819–před 1882", st="doc",
 
-             f=["* 19. 11. 1819 Březnice (Předměstí čp. 8)", "× Anna Svobodová", "† před 2. 11. 1882"],
+             f=["* 19. 11. 1819 Březnice (Předměstí čp. 8)", "× 7. 5. 1849 Praha (sv. Haštal) Anna Svobodová", "† před 2. 11. 1882"],
 
-             zam="mistr krejčovský v Praze čp. 501-II", puvod="Březnice (Předměstí čp. 8)", bydl="Praha Nové Město čp. 501-II",
+             zam="mistr krejčovský v Praze čp. 501-II", puvod="Březnice (Předměstí čp. 8)", bydl="Praha Nové Město čp. 501-II / 556-II / 382-II",
 
-             r=["breznice_krest_frantisek_tichy_1819", "apolinar_krest_aloisie_ticha_1858", "tyn_oddani_alois_jirkovsky_1885", "tyn_krest_pavlina_jirkovska_1882", "tyn_oddani_frantisek_mensik_1902"],
+             r=["breznice_krest_frantisek_tichy_1819", "apolinar_krest_aloisie_ticha_1858", "praha_prihlaska_frantisek_tichy_1860", "tyn_oddani_alois_jirkovsky_1885", "tyn_krest_pavlina_jirkovska_1882", "tyn_oddani_frantisek_mensik_1902"],
 
-             note="Mistr krejčovský v Praze na Novém Městě čp. 501-II, narozený 19. 11. 1819 v Březnici (Předměstí čp. 8). Syn Josefa Tichého, služebného a vrchnostenského poddaného v Březnici, a Anny roz. Šatrové (Satrové) z Koupě. Manžel Anny roz. Svobodové a otec Aloisie Marie Jirkovské roz. Tiché. K listopadu 1882 již zemřelý."),
+             note="Mistr krejčovský v Praze na Novém Městě (čp. 501-II, 556-II, 351-II, 391-II, 379-II, 382-II), narozený 19. 11. 1819 v Březnici (Předměstí čp. 8). Syn Josefa Tichého a Anny roz. Šatrové (Šatavové) z Koupě. Dne 7. 5. 1849 se v Praze u sv. Haštala oženil s Annou roz. Svobodovou (* 1830 Praha); otec šesti dětí (Anna 1850, Václav 1853, Josef 1854, František 1857, Aloisie 1858, Antonín 1860). K listopadu 1882 již zemřelý."),
 
-    71: dict(n="Anna Tichá", y="† před 1882", st="doc",
+    71: dict(n="Anna Tichá", y="1830–před 1882", st="doc",
 
-             f=["× František Tichý", "† před 2. 11. 1882"],
+             f=["* 1830 Praha", "× 7. 5. 1849 Praha (sv. Haštal) František Tichý", "† před 2. 11. 1882"],
 
-             roz="Svobodová", puvod="Praha", bydl="Praha Nové Město čp. 501-II / Březnice",
+             roz="Svobodová", puvod="Praha", bydl="Praha Nové Město čp. 501-II / 556-II",
 
-             r=["apolinar_krest_aloisie_ticha_1858", "tyn_oddani_alois_jirkovsky_1885", "tyn_krest_pavlina_jirkovska_1882"],
+             r=["apolinar_krest_aloisie_ticha_1858", "praha_prihlaska_frantisek_tichy_1860", "tyn_oddani_alois_jirkovsky_1885", "tyn_krest_pavlina_jirkovska_1882"],
 
-             note="Manželka mistra krejčího Františka Tichého v Praze, rozená Svobodová z Prahy. Dcera Václava Svobody, policejního komisionáře v Praze čp. 501-II, a Anny roz. Schneiderové. K listopadu 1882 již zemřelá."),
+             note="Manželka mistra krejčího Františka Tichého v Praze, rozená Svobodová (* 1830 Praha). Dcera Václava Svobody, policejního komisionáře v Praze čp. 501-II, a Anny roz. Schneiderové. Dne 7. 5. 1849 se v Praze u sv. Haštala provdala za Františka Tichého. K listopadu 1882 již zemřelá."),
     72: dict(n="Josef Pivnička", y="* 17. 3. 1790 – † 14. 12. 1864", st="doc",
              otec=144, matka=145,
              f=["* 17. 3. 1790 Čechtice čp. 57 (dvojče Josefy)", "soused a mistr provaznický v Čechticích čp. 39", "× 18. 2. 1829 Čechtice (Josefa Boháčková)", "† 14. 12. 1864 Čechtice čp. 39"],
@@ -869,19 +869,19 @@ P = {
 
               note="Manželka správčího Václava Šebeleho ve Vlasenicích."),
 
-    136: dict(n="Václav Jirkovský", y="* cca 1789", st="doc",
+    136: dict(n="Václav Jirkovský", y="* 20. 11. 1787", st="doc",
               otec=272, matka=273,
-              f=["* cca 1789 (Zbyšov / Žichov)", "× 17. 5. 1825 Kutná Hora Anna Tomašíková"],
-              zam="invalida / patentinvalida (vysloužilý voják) v Kutné Hoře a Čáslavi", puvod="Zbyšov / Žichov (Kraj Klatový)", bydl="Kutná Hora (Čech čp. 43) / Čáslav",
-              r=["kutna_hora_oddani_vaclav_jirkovsky_1825", "kutna_hora_krest_frantisek_jirkovsky_1826", "sv_frantisek_oddani_frantisek_jirkovsky_1852", "hastal_krest_alois_jirkovsky_1859"],
-              note="Invalida a obyvatel v Kutné Hoře (předměstí Čech čp. 43), později patentinvalida v Čáslavi. Syn Petra Jirkovského, chalupníka ze Zbyšova/Žichova, a Zuzany N. Oddán 17. 5. 1825 v Kutné Hoře s Annou Tomašíkovou. Otec hrnčířského tovaryše Františka Jirkovského (* 1826)."),
+              f=["* 20. 11. 1787 Zichov čp. 8 (fara Koloveč)", "× 17. 5. 1825 Kutná Hora Anna Tomašíková"],
+              zam="invalida / patentinvalida (vysloužilý voják) v Kutné Hoře, Čáslavi a Praze", puvod="Zichov čp. 8 (fara Koloveč, okres Domažlice)", bydl="Kutná Hora (Čech čp. 43) / Čáslav / Praha",
+              r=["zichov_krest_vaclav_jirkovsky_1787", "kutna_hora_oddani_vaclav_jirkovsky_1825", "kutna_hora_krest_frantisek_jirkovsky_1826", "praha_prihlaska_vaclav_jirkovsky_1850", "sv_frantisek_oddani_frantisek_jirkovsky_1852", "hastal_krest_alois_jirkovsky_1859"],
+              note="Narozen 20. 11. 1787 v Zichově (Žichově) čp. 8 ve farnosti Koloveč (okres Domažlice) jako syn domkaře Petra Jirkovského a Zuzany roz. Málkové. Vysloužilý voják (patentinvalida) v Kutné Hoře (předměstí Čech čp. 43), Čáslavi a od r. 1851 v Praze (policejní přihláška uvádí domovský list obce Zichov ze 26. 12. 1850). Oddán 17. 5. 1825 v Kutné Hoře s Annou Tomašíkovou; otec 8 dětí vč. Františka (* 1826)."),
 
-    137: dict(n="Anna Jirkovská", y="* 29. 10. 1799", st="doc",
+    137: dict(n="Anna Jirkovská", y="29. 10. 1799 – 12. 8. 1855", st="doc",
               otec=274, matka=275,
-              f=["* 29. 10. 1799 Čáslav čp. 71", "× 17. 5. 1825 Kutná Hora Václav Jirkovský"],
-              roz="Tomašíková (Tomášová / Pilzová)", puvod="Čáslav čp. 71",
-              r=["caslav_krest_anna_tomasikova_1799", "kutna_hora_oddani_vaclav_jirkovsky_1825", "kutna_hora_krest_frantisek_jirkovsky_1826", "sv_frantisek_oddani_frantisek_jirkovsky_1852", "hastal_krest_alois_jirkovsky_1859"],
-              note="Narozena 29. 10. 1799 v Čáslavi čp. 71 jako dcera Jana Tomáše (Tomašíka) a Barbory roz. Brabcové (v oddacím zápisu z r. 1825 omylem přepsáno tužkou jako „29. VIII. 1798“, tj. 8bris = říjen). Oddána 17. 5. 1825 v Kutné Hoře (26 let) s Václavem Jirkovským. Matka Františka Jirkovského (* 1826)."),
+              f=["* 29. 10. 1799 Čáslav čp. 71", "× 17. 5. 1825 Kutná Hora Václav Jirkovský", "† 12. 8. 1855 Praha"],
+              roz="Tomašíková (Tomášová / Pilzová)", puvod="Čáslav čp. 71", bydl="Kutná Hora / Praha",
+              r=["caslav_krest_anna_tomasikova_1799", "kutna_hora_oddani_vaclav_jirkovsky_1825", "kutna_hora_krest_frantisek_jirkovsky_1826", "praha_prihlaska_vaclav_jirkovsky_1850", "sv_frantisek_oddani_frantisek_jirkovsky_1852", "hastal_krest_alois_jirkovsky_1859"],
+              note="Narozena 29. 10. 1799 v Čáslavi čp. 71 jako dcera Jana Tomáše (Tomašíka) a Barbory roz. Brabcové (v oddacím zápisu z r. 1825 omylem přepsáno tužkou jako „29. VIII. 1798“, tj. 8bris = říjen). Oddána 17. 5. 1825 v Kutné Hoře (26 let) s Václavem Jirkovským. Zemřela 12. 8. 1855 v Praze (zaznamenáno na pražské policejní přihlášce). Matka Františka Jirkovského (* 1826)."),
 
     139: dict(n="Barbora Franzová", y="", st="doc",
               matka=279,
@@ -2348,16 +2348,28 @@ P = {
               r=["krucemburk_krest_katerina_bislavska_1775", "kohoutov_oddani_frantisek_rejna_1790", "kohoutov_krest_anna_rejnova_1795", "chlum_krest_jan_podrouzek_1829"],
               note="Přímá předkyně v 9. generaci (č. 763). Narozena 25. 2. 1775 v Krucemburku čp. 116 a pokřtěna 28. 2. 1775 ve farním kostele v Krucemburku kaplanem Janem Daňkem jako dcera tesaře Václava Bislavského / Bislauška (č. 1526) a Magdaleny rozené Špringerové (č. 1527). Dne 26. 1. 1790 se v Kohoutově čp. 5 jako patnáctiletá provdala za dvaadvacetiletého sedláka Františka Rejného (č. 762). V oddacím zápisu 1790 i v křestním zápisu dcery Anny (* 1795) je uváděna jako Kateřina Bislavská / Bislaušková; v pozdějším zápisu vnuka Jana Podroužka ml. roku 1829 byl zapsán odkaz na spřízněnou rodinu Stehnů z Kohoutova."),
 
-    272: dict(n="Petr Jirkovský", y="", st="doc",
-              f=["chalupník ve Zbyšově / Žichově", "× Zuzana N."],
-              zam="chalupník", bydl="Zbyšov / Žichov", puvod="Zbyšov / Žichov",
-              r=["kutna_hora_oddani_vaclav_jirkovsky_1825", "kutna_hora_krest_frantisek_jirkovsky_1826"],
-              note="Přímý předek v 8. generaci (č. 272), chalupník ve Zbyšově / Žichově. Otec invalidy Václava Jirkovského (č. 136)."),
-    273: dict(n="Zuzana Jirkovská", y="", st="doc",
-              f=["× Petr Jirkovský"],
-              bydl="Zbyšov / Žichov", puvod="Zbyšov / Žichov",
-              r=["kutna_hora_krest_frantisek_jirkovsky_1826"],
-              note="Přímá předkyně v 8. generaci (č. 273), manželka chalupníka Petra Jirkovského ze Zbyšova / Žichova a matka Václava Jirkovského (č. 136)."),
+    272: dict(n="Petr Jirkovský", y="před 1760–?", st="doc",
+              otec=544,
+              f=["domkař/chalupník v Zichově čp. 4 a čp. 8 (původem z Močerad čp. 18)", "× 19. 11. 1776 Koloveč Zuzana Málková"],
+              zam="domkař (Häusler) v Zichově", bydl="Zichov čp. 8", puvod="Močerady čp. 18",
+              r=["kolovec_oddani_petr_jirkovsky_1776", "zichov_krest_vaclav_jirkovsky_1787", "kutna_hora_oddani_vaclav_jirkovsky_1825", "kutna_hora_krest_frantisek_jirkovsky_1826"],
+              note="Přímý předek v 8. generaci (č. 272), manželský syn po zemřelém sedlákovi Tomáši Jirkovském z Močerad čp. 18 (panství Chudenice). Dne 19. 11. 1776 se v Kolovči oženil se Zuzanou roz. Málkovou ze Slatiny čp. 36; poté žil jako domkař (Häusler) v Zichově čp. 4 a čp. 8. Otec invalidy Václava Jirkovského (* 20. 11. 1787, č. 136)."),
+    273: dict(n="Zuzana Jirkovská", y="před 1760–?", st="doc",
+              matka=547,
+              f=["ze Slatiny čp. 36 (panství Chudenice)", "× 19. 11. 1776 Koloveč Petr Jirkovský"],
+              roz="Málková", bydl="Zichov čp. 8", puvod="Slatina čp. 36 (u Chudenic)",
+              r=["kolovec_oddani_petr_jirkovsky_1776", "zichov_krest_vaclav_jirkovsky_1787", "kutna_hora_krest_frantisek_jirkovsky_1826"],
+              note="Přímá předkyně v 8. generaci (č. 273), dcera Markéty Málkové ze Slatiny čp. 36 (panství Chudenice). Dne 19. 11. 1776 se v Kolovči provdala za Petra Jirkovského z Močerad čp. 18; matka Václava Jirkovského (* 20. 11. 1787 Zichov čp. 8, č. 136)."),
+    544: dict(n="Tomáš Jirkovský", y="† před 19. 11. 1776", st="doc",
+              f=["sedlák v Močeradech čp. 18 (panství Chudenice)", "† před 19. 11. 1776"],
+              zam="sedlák v Močeradech čp. 18", bydl="Močerady čp. 18", puvod="Močerady čp. 18",
+              r=["kolovec_oddani_petr_jirkovsky_1776"],
+              note="Přímý předek v 9. generaci (č. 544), sedlák (rusticus) v Močeradech čp. 18 na panství Chudenice (zemřel před sňatkem syna Petra 19. 11. 1776)."),
+    547: dict(n="Markéta Málková", y="", st="doc",
+              f=["ze Slatiny čp. 36 (panství Chudenice)"],
+              bydl="Slatina čp. 36 (u Chudenic)", puvod="Slatina čp. 36 (u Chudenic)",
+              r=["kolovec_oddani_petr_jirkovsky_1776"],
+              note="Přímá předkyně v 9. generaci (č. 547), ze Slatiny čp. 36 na panství Chudenice. Matka Zuzany Málkové provdané Jirkovské (× 19. 11. 1776 Koloveč, č. 273)."),
     274: dict(n="Jan Tomašík", y="", st="doc",
               f=["obyvatel v Čáslavi čp. 71 a Kutné Hoře čp. 533", "× Barbora roz. Brabcová"],
               zam="obyvatel a nádeník v Čáslavi a Kutné Hoře", bydl="Čáslav čp. 71 / Kutná Hora čp. 533", puvod="Čáslav / Kutná Hora",

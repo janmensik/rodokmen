@@ -1,660 +1,680 @@
 {
-  "Praha": {
-    "re": "Prah|Smíchov|Braník|Dejvice|Malá Strana|Staré Město|Nové Město",
-    "dotaz": "Praha, Česko",
-    "lat": 50.0755,
-    "lon": 14.4378
-  },
-  "Staré Ransko": {
-    "re": "Ransk",
-    "dotaz": "Staré Ransko, Krucemburk, Česko",
-    "lat": 49.6697,
-    "lon": 15.8339
-  },
-  "Hluboká": {
-    "re": "Hlubok",
-    "dotaz": "Hluboká, Krucemburk, okres Havlíčkův Brod, Česko",
-    "lat": 49.6875,
-    "lon": 15.8394
-  },
-  "Žleby": {
-    "re": "Žleb",
-    "dotaz": "Žleby, okres Kutná Hora, Česko",
-    "lat": 49.8886,
-    "lon": 15.4839
-  },
-  "Dolní Krupá": {
-    "re": "Dolní Krup",
-    "dotaz": "Dolní Krupá, okres Havlíčkův Brod, Česko",
-    "lat": 49.6625,
-    "lon": 15.6056
-  },
-  "Chlum": {
-    "re": "\\bChlum\\b",
-    "dotaz": "Chlum, Hlinsko, Česko",
-    "lat": 49.7267,
-    "lon": 15.8758
-  },
-  "Čachotín": {
-    "re": "Čachot",
-    "dotaz": "Čachotín, okres Havlíčkův Brod, Česko",
-    "lat": 49.6758,
-    "lon": 15.5819
-  },
-  "Křižanov": {
-    "re": "Křižanov",
-    "dotaz": "Křižanov, okres Žďár nad Sázavou, Česko",
-    "lat": 49.3878,
-    "lon": 16.1086
-  },
-  "Chlumětín": {
-    "re": "Chlumětín",
-    "dotaz": "Chlumětín, okres Žďár nad Sázavou, Česko",
-    "lat": 49.7239,
-    "lon": 16.0175
-  },
-  "Františkodol": {
-    "re": "Františkodol|Fraunsthal",
-    "dotaz": "Františkodol, Světlá nad Sázavou, Česko",
-    "lat": 49.6478,
-    "lon": 15.3886
-  },
-  "Olešná": {
-    "re": "Olešn|Volešn",
-    "dotaz": "Olešná u Havlíčkova Brodu, Česko",
-    "lat": 49.6819,
-    "lon": 15.5414
-  },
-  "Havlíčkův Brod": {
-    "re": "Havlíčk",
-    "dotaz": "Havlíčkův Brod, Česko",
-    "lat": 49.6078,
-    "lon": 15.5806
-  },
-  "Hradec Králové": {
-    "re": "Hradc?e?i? Králové|Hradec",
-    "dotaz": "Hradec Králové, Česko",
-    "lat": 50.2092,
-    "lon": 15.8328
-  },
-  "Rumburk": {
-    "re": "Rumburk",
-    "dotaz": "Rumburk, Česko",
-    "lat": 50.9515,
-    "lon": 14.557
-  },
-  "Česká Kamenice": {
-    "re": "Česká Kamenice",
-    "dotaz": "Česká Kamenice, Česko",
-    "lat": 50.7991,
-    "lon": 14.4173
-  },
-  "Sobíňov": {
-    "re": "Sobíňov|Sobiňov",
-    "dotaz": "Sobíňov, Česko",
-    "lat": 49.6897,
-    "lon": 15.7533
-  },
-  "Sopoty": {
-    "re": "Sopot",
-    "dotaz": "Sopoty, Sobíňov, Česko",
-    "lat": 49.6975,
-    "lon": 15.7508
-  },
-  "Jívoví": {
-    "re": "Jívov|Jivov",
-    "dotaz": "Jívoví, Česko",
-    "lat": 49.4183,
-    "lon": 16.0825
-  },
-  "Kundratice": {
-    "re": "Kundratic",
-    "dotaz": "Kundratice, Křižanov, Česko",
-    "lat": 49.3781,
-    "lon": 16.1417
-  },
-  "Dolní Bory": {
-    "re": "Dolní Bor|\\bBory\\b",
-    "dotaz": "Dolní Bory, Bory, Česko",
-    "lat": 49.4442,
-    "lon": 16.0711
-  },
-  "Pohled": {
-    "re": "Pohled|Frauenthal",
-    "dotaz": "Pohled, okres Havlíčkův Brod, Česko",
-    "lat": 49.6053,
-    "lon": 15.6558
-  },
-  "Jiříkov": {
-    "re": "Jiříkov|Jirikow",
-    "dotaz": "Jiříkov, Kámen, okres Havlíčkův Brod, Česko",
-    "lat": 49.7153,
-    "lon": 15.5186
-  },
-  "Poděbrady": {
-    "re": "Poděbrad",
-    "dotaz": "Poděbrady, Česko",
-    "lat": 50.1425,
-    "lon": 15.1189
-  },
-  "Žamberk": {
-    "re": "Žamberk|Zamberk",
-    "dotaz": "Žamberk, Česko",
-    "lat": 50.0864,
-    "lon": 16.4656
-  },
-  "Smetanova Lhota": {
-    "re": "Smetanova Lhota|Vrabsko",
-    "dotaz": "Smetanova Lhota, okres Písek, Česko",
-    "lat": 49.4447,
-    "lon": 14.0847
-  },
-  "Rychnov nad Kněžnou": {
-    "re": "Rychnov",
-    "dotaz": "Rychnov nad Kněžnou, Česko",
-    "lat": 50.1633,
-    "lon": 16.2748
-  },
-  "Vlčice": {
-    "re": "Vlčic|Wildschütz",
-    "dotaz": "Vlčice, okres Trutnov, Česko",
-    "lat": 50.5686,
-    "lon": 15.8181
-  },
-  "Červeněves": {
-    "re": "Červeněv|Cervenew",
-    "dotaz": "Červeněves, Smidary, okres Hradec Králové, Česko",
-    "lat": 50.2803,
-    "lon": 15.493
-  },
-  "Libčice nad Vltavou": {
-    "re": "Libčic",
-    "dotaz": "Libčice nad Vltavou, okres Praha-západ, Česko",
-    "lat": 50.1989,
-    "lon": 14.3624
-  },
-  "Dúbrava": {
-    "re": "Dúbrav|Dubrav",
-    "dotaz": "Dúbrava, okres Snina, Slovensko",
-    "lat": 48.876,
-    "lon": 22.3575
-  },
-  "Šmigovec": {
-    "re": "Šmigov|Smigov",
-    "dotaz": "Šmigovec, okres Snina, Slovensko",
-    "lat": 48.892,
-    "lon": 22.3176
-  },
-  "Bystřice nad Pernštejnem": {
-    "re": "Bystřic.*Pernštejn",
-    "dotaz": "Bystřice nad Pernštejnem, Česko",
-    "lat": 49.523,
-    "lon": 16.2611
-  },
-  "Brno": {
-    "re": "\\bBrn[oěe]\\b",
-    "dotaz": "Brno, Česko",
-    "lat": 49.1922,
-    "lon": 16.6113
-  },
-  "Hamry": {
-    "re": "Hamr",
-    "dotaz": "Hamry, okres Chrudim, Česko",
-    "lat": 49.7377,
-    "lon": 15.9273,
-    "osm": "Hamry, okres Chrudim, Pardubický kraj, Česko"
-  },
-  "Březnice": {
-    "re": "Březnic",
-    "dotaz": "Březnice, okres Příbram, Česko",
-    "lat": 49.5574,
-    "lon": 13.9508,
-    "osm": "Březnice, okres Příbram, Středočeský kraj, 262 72, Česko"
-  },
-  "Koupě": {
-    "re": "Koup[iíě]",
-    "dotaz": "Koupě, okres Příbram, Česko",
-    "lat": 49.5147,
-    "lon": 13.9184,
-    "osm": "Koupě, okres Příbram, Středočeský kraj, Česko"
-  },
-  "Kutná Hora": {
-    "re": "Kutn[éá] Hor",
-    "dotaz": "Kutná Hora, Česko",
-    "lat": 49.9487,
-    "lon": 15.2681,
-    "osm": "Kutná Hora, okres Kutná Hora, Středočeský kraj, Česko"
-  },
-  "Čáslav": {
-    "re": "Čáslav",
-    "dotaz": "Čáslav, Česko",
-    "lat": 49.9109,
-    "lon": 15.3913,
-    "osm": "Čáslav, okres Kutná Hora, Středočeský kraj, 286 01, Česko"
-  },
-  "Jistebnice": {
-    "re": "Jistebnic",
-    "dotaz": "Jistebnice, Česko",
-    "lat": 49.4856,
-    "lon": 14.5277,
-    "osm": "Jistebnice, okres Tábor, Jihočeský kraj, Jihozápad, Česko"
-  },
-  "Končice": {
-    "re": "Končic",
-    "dotaz": "Končice, Žiželice, okres Kolín, Česko",
-    "lat": 50.1383,
-    "lon": 15.3522
-  },
-  "Dobšice": {
-    "re": "Dobšic",
-    "dotaz": "Dobšice, okres Nymburk, Česko",
-    "lat": 50.1553,
-    "lon": 15.2631
-  },
-  "Chvalovice": {
-    "re": "Chvalovic",
-    "dotaz": "Chvalovice, okres Nymburk, Česko",
-    "lat": 50.1442,
-    "lon": 15.1156
-  },
-  "Malé Zboží": {
-    "re": "Zboží",
-    "dotaz": "Malé Zboží, Poděbrady, Česko",
-    "lat": 50.1611,
-    "lon": 15.1436
-  },
-  "Vyšehořovice": {
-    "re": "Vyšeh",
-    "dotaz": "Vyšehořovice, Česko",
-    "lat": 50.1178,
-    "lon": 14.7737,
-    "osm": "Vyšehořovice, okres Praha-východ, Středočeský kraj, 250 87, Česko"
-  },
-  "Červené Pečky": {
-    "re": "Červen[éý]ch?\\s+Pečk|\\bPečk[yách]",
-    "dotaz": "Červené Pečky, Česko",
-    "lat": 49.9782,
-    "lon": 15.2084,
-    "osm": "Červené Pečky, okres Kolín, Středočeský kraj, 281 21, Česko"
-  },
-  "Bojiště": {
-    "re": "Bojišt",
-    "dotaz": "Bojiště, Červené Pečky, Česko",
-    "lat": 49.9705,
-    "lon": 15.2013,
-    "osm": "Bojiště, Červené Pečky, okres Kolín, Středočeský kraj, 281 21, Česko"
-  },
-  "Borovník": {
-    "re": "Borovník",
-    "dotaz": "Borovník, okres Brno-venkov, Česko",
-    "lat": 49.3547,
-    "lon": 16.2286
-  },
-  "Stráž nad Ohří": {
-    "lat": 50.3444,
-    "lon": 13.0531,
-    "re": "Stráž.*Ohří|Wart[aěy]|Hauenstein|Hauenštejn"
-  },
-  "Kouřim": {
-    "lat": 50.0031,
-    "lon": 14.9786,
-    "re": "Kouřim"
-  },
-  "Kolín": {
-    "lat": 50.0281,
-    "lon": 15.2006,
-    "re": "\\bKolín"
-  },
-  "Lobeč": {
-    "lat": 50.2444,
-    "lon": 14.3075,
-    "re": "Lobeč|Lobč"
-  },
-  "Holubice": {
-    "lat": 50.2047,
-    "lon": 14.2889,
-    "re": "Holubic"
-  },
-  "Blažkov": {
-    "re": "Blažkov",
-    "dotaz": "Blažkov, okres Žďár nad Sázavou, Česko",
-    "lat": 49.4792,
-    "lon": 16.2164
-  },
-  "Zvole": {
-    "re": "Zvol[ei]",
-    "dotaz": "Zvole, okres Žďár nad Sázavou, Česko",
-    "lat": 49.4939,
-    "lon": 16.1917
-  },
-  "Josefsdorf (Josefův Důl)": {
-    "re": "Josefsdorf|Storf",
-    "dotaz": "Josefův Důl, Rožná, okres Žďár nad Sázavou, Česko",
-    "lat": 49.4678,
-    "lon": 16.2411
-  },
-  "Domanínek": {
-    "re": "Domanínek|Domanínk",
-    "dotaz": "Domanínek, Bystřice nad Pernštejnem, Česko",
-    "lat": 49.5347,
-    "lon": 16.2364
-  },
-  "Strihovce": {
-    "re": "Strihovc|Strihoviec",
-    "dotaz": "Strihovce, okres Snina, Slovensko",
-    "lat": 48.9006,
-    "lon": 22.295
-  },
-  "Čechtice": {
-    "re": "Čechtic",
-    "dotaz": "Čechtice, okres Benešov, Česko",
-    "lat": 49.6258,
-    "lon": 15.0481
-  },
-  "Dobříš": {
-    "re": "Dobříš",
-    "dotaz": "Dobříš, okres Příbram, Česko",
-    "lat": 49.7811,
-    "lon": 14.1694
-  },
-  "Brandýs nad Labem": {
-    "re": "Brandýs",
-    "dotaz": "Brandýs nad Labem, Česko",
-    "lat": 50.1872,
-    "lon": 14.6633
-  },
-  "Vlasenice": {
-    "re": "Vlasenic",
-    "dotaz": "Vlasenice, Jistebnice, okres Tábor, Česko",
-    "lat": 49.4475,
-    "lon": 14.5578
-  },
-  "Žiželice": {
-    "re": "Žiželic",
-    "dotaz": "Žiželice, okres Kolín, Česko",
-    "lat": 50.1339,
-    "lon": 15.3925
-  },
-  "Vlkov nad Lesy": {
-    "re": "\\bVlkov",
-    "dotaz": "Vlkov nad Lesy, okres Nymburk, Česko",
-    "lat": 50.1742,
-    "lon": 15.3986
-  },
-  "Svatbín (Svrabov)": {
-    "re": "Svrabov|Svatbín",
-    "dotaz": "Svatbín, Kostelec nad Černými lesy, Česko",
-    "lat": 49.9989,
-    "lon": 14.8286
-  },
-  "Škvorec": {
-    "re": "Škvor|Sskwor",
-    "dotaz": "Škvorec, okres Praha-východ, Česko",
-    "lat": 50.0469,
-    "lon": 14.7339
-  },
-  "Chrást": {
-    "re": "Chrást",
-    "dotaz": "Chrást, okres Nymburk, Česko",
-    "lat": 50.1194,
-    "lon": 14.9086
-  },
-  "Chýšť": {
-    "re": "Chýšť|Chýšt",
-    "dotaz": "Chýšť, okres Pardubice, Česko",
-    "lat": 50.1258,
-    "lon": 15.5458
-  },
-  "Úhonice": {
-    "re": "Úhonic",
-    "dotaz": "Úhonice, okres Praha-západ, Česko",
-    "lat": 50.0431,
-    "lon": 14.1864
-  },
-  "Smiřice": {
-    "re": "Smiřic",
-    "dotaz": "Smiřice, okres Hradec Králové, Česko",
-    "lat": 50.2994,
-    "lon": 15.8622
-  },
-  "Krucemburk": {
-    "re": "Krucemburk",
-    "dotaz": "Krucemburk, okres Havlíčkův Brod, Česko",
-    "lat": 49.6881,
-    "lon": 15.8522
-  },
-  "Horní Studenec": {
-    "re": "Studenec|Studenc",
-    "dotaz": "Horní Studenec, Ždírec nad Doubravou, Česko",
-    "lat": 49.7219,
-    "lon": 15.8058
-  },
-  "Chomutov": {
-    "re": "Chomutov",
-    "dotaz": "Chomutov, Česko",
-    "lat": 50.4605,
-    "lon": 13.4178
-  },
-  "Třebusice": {
-    "re": "Třebusic",
-    "dotaz": "Třebusice, Česko",
-    "lat": 50.2023,
-    "lon": 14.1785
-  },
-  "Minice": {
-    "re": "Minic",
-    "dotaz": "Minice, Kralupy nad Vltavou, Česko",
-    "lat": 50.2319,
-    "lon": 14.3015
-  },
-  "Poniklá": {
-    "re": "Ponikl",
-    "dotaz": "Poniklá, okres Semily, Česko",
-    "lat": 50.6608,
-    "lon": 15.4608
-  },
-  "Feldkirch": {
-    "re": "Feldkirch",
-    "dotaz": "Feldkirch, Vorarlberg, Rakousko",
-    "lat": 47.2372,
-    "lon": 9.5986
-  },
-  "Pučery": {
-    "re": "Pučer",
-    "dotaz": "Pučery, okres Kolín, Česko",
-    "lat": 49.9614,
-    "lon": 15.0836
-  },
-  "Vižina": {
-    "re": "Vižin",
-    "dotaz": "Vižina, okres Beroun, Česko",
-    "lat": 49.8408,
-    "lon": 14.1292
-  },
-  "Skřipel": {
-    "re": "Skřip[el]",
-    "dotaz": "Skřipel, okres Beroun, Česko",
-    "lat": 49.8397,
-    "lon": 14.0881
-  },
-  "Druhlice": {
-    "re": "Druhlic",
-    "dotaz": "Druhlice, okres Příbram, Česko",
-    "lat": 49.7547,
-    "lon": 14.1653
-  },
-  "Dřevčice": {
-    "re": "Dřevčic",
-    "dotaz": "Dřevčice, okres Praha-východ, Česko",
-    "lat": 50.1686,
-    "lon": 14.6231
-  },
-  "Vinoř": {
-    "re": "Vinoř",
-    "dotaz": "Vinoř, Praha, Česko",
-    "lat": 50.1419,
-    "lon": 14.5797
-  },
-  "Nový Brázdim": {
-    "re": "Brázdim",
-    "dotaz": "Brázdim, okres Praha-východ, Česko",
-    "lat": 50.1819,
-    "lon": 14.5881
-  },
-  "Veleň": {
-    "re": "Vele[nň]",
-    "dotaz": "Veleň, okres Praha-východ, Česko",
-    "lat": 50.1753,
-    "lon": 14.5583
-  },
-  "Křivsoudov": {
-    "re": "Křivsoudov",
-    "dotaz": "Křivsoudov, okres Benešov, Česko",
-    "lat": 49.6317,
-    "lon": 15.0914
-  },
-  "Lužec nad Cidlinou": {
-    "re": "Lužec nad Cidlinou|Lužc",
-    "dotaz": "Lužec nad Cidlinou, okres Hradec Králové, Česko",
-    "lat": 50.1794,
-    "lon": 15.3944
-  },
-  "Lovčice": {
-    "re": "Lovčic",
-    "dotaz": "Lovčice, okres Hradec Králové, Česko",
-    "lat": 50.1408,
-    "lon": 15.4008
-  },
-  "Hradišťko": {
-    "re": "Hradišťk",
-    "dotaz": "Hradišťko II, okres Kolín, Česko",
-    "lat": 50.1194,
-    "lon": 15.3586
-  },
-  "Zbraň": {
-    "re": "Zbra[nň]",
-    "dotaz": "Zbraň, Končice, okres Kolín, Česko",
-    "lat": 50.1233,
-    "lon": 15.3669
-  },
-  "Kohoutov": {
-    "re": "Kohoutov",
-    "dotaz": "Kohoutov, Krucemburk, okres Havlíčkův Brod, Česko",
-    "lat": 49.7111,
-    "lon": 15.8622
-  },
-  "Slavětín": {
-    "re": "Slavětín",
-    "dotaz": "Slavětín, okres Havlíčkův Brod, Česko",
-    "lat": 49.7014,
-    "lon": 15.8003
-  },
-  "Svratouch": {
-    "re": "Svratouch",
-    "dotaz": "Svratouch, okres Chrudim, Česko",
-    "lat": 49.7294,
-    "lon": 16.0328
-  },
-  "Markvarec": {
-    "re": "Markvar",
-    "dotaz": "Markvarec, Česká Bělá / Černovice, Česko",
-    "lat": 49.3653,
-    "lon": 14.9508
-  },
-  "Matějovice": {
-    "re": "Matějovic",
-    "dotaz": "Matějovice, okres Jindřichův Hradec / Morava, Česko",
-    "lat": 49.1389,
-    "lon": 15.3014
-  },
-  "Zbyšov": {
-    "re": "Zbyšov",
-    "dotaz": "Zbyšov, okres Kutná Hora, Česko",
-    "lat": 49.8117,
-    "lon": 15.3522
-  },
-  "Lenešice": {
-    "re": "Lenešic",
-    "dotaz": "Lenešice, okres Louny, Česko",
-    "lat": 50.3719,
-    "lon": 13.7606
-  },
-  "Žichov": {
-    "re": "Žichov",
-    "dotaz": "Žichov, Měrunice, Česko",
-    "lat": 50.4717,
-    "lon": 13.8017
-  },
-  "Tursko": {
-    "re": "Tursk",
-    "dotaz": "Tursko, okres Praha-západ, Česko",
-    "lat": 50.1908,
-    "lon": 14.3247
-  },
-  "Gründelhütten (Horní Rakousy)": {
-    "re": "Gründelhütten|Horní Rakous",
-    "dotaz": "Horní Rakousy, Rakousko",
-    "lat": 48.3069,
-    "lon": 14.2858
-  },
-  "Studnice (Dlouhý mlýn)": {
-    "re": "Dlouhý mlýn|Dlouhá čp|Studnic",
-    "dotaz": "Studnice, okres Chrudim, Česko",
-    "lat": 49.7444,
-    "lon": 15.8997
-  },
-  "Ždírec nad Doubravou": {
-    "re": "Ždírc|Ždírec",
-    "dotaz": "Ždírec nad Doubravou, Česko",
-    "lat": 49.6989,
-    "lon": 15.8147
-  },
-  "Nymburk": {
-    "re": "Nymburk",
-    "dotaz": "Nymburk, Česko",
-    "lat": 50.1861,
-    "lon": 15.0417
-  },
-  "Kamenné Žehrovice": {
-    "re": "Kamenné Žehrovice|Žehrovic",
-    "dotaz": "Kamenné Žehrovice, okres Kladno, Česko",
-    "lat": 50.1419,
-    "lon": 14.0303
-  },
-  "Příbram": {
-    "re": "Příbram",
-    "dotaz": "Příbram, Česko",
-    "lat": 49.6899,
-    "lon": 14.0104
-  },
-  "Duby (Sedlec)": {
-    "re": "Duby čp|Dusy",
-    "dotaz": "Sedlec, Kutná Hora, Česko",
-    "lat": 49.9606,
-    "lon": 15.2889
-  },
-  "Strančice": {
-    "re": "Stránčic|Strančic",
-    "dotaz": "Strančice, okres Praha-východ, Česko",
-    "lat": 49.9469,
-    "lon": 14.6775
-  },
-  "Hostovlice": {
-    "re": "Hostovlic",
-    "dotaz": "Hostovlice, okres Kutná Hora, Česko",
-    "lat": 49.8586,
-    "lon": 15.5125
-  },
-  "Březiny": {
-    "re": "Březin",
-    "dotaz": "Březiny, okres Svitavy, Česko",
-    "lat": 49.7019,
-    "lon": 16.1208
-  },
-  "Borová": {
-    "re": "Borov[áé]",
-    "dotaz": "Borová, okres Svitavy, Česko",
-    "lat": 49.7406,
-    "lon": 16.1617
-  }
+ "Praha": {
+  "re": "Prah|Smíchov|Braník|Dejvice|Malá Strana|Staré Město|Nové Město",
+  "dotaz": "Praha, Česko",
+  "lat": 50.0755,
+  "lon": 14.4378
+ },
+ "Staré Ransko": {
+  "re": "Ransk",
+  "dotaz": "Staré Ransko, Krucemburk, Česko",
+  "lat": 49.6697,
+  "lon": 15.8339
+ },
+ "Hluboká": {
+  "re": "Hlubok",
+  "dotaz": "Hluboká, Krucemburk, okres Havlíčkův Brod, Česko",
+  "lat": 49.6875,
+  "lon": 15.8394
+ },
+ "Žleby": {
+  "re": "Žleb",
+  "dotaz": "Žleby, okres Kutná Hora, Česko",
+  "lat": 49.8886,
+  "lon": 15.4839
+ },
+ "Dolní Krupá": {
+  "re": "Dolní Krup",
+  "dotaz": "Dolní Krupá, okres Havlíčkův Brod, Česko",
+  "lat": 49.6625,
+  "lon": 15.6056
+ },
+ "Chlum": {
+  "re": "\\bChlum\\b",
+  "dotaz": "Chlum, Hlinsko, Česko",
+  "lat": 49.7267,
+  "lon": 15.8758
+ },
+ "Čachotín": {
+  "re": "Čachot",
+  "dotaz": "Čachotín, okres Havlíčkův Brod, Česko",
+  "lat": 49.6758,
+  "lon": 15.5819
+ },
+ "Křižanov": {
+  "re": "Křižanov",
+  "dotaz": "Křižanov, okres Žďár nad Sázavou, Česko",
+  "lat": 49.3878,
+  "lon": 16.1086
+ },
+ "Chlumětín": {
+  "re": "Chlumětín",
+  "dotaz": "Chlumětín, okres Žďár nad Sázavou, Česko",
+  "lat": 49.7239,
+  "lon": 16.0175
+ },
+ "Františkodol": {
+  "re": "Františkodol|Fraunsthal",
+  "dotaz": "Františkodol, Světlá nad Sázavou, Česko",
+  "lat": 49.6478,
+  "lon": 15.3886
+ },
+ "Olešná": {
+  "re": "Olešn|Volešn",
+  "dotaz": "Olešná u Havlíčkova Brodu, Česko",
+  "lat": 49.6819,
+  "lon": 15.5414
+ },
+ "Havlíčkův Brod": {
+  "re": "Havlíčk",
+  "dotaz": "Havlíčkův Brod, Česko",
+  "lat": 49.6078,
+  "lon": 15.5806
+ },
+ "Hradec Králové": {
+  "re": "Hradc?e?i? Králové|Hradec",
+  "dotaz": "Hradec Králové, Česko",
+  "lat": 50.2092,
+  "lon": 15.8328
+ },
+ "Rumburk": {
+  "re": "Rumburk",
+  "dotaz": "Rumburk, Česko",
+  "lat": 50.9515,
+  "lon": 14.557
+ },
+ "Česká Kamenice": {
+  "re": "Česká Kamenice",
+  "dotaz": "Česká Kamenice, Česko",
+  "lat": 50.7991,
+  "lon": 14.4173
+ },
+ "Sobíňov": {
+  "re": "Sobíňov|Sobiňov",
+  "dotaz": "Sobíňov, Česko",
+  "lat": 49.6897,
+  "lon": 15.7533
+ },
+ "Sopoty": {
+  "re": "Sopot",
+  "dotaz": "Sopoty, Sobíňov, Česko",
+  "lat": 49.6975,
+  "lon": 15.7508
+ },
+ "Jívoví": {
+  "re": "Jívov|Jivov",
+  "dotaz": "Jívoví, Česko",
+  "lat": 49.4183,
+  "lon": 16.0825
+ },
+ "Kundratice": {
+  "re": "Kundratic",
+  "dotaz": "Kundratice, Křižanov, Česko",
+  "lat": 49.3781,
+  "lon": 16.1417
+ },
+ "Dolní Bory": {
+  "re": "Dolní Bor|\\bBory\\b",
+  "dotaz": "Dolní Bory, Bory, Česko",
+  "lat": 49.4442,
+  "lon": 16.0711
+ },
+ "Pohled": {
+  "re": "Pohled|Frauenthal",
+  "dotaz": "Pohled, okres Havlíčkův Brod, Česko",
+  "lat": 49.6053,
+  "lon": 15.6558
+ },
+ "Jiříkov": {
+  "re": "Jiříkov|Jirikow",
+  "dotaz": "Jiříkov, Kámen, okres Havlíčkův Brod, Česko",
+  "lat": 49.7153,
+  "lon": 15.5186
+ },
+ "Poděbrady": {
+  "re": "Poděbrad",
+  "dotaz": "Poděbrady, Česko",
+  "lat": 50.1425,
+  "lon": 15.1189
+ },
+ "Žamberk": {
+  "re": "Žamberk|Zamberk",
+  "dotaz": "Žamberk, Česko",
+  "lat": 50.0864,
+  "lon": 16.4656
+ },
+ "Smetanova Lhota": {
+  "re": "Smetanova Lhota|Vrabsko",
+  "dotaz": "Smetanova Lhota, okres Písek, Česko",
+  "lat": 49.4447,
+  "lon": 14.0847
+ },
+ "Rychnov nad Kněžnou": {
+  "re": "Rychnov",
+  "dotaz": "Rychnov nad Kněžnou, Česko",
+  "lat": 50.1633,
+  "lon": 16.2748
+ },
+ "Vlčice": {
+  "re": "Vlčic|Wildschütz",
+  "dotaz": "Vlčice, okres Trutnov, Česko",
+  "lat": 50.5686,
+  "lon": 15.8181
+ },
+ "Červeněves": {
+  "re": "Červeněv|Cervenew",
+  "dotaz": "Červeněves, Smidary, okres Hradec Králové, Česko",
+  "lat": 50.2803,
+  "lon": 15.493
+ },
+ "Libčice nad Vltavou": {
+  "re": "Libčic",
+  "dotaz": "Libčice nad Vltavou, okres Praha-západ, Česko",
+  "lat": 50.1989,
+  "lon": 14.3624
+ },
+ "Dúbrava": {
+  "re": "Dúbrav|Dubrav",
+  "dotaz": "Dúbrava, okres Snina, Slovensko",
+  "lat": 48.876,
+  "lon": 22.3575
+ },
+ "Šmigovec": {
+  "re": "Šmigov|Smigov",
+  "dotaz": "Šmigovec, okres Snina, Slovensko",
+  "lat": 48.892,
+  "lon": 22.3176
+ },
+ "Bystřice nad Pernštejnem": {
+  "re": "Bystřic.*Pernštejn",
+  "dotaz": "Bystřice nad Pernštejnem, Česko",
+  "lat": 49.523,
+  "lon": 16.2611
+ },
+ "Brno": {
+  "re": "\\bBrn[oěe]\\b",
+  "dotaz": "Brno, Česko",
+  "lat": 49.1922,
+  "lon": 16.6113
+ },
+ "Hamry": {
+  "re": "Hamr",
+  "dotaz": "Hamry, okres Chrudim, Česko",
+  "lat": 49.7377,
+  "lon": 15.9273,
+  "osm": "Hamry, okres Chrudim, Pardubický kraj, Česko"
+ },
+ "Březnice": {
+  "re": "Březnic",
+  "dotaz": "Březnice, okres Příbram, Česko",
+  "lat": 49.5574,
+  "lon": 13.9508,
+  "osm": "Březnice, okres Příbram, Středočeský kraj, 262 72, Česko"
+ },
+ "Koupě": {
+  "re": "Koup[iíě]",
+  "dotaz": "Koupě, okres Příbram, Česko",
+  "lat": 49.5147,
+  "lon": 13.9184,
+  "osm": "Koupě, okres Příbram, Středočeský kraj, Česko"
+ },
+ "Kutná Hora": {
+  "re": "Kutn[éá] Hor",
+  "dotaz": "Kutná Hora, Česko",
+  "lat": 49.9487,
+  "lon": 15.2681,
+  "osm": "Kutná Hora, okres Kutná Hora, Středočeský kraj, Česko"
+ },
+ "Čáslav": {
+  "re": "Čáslav",
+  "dotaz": "Čáslav, Česko",
+  "lat": 49.9109,
+  "lon": 15.3913,
+  "osm": "Čáslav, okres Kutná Hora, Středočeský kraj, 286 01, Česko"
+ },
+ "Jistebnice": {
+  "re": "Jistebnic",
+  "dotaz": "Jistebnice, Česko",
+  "lat": 49.4856,
+  "lon": 14.5277,
+  "osm": "Jistebnice, okres Tábor, Jihočeský kraj, Jihozápad, Česko"
+ },
+ "Končice": {
+  "re": "Končic",
+  "dotaz": "Končice, Žiželice, okres Kolín, Česko",
+  "lat": 50.1383,
+  "lon": 15.3522
+ },
+ "Dobšice": {
+  "re": "Dobšic",
+  "dotaz": "Dobšice, okres Nymburk, Česko",
+  "lat": 50.1553,
+  "lon": 15.2631
+ },
+ "Chvalovice": {
+  "re": "Chvalovic",
+  "dotaz": "Chvalovice, okres Nymburk, Česko",
+  "lat": 50.1442,
+  "lon": 15.1156
+ },
+ "Malé Zboží": {
+  "re": "Zboží",
+  "dotaz": "Malé Zboží, Poděbrady, Česko",
+  "lat": 50.1611,
+  "lon": 15.1436
+ },
+ "Vyšehořovice": {
+  "re": "Vyšeh",
+  "dotaz": "Vyšehořovice, Česko",
+  "lat": 50.1178,
+  "lon": 14.7737,
+  "osm": "Vyšehořovice, okres Praha-východ, Středočeský kraj, 250 87, Česko"
+ },
+ "Červené Pečky": {
+  "re": "Červen[éý]ch?\\s+Pečk|\\bPečk[yách]",
+  "dotaz": "Červené Pečky, Česko",
+  "lat": 49.9782,
+  "lon": 15.2084,
+  "osm": "Červené Pečky, okres Kolín, Středočeský kraj, 281 21, Česko"
+ },
+ "Bojiště": {
+  "re": "Bojišt",
+  "dotaz": "Bojiště, Červené Pečky, Česko",
+  "lat": 49.9705,
+  "lon": 15.2013,
+  "osm": "Bojiště, Červené Pečky, okres Kolín, Středočeský kraj, 281 21, Česko"
+ },
+ "Borovník": {
+  "re": "Borovník",
+  "dotaz": "Borovník, okres Brno-venkov, Česko",
+  "lat": 49.3547,
+  "lon": 16.2286
+ },
+ "Stráž nad Ohří": {
+  "lat": 50.3444,
+  "lon": 13.0531,
+  "re": "Stráž.*Ohří|Wart[aěy]|Hauenstein|Hauenštejn"
+ },
+ "Kouřim": {
+  "lat": 50.0031,
+  "lon": 14.9786,
+  "re": "Kouřim"
+ },
+ "Kolín": {
+  "lat": 50.0281,
+  "lon": 15.2006,
+  "re": "\\bKolín"
+ },
+ "Lobeč": {
+  "lat": 50.2444,
+  "lon": 14.3075,
+  "re": "Lobeč|Lobč"
+ },
+ "Holubice": {
+  "lat": 50.2047,
+  "lon": 14.2889,
+  "re": "Holubic"
+ },
+ "Blažkov": {
+  "re": "Blažkov",
+  "dotaz": "Blažkov, okres Žďár nad Sázavou, Česko",
+  "lat": 49.4792,
+  "lon": 16.2164
+ },
+ "Zvole": {
+  "re": "Zvol[ei]",
+  "dotaz": "Zvole, okres Žďár nad Sázavou, Česko",
+  "lat": 49.4939,
+  "lon": 16.1917
+ },
+ "Josefsdorf (Josefův Důl)": {
+  "re": "Josefsdorf|Storf",
+  "dotaz": "Josefův Důl, Rožná, okres Žďár nad Sázavou, Česko",
+  "lat": 49.4678,
+  "lon": 16.2411
+ },
+ "Domanínek": {
+  "re": "Domanínek|Domanínk",
+  "dotaz": "Domanínek, Bystřice nad Pernštejnem, Česko",
+  "lat": 49.5347,
+  "lon": 16.2364
+ },
+ "Strihovce": {
+  "re": "Strihovc|Strihoviec",
+  "dotaz": "Strihovce, okres Snina, Slovensko",
+  "lat": 48.9006,
+  "lon": 22.295
+ },
+ "Čechtice": {
+  "re": "Čechtic",
+  "dotaz": "Čechtice, okres Benešov, Česko",
+  "lat": 49.6258,
+  "lon": 15.0481
+ },
+ "Dobříš": {
+  "re": "Dobříš",
+  "dotaz": "Dobříš, okres Příbram, Česko",
+  "lat": 49.7811,
+  "lon": 14.1694
+ },
+ "Brandýs nad Labem": {
+  "re": "Brandýs",
+  "dotaz": "Brandýs nad Labem, Česko",
+  "lat": 50.1872,
+  "lon": 14.6633
+ },
+ "Vlasenice": {
+  "re": "Vlasenic",
+  "dotaz": "Vlasenice, Jistebnice, okres Tábor, Česko",
+  "lat": 49.4475,
+  "lon": 14.5578
+ },
+ "Žiželice": {
+  "re": "Žiželic",
+  "dotaz": "Žiželice, okres Kolín, Česko",
+  "lat": 50.1339,
+  "lon": 15.3925
+ },
+ "Vlkov nad Lesy": {
+  "re": "\\bVlkov",
+  "dotaz": "Vlkov nad Lesy, okres Nymburk, Česko",
+  "lat": 50.1742,
+  "lon": 15.3986
+ },
+ "Svatbín (Svrabov)": {
+  "re": "Svrabov|Svatbín",
+  "dotaz": "Svatbín, Kostelec nad Černými lesy, Česko",
+  "lat": 49.9989,
+  "lon": 14.8286
+ },
+ "Škvorec": {
+  "re": "Škvor|Sskwor",
+  "dotaz": "Škvorec, okres Praha-východ, Česko",
+  "lat": 50.0469,
+  "lon": 14.7339
+ },
+ "Chrást": {
+  "re": "Chrást",
+  "dotaz": "Chrást, okres Nymburk, Česko",
+  "lat": 50.1194,
+  "lon": 14.9086
+ },
+ "Chýšť": {
+  "re": "Chýšť|Chýšt",
+  "dotaz": "Chýšť, okres Pardubice, Česko",
+  "lat": 50.1258,
+  "lon": 15.5458
+ },
+ "Úhonice": {
+  "re": "Úhonic",
+  "dotaz": "Úhonice, okres Praha-západ, Česko",
+  "lat": 50.0431,
+  "lon": 14.1864
+ },
+ "Smiřice": {
+  "re": "Smiřic",
+  "dotaz": "Smiřice, okres Hradec Králové, Česko",
+  "lat": 50.2994,
+  "lon": 15.8622
+ },
+ "Krucemburk": {
+  "re": "Krucemburk",
+  "dotaz": "Krucemburk, okres Havlíčkův Brod, Česko",
+  "lat": 49.6881,
+  "lon": 15.8522
+ },
+ "Horní Studenec": {
+  "re": "Studenec|Studenc",
+  "dotaz": "Horní Studenec, Ždírec nad Doubravou, Česko",
+  "lat": 49.7219,
+  "lon": 15.8058
+ },
+ "Chomutov": {
+  "re": "Chomutov",
+  "dotaz": "Chomutov, Česko",
+  "lat": 50.4605,
+  "lon": 13.4178
+ },
+ "Třebusice": {
+  "re": "Třebusic",
+  "dotaz": "Třebusice, Česko",
+  "lat": 50.2023,
+  "lon": 14.1785
+ },
+ "Minice": {
+  "re": "Minic",
+  "dotaz": "Minice, Kralupy nad Vltavou, Česko",
+  "lat": 50.2319,
+  "lon": 14.3015
+ },
+ "Poniklá": {
+  "re": "Ponikl",
+  "dotaz": "Poniklá, okres Semily, Česko",
+  "lat": 50.6608,
+  "lon": 15.4608
+ },
+ "Feldkirch": {
+  "re": "Feldkirch",
+  "dotaz": "Feldkirch, Vorarlberg, Rakousko",
+  "lat": 47.2372,
+  "lon": 9.5986
+ },
+ "Pučery": {
+  "re": "Pučer",
+  "dotaz": "Pučery, okres Kolín, Česko",
+  "lat": 49.9614,
+  "lon": 15.0836
+ },
+ "Vižina": {
+  "re": "Vižin",
+  "dotaz": "Vižina, okres Beroun, Česko",
+  "lat": 49.8408,
+  "lon": 14.1292
+ },
+ "Skřipel": {
+  "re": "Skřip[el]",
+  "dotaz": "Skřipel, okres Beroun, Česko",
+  "lat": 49.8397,
+  "lon": 14.0881
+ },
+ "Druhlice": {
+  "re": "Druhlic",
+  "dotaz": "Druhlice, okres Příbram, Česko",
+  "lat": 49.7547,
+  "lon": 14.1653
+ },
+ "Dřevčice": {
+  "re": "Dřevčic",
+  "dotaz": "Dřevčice, okres Praha-východ, Česko",
+  "lat": 50.1686,
+  "lon": 14.6231
+ },
+ "Vinoř": {
+  "re": "Vinoř",
+  "dotaz": "Vinoř, Praha, Česko",
+  "lat": 50.1419,
+  "lon": 14.5797
+ },
+ "Nový Brázdim": {
+  "re": "Brázdim",
+  "dotaz": "Brázdim, okres Praha-východ, Česko",
+  "lat": 50.1819,
+  "lon": 14.5881
+ },
+ "Veleň": {
+  "re": "Vele[nň]",
+  "dotaz": "Veleň, okres Praha-východ, Česko",
+  "lat": 50.1753,
+  "lon": 14.5583
+ },
+ "Křivsoudov": {
+  "re": "Křivsoudov",
+  "dotaz": "Křivsoudov, okres Benešov, Česko",
+  "lat": 49.6317,
+  "lon": 15.0914
+ },
+ "Lužec nad Cidlinou": {
+  "re": "Lužec nad Cidlinou|Lužc",
+  "dotaz": "Lužec nad Cidlinou, okres Hradec Králové, Česko",
+  "lat": 50.1794,
+  "lon": 15.3944
+ },
+ "Lovčice": {
+  "re": "Lovčic",
+  "dotaz": "Lovčice, okres Hradec Králové, Česko",
+  "lat": 50.1408,
+  "lon": 15.4008
+ },
+ "Hradišťko": {
+  "re": "Hradišťk",
+  "dotaz": "Hradišťko II, okres Kolín, Česko",
+  "lat": 50.1194,
+  "lon": 15.3586
+ },
+ "Zbraň": {
+  "re": "Zbra[nň]",
+  "dotaz": "Zbraň, Končice, okres Kolín, Česko",
+  "lat": 50.1233,
+  "lon": 15.3669
+ },
+ "Kohoutov": {
+  "re": "Kohoutov",
+  "dotaz": "Kohoutov, Krucemburk, okres Havlíčkův Brod, Česko",
+  "lat": 49.7111,
+  "lon": 15.8622
+ },
+ "Slavětín": {
+  "re": "Slavětín",
+  "dotaz": "Slavětín, okres Havlíčkův Brod, Česko",
+  "lat": 49.7014,
+  "lon": 15.8003
+ },
+ "Svratouch": {
+  "re": "Svratouch",
+  "dotaz": "Svratouch, okres Chrudim, Česko",
+  "lat": 49.7294,
+  "lon": 16.0328
+ },
+ "Markvarec": {
+  "re": "Markvar",
+  "dotaz": "Markvarec, Česká Bělá / Černovice, Česko",
+  "lat": 49.3653,
+  "lon": 14.9508
+ },
+ "Matějovice": {
+  "re": "Matějovic",
+  "dotaz": "Matějovice, okres Jindřichův Hradec / Morava, Česko",
+  "lat": 49.1389,
+  "lon": 15.3014
+ },
+ "Zbyšov": {
+  "re": "Zbyšov",
+  "dotaz": "Zbyšov, okres Kutná Hora, Česko",
+  "lat": 49.8117,
+  "lon": 15.3522
+ },
+ "Lenešice": {
+  "re": "Lenešic",
+  "dotaz": "Lenešice, okres Louny, Česko",
+  "lat": 50.3719,
+  "lon": 13.7606
+ },
+ "Žichov": {
+  "re": "Žichov",
+  "dotaz": "Žichov, Měrunice, Česko",
+  "lat": 50.4717,
+  "lon": 13.8017
+ },
+ "Tursko": {
+  "re": "Tursk",
+  "dotaz": "Tursko, okres Praha-západ, Česko",
+  "lat": 50.1908,
+  "lon": 14.3247
+ },
+ "Gründelhütten (Horní Rakousy)": {
+  "re": "Gründelhütten|Horní Rakous",
+  "dotaz": "Horní Rakousy, Rakousko",
+  "lat": 48.3069,
+  "lon": 14.2858
+ },
+ "Studnice (Dlouhý mlýn)": {
+  "re": "Dlouhý mlýn|Dlouhá čp|Studnic",
+  "dotaz": "Studnice, okres Chrudim, Česko",
+  "lat": 49.7444,
+  "lon": 15.8997
+ },
+ "Ždírec nad Doubravou": {
+  "re": "Ždírc|Ždírec",
+  "dotaz": "Ždírec nad Doubravou, Česko",
+  "lat": 49.6989,
+  "lon": 15.8147
+ },
+ "Nymburk": {
+  "re": "Nymburk",
+  "dotaz": "Nymburk, Česko",
+  "lat": 50.1861,
+  "lon": 15.0417
+ },
+ "Kamenné Žehrovice": {
+  "re": "Kamenné Žehrovice|Žehrovic",
+  "dotaz": "Kamenné Žehrovice, okres Kladno, Česko",
+  "lat": 50.1419,
+  "lon": 14.0303
+ },
+ "Příbram": {
+  "re": "Příbram",
+  "dotaz": "Příbram, Česko",
+  "lat": 49.6899,
+  "lon": 14.0104
+ },
+ "Duby (Sedlec)": {
+  "re": "Duby čp|Dusy",
+  "dotaz": "Sedlec, Kutná Hora, Česko",
+  "lat": 49.9606,
+  "lon": 15.2889
+ },
+ "Strančice": {
+  "re": "Stránčic|Strančic",
+  "dotaz": "Strančice, okres Praha-východ, Česko",
+  "lat": 49.9469,
+  "lon": 14.6775
+ },
+ "Hostovlice": {
+  "re": "Hostovlic",
+  "dotaz": "Hostovlice, okres Kutná Hora, Česko",
+  "lat": 49.8586,
+  "lon": 15.5125
+ },
+ "Březiny": {
+  "re": "Březin",
+  "dotaz": "Březiny, okres Svitavy, Česko",
+  "lat": 49.7019,
+  "lon": 16.1208
+ },
+ "Borová": {
+  "re": "Borov[áé]",
+  "dotaz": "Borová, okres Svitavy, Česko",
+  "lat": 49.7406,
+  "lon": 16.1617
+ },
+ "Zichov": {
+  "re": "Zicho",
+  "dotaz": "Zichov, Česko",
+  "lat": 49.4851,
+  "lon": 13.1412,
+  "osm": "Zichov, Koloveč, okres Domažlice, Plzeňský kraj, 345 43, Česko"
+ },
+ "Močerady": {
+  "re": "Močer",
+  "dotaz": "Močerady, Česko",
+  "lat": 49.5174,
+  "lon": 13.0743,
+  "osm": "Močerady, okres Domažlice, Plzeňský kraj, Česko"
+ },
+ "Slatina (u Chudenic)": {
+  "lat": 49.4572,
+  "lon": 13.1728,
+  "re": "Slatin[aěy]",
+  "poznamka": "Slatina, část obce Chudenice, okres Klatovy, Plzeňský kraj"
+ }
 }

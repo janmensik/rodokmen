@@ -2052,5 +2052,65 @@
   ],
   "status": "ok",
   "note": ""
+ },
+ "zichov_krest_vaclav_jirkovsky_1787": {
+  "boxes": [
+   [
+    0.04,
+    0.7,
+    0.97,
+    0.94
+   ]
+  ],
+  "status": "ok",
+  "note": "20. 11. 1787: Wenzl Girkowsky, čp. 8"
+ },
+ "kolovec_oddani_petr_jirkovsky_1776": {
+  "boxes": [
+   [
+    0.06,
+    0.73,
+    0.97,
+    0.97
+   ]
+  ],
+  "status": "ok",
+  "note": "19. 11. 1776: Petr Jirkovský × Zuzana Málková"
+ },
+ "praha_prihlaska_frantisek_tichy_1860": {
+  "boxes": [
+   [
+    0.08,
+    0.18,
+    0.94,
+    0.76
+   ]
+  ],
+  "status": "ok",
+  "note": "Rodina Františka Tichého (* 1819) a Anny Svobodové (* 1830)"
+ },
+ "praha_prihlaska_frantisek_jirkovsky_1860": {
+  "boxes": [
+   [
+    0.06,
+    0.18,
+    0.95,
+    0.78
+   ]
+  ],
+  "status": "ok",
+  "note": "Rodina Františka Jirkovského (* 1826, † 29. 4. 1881) a Aloisie"
+ },
+ "praha_prihlaska_vaclav_jirkovsky_1850": {
+  "boxes": [
+   [
+    0.04,
+    0.18,
+    0.94,
+    0.76
+   ]
+  ],
+  "status": "ok",
+  "note": "Rodina Václava Jirkovského (Žichov) a Anny († 12. 8. 1855)"
  }
 }
