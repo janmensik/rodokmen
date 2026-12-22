@@ -13,6 +13,9 @@ ZIP rozbal do vlastní složky v dokumenty/. Na Windows spouštěj `python -I -X
 """
 import html, os, pathlib, re, sqlite3, sys
 from collections import defaultdict
+for _s in (sys.stdout, sys.stderr):   # UTF-8 výstup i na Windows bez -X utf8 (cp1250 neumí třeba „→“)
+    if hasattr(_s, "reconfigure"):
+        _s.reconfigure(encoding="utf-8", errors="replace")
 
 SKIP_TAGS = {"ADDR", "EMAIL", "PHON", "WWW", "FAX", "IDNO", "SSN"}   # kontakty a čísla dokladů do exportu nepatří
 TAG_MAP = {"BAPM": "CHR"}                                          # křest – ged_import zná jen CHR
@@ -96,6 +99,8 @@ def load(path):
     D["fam"] = defaultdict(lambda: {"h": None, "w": None, "c": []})
     for fid, iid, role in q("""select family_id, individual_id, individual_role_type from family_individual_connection
             where delete_flag = 0 order by family_id, child_order_in_family"""):
+        if iid not in D["ind"]:   # osoba smazaná jen v hlavní tabulce – žádné odkazy do prázdna (Gramps, MyHeritage)
+            continue
         f = D["fam"][fid]
         if role == 2:
             f["h"] = iid

@@ -1,6 +1,11 @@
 #!/usr/bin/env python3
 """Matriky a archiválie SOA Praha (eBadatelna, ebadatelna.soapraha.cz) bez prohlížeče a bez přihlášení.
 
+ZATÍM VYPNUTO: archiv od 2. 11. 2026 nástroj zakazuje (robots.txt „User-agent: rodokmen / Disallow: /“, HTTP 403)
+a brzda tools/slusne.py ho proto zastaví. Fungují jen link a a-link (bez sítě) a snimek / a-snimek se snímky,
+které uložil prohlížeč do mezipaměti (výřez a náhled bez sítě). Matriky čti v prohlížeči
+(reference/portaly.md, SOA Praha). Nástroj zůstává pro případ, že archiv přístup povolí.
+
 Použití (z kořene projektu):
   ebadatelna.py hledat "Obec"              -> lokality z našeptávače portálu (celý název „Obec - obec X - okres Y“);
                                             portál nemá číselná id lokalit, do „matriky“ dávej celý název
@@ -25,16 +30,19 @@ Portál má denní údržbu kolem 4:44 (asi 2 minuty). Ber ohled na server: stah
 """
 import glob, html, http.client, http.cookiejar, json, os, re, shutil, subprocess, sys, tempfile, time, unicodedata
 import urllib.error, urllib.parse, urllib.request
+import os as _os, sys as _sys; _sys.path.insert(0, _os.path.dirname(_os.path.abspath(__file__))); import slusne  # noqa: E402 – brzda proti zablokování archivem (společný limit dotazů, tools/slusne.py)
+import cache  # noqa: E402 – sdílená mezipaměť snímků (tools/cache.py)
+for _s in (sys.stdout, sys.stderr):   # UTF-8 výstup i na Windows bez -X utf8 (cp1250 neumí třeba „→“)
+    if hasattr(_s, "reconfigure"):
+        _s.reconfigure(encoding="utf-8", errors="replace")
 
 BASE = "https://ebadatelna.soapraha.cz"
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 _cj = http.cookiejar.CookieJar()
 _op = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(_cj))
-_op.addheaders = [
-    ("User-Agent", "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"),
-    ("Accept-Language", "cs,en;q=0.8"),
-]
+_op.addheaders = [("User-Agent", "Mozilla/5.0 (rodokmen)"), ("Accept-Language", "cs")]
 NEEXISTUJE = "neexistující stránku"
+PAUZA = 0.5   # s před každým požadavkem – ohled na server i při volání ve smyčce
 
 
 class Chyba(Exception):
@@ -48,9 +56,12 @@ def udrzba():
 
 
 def get(path, referer=None, binary=False, data=None, ajax_base=None):
-    """GET/POST s opakováním (2, 4, 8 s). Vrací (obsah, konečná adresa)."""
+    """GET/POST s opakováním (2, 4, 8 s; při HTTP 429 déle). Vrací (obsah, konečná adresa)."""
     url = path if path.startswith("http") else BASE + path
+    wait = 0
     for attempt in range(4):
+        time.sleep(wait or PAUZA)
+        wait = 2 ** (attempt + 1)
         req = urllib.request.Request(url, data=data)
         if referer:
             req.add_header("Referer", referer)
@@ -65,12 +76,21 @@ def get(path, referer=None, binary=False, data=None, ajax_base=None):
                 d = r.read()
                 return (d if binary else d.decode("utf-8", "replace")), r.geturl()
         except urllib.error.HTTPError as e:
-            if e.code < 500 or attempt == 3:
+            if e.code == 429 and attempt < 3:   # moc požadavků – počkat (podle Retry-After) a zkusit znovu
+                ra = e.headers.get("Retry-After", "")
+                wait = min(int(ra), 120) if ra.isdigit() else 30 * (attempt + 1)
+                print(f"eBadatelna: HTTP 429; další pokus za {wait or PAUZA} s "
+                      f"({attempt + 2}/4).", file=sys.stderr, flush=True)
+            elif e.code < 500 or attempt == 3:
                 raise Chyba(f"portál vrátil chybu HTTP {e.code} ({url}).{udrzba()}")
+            else:
+                print(f"eBadatelna: HTTP {e.code}; další pokus za {wait} s "
+                      f"({attempt + 2}/4).", file=sys.stderr, flush=True)
         except (OSError, http.client.HTTPException) as e:   # i useknutý přenos (IncompleteRead)
             if attempt == 3:
                 raise Chyba(f"portál neodpovídá ({e}).{udrzba() or ' Zkus to za chvíli znovu.'}")
-        time.sleep(2 ** (attempt + 1))
+            print(f"eBadatelna: portál neodpovídá ({e}); další pokus za {wait} s "
+                  f"({attempt + 2}/4).", file=sys.stderr, flush=True)
 
 
 def text(s):
@@ -262,7 +282,8 @@ def radek_matriky(mid, c):
 # ---------- snímky ----------
 
 def magick():
-    m = shutil.which("magick") or next(iter(sorted(glob.glob(r"C:\Program Files\ImageMagick*\magick.exe"))), None)
+    m = (shutil.which("magick") or next(iter(sorted(glob.glob(r"C:\Program Files\ImageMagick*\magick.exe"))), None)
+         or (os.name != "nt" and shutil.which("convert")))   # ImageMagick 6 bez magick; na Windows je convert.exe jiný program
     if not m:
         raise Chyba("chybí ImageMagick (magick) – je potřeba na náhled, výřez a zjištění rozměrů.")
     return m
@@ -273,7 +294,7 @@ def rozmer(path):
         m = magick()
     except Chyba:   # bez ImageMagicku se celý snímek uloží, jen rozměr nevypíšeme
         return "?"
-    r = subprocess.run([m, "identify", "-format", "%wx%h", path + "[0]"], capture_output=True, text=True)
+    r = subprocess.run([m, path + "[0]", "-format", "%wx%h", "info:"], capture_output=True, text=True)
     return r.stdout.strip() or "?"
 
 
@@ -293,19 +314,16 @@ def snimek(druh, xid, n, out, volby):
         except (ValueError, AssertionError):
             raise Chyba(f"výřez „{vyrez}“ má být x0,y0,x1,y1 jako zlomky 0–1 (x0<x1, y0<y1), např. 0,0,0.5,0.5.")
     ref = odkaz(druh, xid, n)
-    page, url = get(ref)
-    co = "matrika" if druh == "d" else "archiválie"
-    if NEEXISTUJE in page:
-        raise Chyba(f"{co} {xid} nenalezena – zkontroluj číslo.")
-    pc = re.search(r"var pageCount = (\d+);", page)
-    src = re.search(r'<img id="scanImage"[^>]*src="([^"]+)"', page)
-    if not pc or not src:
-        raise Chyba(f"stránka snímku nemá očekávaný obsah ({ref}).{udrzba()}")
-    if int(n) > int(pc.group(1)):
-        raise Chyba(f"snímek {n} neexistuje – {co} {xid} má snímky 1–{pc.group(1)}.")
-    data, _ = get(urllib.parse.urljoin(url, html.unescape(src.group(1))), referer=url, binary=True)
+    # archiv nástroj zakazuje (robots.txt): snímek jen z mezipaměti, kam ho uložil prohlížeč (reference/portaly.md)
+    ulozeny = cache.cesta(cache.klic_ebadatelna(druh, xid, n))
+    if not os.path.exists(ulozeny):
+        raise Chyba(f"snímek {ref} ještě není uložený – otevři ho v prohlížeči a ulož úryvkem z reference/portaly.md "
+                    "(SOA Praha), pak tento příkaz zopakuj. Archiv stahování nástrojem zakazuje.")
+    print("z mezipaměti, bez stahování:", ulozeny)
+    with open(ulozeny, "rb") as f:
+        data = f.read()
     if not (data[:3] == b"\xff\xd8\xff" or data[:8] == b"\x89PNG\r\n\x1a\n"):
-        raise Chyba(f"portál místo obrázku vrátil něco jiného ({len(data)} B) – snímek chybí nebo údržba?{udrzba()}")
+        raise Chyba(f"uložený snímek {ulozeny} je poškozený – smaž ho a ulož znovu z prohlížeče.")
     d = os.path.dirname(os.path.abspath(out))
     os.makedirs(d, exist_ok=True)
     jpeg_ven = os.path.splitext(out)[1].lower() in (".jpg", ".jpeg")
@@ -342,7 +360,7 @@ def zapis_svazek(klic, zaznam):
         with open(path, encoding="utf-8") as f:
             d = json.load(f)
     d[klic] = zaznam
-    with open(path, "w", encoding="utf-8") as f:
+    with open(path, "w", encoding="utf-8", newline="\n") as f:
         json.dump(d, f, ensure_ascii=False, indent=1)
     print(f"{klic} -> {zaznam['svazek']}")
 
@@ -427,10 +445,6 @@ PRIKAZY = {"hledat": 2, "matriky": 2, "info": 2, "snimek": 4, "link": 3, "svazek
            "a-info": 2, "a-snimek": 4, "a-link": 3, "a-svazek": 2}
 
 if __name__ == "__main__":
-    try:
-        sys.stdout.reconfigure(errors="replace")
-    except AttributeError:
-        pass
     try:
         main(sys.argv[1:])
     except Chyba as e:

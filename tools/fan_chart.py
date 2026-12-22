@@ -3,16 +3,16 @@
 Použití: fan_chart.py <out_dir>                         (plakát: SVG + HTML s nadpisem a legendou, PNG přes Chrome, je-li k dispozici)
          fan_chart.py <out_file.svg> --web <hrefs.json>  (holé klikací SVG pro web – volá ho export_web.py)"""
 import html, json, math, os, re, subprocess, sys
-
-TOOLS = os.path.dirname(os.path.abspath(__file__))
-if TOOLS not in sys.path:
-    sys.path.insert(0, TOOLS)
-import fakta
+if sys.argv[1:2] in (["-h"], ["--help"]):   # nápověda místo pádu
+    sys.exit(__doc__.strip())
+for _s in (sys.stdout, sys.stderr):   # UTF-8 výstup i na Windows bez -X utf8 (cp1250 neumí třeba „→“)
+    if hasattr(_s, "reconfigure"):
+        _s.reconfigure(encoding="utf-8", errors="replace")
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.abspath(sys.argv[1]) if len(sys.argv) > 1 else os.path.join(ROOT, "vystupy")
 WEB = "--web" in sys.argv
-HREFS = {int(k): v for k, v in json.load(open(sys.argv[sys.argv.index("--web") + 1], encoding="utf-8")).items() if str(k).isdigit()} if WEB else {}
+HREFS = {int(k): v for k, v in json.load(open(sys.argv[sys.argv.index("--web") + 1])).items()} if WEB else {}
 CHROME = next((c for c in ("/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
                            "C:/Program Files/Google/Chrome/Application/chrome.exe",
                            "C:/Program Files (x86)/Google/Chrome/Application/chrome.exe",
@@ -21,21 +21,26 @@ CHROME = next((c for c in ("/Applications/Google Chrome.app/Contents/MacOS/Googl
                if os.path.exists(c) or __import__("shutil").which(c)), None)
 
 ns = {}
-exec(open(os.path.join(ROOT, "data", "osoby.py"), encoding="utf-8").read(), ns)
+exec(open(os.path.join(ROOT, "data", "osoby.py"), encoding="utf-8-sig").read(), ns)
 P, LINES = ns["P"], ns.get("LINES", {})
-WEBCFG = json.load(open(os.path.join(ROOT, "data", "web.json"), encoding="utf-8")) if os.path.exists(os.path.join(ROOT, "data", "web.json")) else {}
+WEBCFG = json.load(open(os.path.join(ROOT, "data", "web.json"), encoding="utf-8-sig")) if os.path.exists(os.path.join(ROOT, "data", "web.json")) else {}
 
-W, H = (4520, 4520) if WEB else (4600, 5650)
-CX, CY = (2260, 2260) if WEB else (W / 2, 2760)
+# Web lze přibližovat – má i generace 11–13 v tenkých prstencích s drobným písmem. Větší plátno jen když takové předky
+# známe, jinak by se menší rodokmen zbytečně zmenšil.
+HLUBOKY = WEB and any(isinstance(k, int) and k >= 2 ** 11 for k in P)
+W, H = ((5200, 5200) if HLUBOKY else (4520, 4520)) if WEB else (4600, 5650)
+CX, CY = (W / 2, 2760) if not WEB else (W // 2, H // 2)
 RINGS = [(0, 240), (240, 440), (440, 650), (650, 880), (880, 1100), (1100, 1380),
          (1380, 1640), (1640, 1870), (1870, 2010), (2010, 2130), (2130, 2240)]
+if HLUBOKY:
+    RINGS += [(2240, 2370), (2370, 2480), (2480, 2580)]
 BASE = {8: "#EFB45F", 9: "#F09A78", 10: "#E58AA6", 11: "#B99AE0",
         12: "#86B8E8", 13: "#6FCBB9", 14: "#9CD17A", 15: "#D3D46A"}
-LIGHT = {3: 0.0, 4: 0.18, 5: 0.32, 6: 0.44, 7: 0.55, 8: 0.64, 9: 0.72, 10: 0.78}
+LIGHT = {3: 0.0, 4: 0.18, 5: 0.32, 6: 0.44, 7: 0.55, 8: 0.64, 9: 0.72, 10: 0.78, 11: 0.82, 12: 0.85, 13: 0.88}
 SIDE_COL = {0: "#E9DFCF", 1: "#D6E2EC"}          # father / mother half, generations 1–2
 EMPTY, FONT = "#ECE8E0", "Helvetica Neue, Helvetica, Arial, sans-serif"
-MINF = {5: 15, 6: 13, 7: 11, 8: 9.5, 9: 8.5, 10: 7.5}
-MAXF = {5: 26, 6: 22, 7: 18, 8: 14, 9: 11, 10: 9}
+MINF = {5: 15, 6: 13, 7: 11, 8: 9.5, 9: 8.5, 10: 7.5, 11: 0.5, 12: 0.4, 13: 0.3}
+MAXF = {5: 26, 6: 22, 7: 18, 8: 14, 9: 11, 10: 9, 11: 7, 12: 6, 13: 5}
 
 
 def mix(hex_, t):
@@ -44,7 +49,31 @@ def mix(hex_, t):
 
 
 def years(y):
-    return fakta.years(y)
+    y = (y or "").strip()
+    ys = re.findall(r"\d{4}", y)
+    if not ys:
+        return ""
+    if y.startswith("*"):
+        # „* 1826“, „* asi 1700“, „* asi 1652–1657“ (rozmezí narození) → jen narození, odhad se značkou ≈;
+        # „* asi 1633 – † 1716“ (za pomlčkou úmrtí) → celý život jako „≈1633–1716“
+        body = y[1:].strip()
+        h, d, t = body.partition("–")
+        if not (d and "†" in t and re.search(r"\d{4}", t)):   # „† ?“ bez roku úmrtí = jen narození
+            return "* " + ("≈" if re.match(r"^(asi|≈)", body) else "") + ys[0]
+        y = (h + "–" + t.replace("†", "")).strip()
+    approx = "≈" if re.match(r"^(asi|≈)", y) else ""
+    head, dash, tail = y.partition("–")
+    if y.startswith(("?", "†")) or (dash and not re.search(r"\d", head)) or re.match(r"po\b", y):
+        # neznámé narození: ukázat jen úmrtí („? – před 1743“ → „† před 1743“, „– po 1921“ → „žil 1921“)
+        if re.search(r"\bpo\b", tail or y):
+            return "žil " + ys[-1]
+        return "† " + ("před " if "před" in y else "") + ys[-1]
+    if len(ys) == 1:
+        return approx + ys[0] + ("–?" if dash else "")
+    # „1889 – před 1936“ → „1889–před 1936“ (ne „1889–?“, horní odhad úmrtí se neztratí), „1849 (?)“ → „1849?“
+    second = ("před " if "před" in tail else ("po " if re.search(r"\bpo\b", tail) else "") +
+              ("≈" if re.search(r"(asi|≈)", tail) else "")) + ys[-1] + ("?" if "(?)" in tail else "")
+    return f"{approx}{ys[0]}–{second}"
 
 
 def pt(r, a):
@@ -63,6 +92,21 @@ def sector(r0, r1, a0, a1):
 
 def gen(k):
     return k.bit_length() - 1
+
+
+# Předek v rodokmenu vícekrát (SAME = {alias: hlavní číslo}): na místě aliasu kresli hlavní osobu i celou její větev
+# předků (alias << d | (k − (hlavní << d))), jinak by sektory nad aliasem zůstaly prázdné (#31).
+SAME = ns.get("SAME", {})
+VLASTNI = set(P) - set(SAME)   # osoby bez zrcadlených kopií – pro statistiku
+for _a, _c in sorted(SAME.items()):
+    for _k in sorted(P):
+        _d = gen(_k) - gen(_c)
+        if _d >= 0 and _k >> _d == _c:
+            _t = (_a << _d) | (_k - (_c << _d))
+            if _d == 0 or _t not in P:
+                P[_t] = P[_k]
+            if _k in HREFS:
+                HREFS.setdefault(_t, HREFS[_k])
 
 
 def angles(k):
@@ -88,8 +132,8 @@ def fit(text, avail, fmax, fmin):
 
 
 paths, defs, texts, links = [], [], [], []
-slots = sorted({k for k in P if gen(k) < len(RINGS)} |   # vějíř má 11 prstenců (generace 0–10); starší předky vynech
-               {c for k in P for c in (2 * k, 2 * k + 1) if gen(c) <= 10 and k in P})
+slots = sorted({k for k in P if gen(k) < len(RINGS)} |   # starší předky než poslední prstenec vynech
+               {c for k in P for c in (2 * k, 2 * k + 1) if gen(c) < len(RINGS) and k in P})
 for k in slots:
     g = gen(k)
     r0, r1 = RINGS[g]
@@ -97,43 +141,19 @@ for k in slots:
     if g == 0:
         paths.append(f'<circle cx="{CX}" cy="{CY}" r="{r1}" fill="{fill(k)}" stroke="#fff" stroke-width="3"/>')
     else:
-        paths.append(f'<path d="{sector(r0, r1, a0, a1)}" fill="{fill(k)}" stroke="#FBF8F2" stroke-width="{3 if g < 6 else 1.6}"/>')
+        paths.append(f'<path d="{sector(r0, r1, a0, a1)}" fill="{fill(k)}" stroke="#FBF8F2" stroke-width="{3 if g < 6 else 1.6 if g < 11 else 0.4}"/>')
     p = P.get(k)
     if not p:
         continue
-    maiden = p.get("roz", "")
     name, yrs, st = p["n"], years(p.get("y")), p.get("st")
-    title_name = f'{name}{f" (roz. {maiden})" if maiden else ""}'
     if k in HREFS:
         shape = (f'<circle cx="{CX}" cy="{CY}" r="{r1}"/>' if g == 0 else f'<path d="{sector(r0, r1, a0, a1)}"/>')
-        links.append(f'<a href="{HREFS[k]}"><title>{html.escape(title_name)} {html.escape(yrs)}</title>{shape}</a>')
+        links.append(f'<a href="{HREFS[k]}"><title>{html.escape(name)} {html.escape(yrs)}</title>{shape}</a>')
     unknown = st == "unk"
     style = 'font-style="italic" fill="#8A8278"' if unknown else ('font-style="italic" fill="#2B2620"' if st in ("prob", "mh") else 'fill="#1F1A15"')
     if g == 0:
-        deti = p.get("deti", [])
-        if deti:
-            names = [ch["n"].split()[0] for ch in deti]
-            line1 = " · ".join(names[:2])
-            line2 = " · ".join(names[2:])
-            line3 = "Menšíkovi"
-            line4 = "* 2010 · 2013 · 2015 · 2017"
-            texts.append(f'<text x="{CX}" y="{CY - 40}" text-anchor="middle" font-size="28" font-weight="700" fill="#FFF8EE">{html.escape(line1)}</text>')
-            texts.append(f'<text x="{CX}" y="{CY - 8}" text-anchor="middle" font-size="28" font-weight="700" fill="#FFF8EE">{html.escape(line2)}</text>')
-            texts.append(f'<text x="{CX}" y="{CY + 26}" text-anchor="middle" font-size="24" font-weight="600" fill="#E2D4C3">{html.escape(line3)}</text>')
-            texts.append(f'<text x="{CX}" y="{CY + 58}" text-anchor="middle" font-size="18" fill="#D5C5B1">{html.escape(line4)}</text>')
-            continue
-        fs_yr = fit(yrs, 400, 32, 20)
-        if len(name) > 24 and " " in name:
-            head, tail = name.rsplit(" ", 1)
-            fs1 = fit(head, 420, 34, 22)
-            fs2 = fit(tail, 400, 34, 22)
-            texts.append(f'<text x="{CX}" y="{CY - 30}" text-anchor="middle" font-size="{fs1:.1f}" font-weight="700" fill="#FFF8EE">{html.escape(head)}</text>')
-            texts.append(f'<text x="{CX}" y="{CY + 8}" text-anchor="middle" font-size="{fs2:.1f}" font-weight="700" fill="#FFF8EE">{html.escape(tail)}</text>')
-            texts.append(f'<text x="{CX}" y="{CY + 50}" text-anchor="middle" font-size="{fs_yr:.1f}" fill="#F1E3CF">{html.escape(yrs)}</text>')
-        else:
-            fs0 = fit(name, 420, 44, 24)
-            texts.append(f'<text x="{CX}" y="{CY - 8}" text-anchor="middle" font-size="{fs0:.1f}" font-weight="700" fill="#FFF8EE">{html.escape(name)}</text>')
-            texts.append(f'<text x="{CX}" y="{CY + 46}" text-anchor="middle" font-size="{fs_yr:.1f}" fill="#F1E3CF">{html.escape(yrs)}</text>')
+        texts.append(f'<text x="{CX}" y="{CY - 8}" text-anchor="middle" font-size="44" font-weight="700" fill="#FFF8EE">{html.escape(name)}</text>')
+        texts.append(f'<text x="{CX}" y="{CY + 46}" text-anchor="middle" font-size="34" fill="#F1E3CF">{html.escape(yrs)}</text>')
         continue
     am = (a0 + a1) / 2
     if g <= 4:   # tangential text on arcs
@@ -190,10 +210,10 @@ for k in slots:
             texts.append(f'<g {tw}><text y="{f1 * 0.35:.1f}" text-anchor="middle" font-size="{f1:.1f}" font-weight="600" {style}>{html.escape(name)}</text></g>')
 
 # statistics
-known = [k for k, p in P.items() if k > 1 and not p["n"].startswith("otec neuveden")]
+known = [k for k in VLASTNI if k > 1 and not P[k]["n"].startswith("otec neuveden")]
 doc = [k for k in known if P[k].get("st") == "doc"]
 zpath = os.path.join(ROOT, "data", "zaznamy.json")
-recs = json.load(open(zpath, encoding="utf-8")) if os.path.exists(zpath) else []
+recs = json.load(open(zpath, encoding="utf-8-sig")) if os.path.exists(zpath) else []
 maxg = max(gen(k) for k in P)
 
 title = (f'<text x="{W / 2}" y="250" text-anchor="middle" font-family="Georgia, \'Times New Roman\', serif" font-size="128" fill="#3B2E22">{html.escape(WEBCFG.get("nazev", "Rodokmen"))}</text>'
@@ -202,7 +222,26 @@ title = (f'<text x="{W / 2}" y="250" text-anchor="middle" font-family="Georgia, 
 lx, ly = 300, CY + 2240 + 170
 legend = []
 items = [(k, LINES[k][0]) for k in range(8, 16) if k in LINES]
-desc = {k: (LINES[k][1].split(";")[0].split(".")[0])[:70] for k, _ in items}
+
+
+def popis_rodu(text, jmeno):
+    """První věta popisu rodu, zkrácená na celé slovo, aby se vešla do sloupce legendy.
+    Tečka končí větu jen před velkým písmenem nebo na konci a po slově s aspoň 4 znaky – „čp. 41“, „roz. Nová“,
+    „sv. Jan“ ani „19. století“ větu neukončí."""
+    t = text.split(";")[0].strip()
+    for m in re.finditer(r"\.(\s+|$)", t):
+        za, pred = t[m.end():m.end() + 1], t[:m.start()].split()[-1:]
+        if (not za or za.isupper()) and pred and len(pred[0]) >= 4:
+            t = t[:m.start()]
+            break
+    t = t.rstrip(". ")
+    limit = max(30, 84 - len(jmeno))   # sloupec legendy pojme asi 85 znaků písmem 40 px
+    if len(t) > limit:
+        t = t[:limit].rsplit(" ", 1)[0].rstrip(",;:–- ") + "…"
+    return t
+
+
+desc = {k: popis_rodu(LINES[k][1], nm) for k, nm in items}
 for idx, (k, nm) in enumerate(items):
     col, row = idx // 4, idx % 4
     x, y = lx + col * 1950, ly + row * 78
@@ -224,7 +263,7 @@ svg = (f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBo
        f'<rect width="{W}" height="{H}" fill="#FBF8F2"/><defs>{"".join(defs)}</defs>'
        f'{title}{"".join(paths)}{"".join(texts)}{"".join(legend)}{footer}</svg>')
 if WEB:
-    open(OUT, "w", encoding="utf-8").write(
+    open(OUT, "w", encoding="utf-8", newline="\n").write(
         f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" font-family="{FONT}" class="fan">'
         f'<defs>{"".join(defs)}</defs>{"".join(paths)}{"".join(texts)}<g class="fan-links">{"".join(links)}</g></svg>')
     print(OUT, len(links), "odkazů")
@@ -233,18 +272,21 @@ os.makedirs(OUT, exist_ok=True)
 svg_path = os.path.join(OUT, "rodokmen_vejir.svg")
 html_path = os.path.join(OUT, "rodokmen_vejir.html")
 png_path = os.path.join(OUT, "rodokmen_vejir.png")
-open(svg_path, "w", encoding="utf-8").write(svg)
-open(html_path, "w", encoding="utf-8").write(f'<!doctype html><meta charset="utf-8"><style>html,body{{margin:0;background:#FBF8F2}}</style>{svg}')
+open(svg_path, "w", encoding="utf-8", newline="\n").write(svg)
+open(html_path, "w", encoding="utf-8", newline="\n").write(f'<!doctype html><meta charset="utf-8"><style>html,body{{margin:0;background:#FBF8F2}}</style>{svg}')
 import shutil, tempfile
 if not CHROME:
     print(svg_path, "(PNG nevytvořen – chybí Google Chrome; HTML otevřete v prohlížeči a vytiskněte do PDF)")
     sys.exit(0)
 prof = tempfile.mkdtemp(prefix="fanchart-")
 before = os.path.getmtime(png_path) if os.path.exists(png_path) else 0
-subprocess.run([CHROME, "--headless=new", "--disable-gpu", "--hide-scrollbars", f"--user-data-dir={prof}",
-                "--force-device-scale-factor=1", f"--window-size={W},{H}", f"--screenshot={png_path}",
-                __import__("pathlib").Path(html_path).as_uri()], check=True, capture_output=True, timeout=120)
+try:   # velký plakát na pomalejším stroji: Chrome PNG dopíše, ale skončí až po limitu – rozhoduje, zda PNG vznikl
+    subprocess.run([CHROME, "--headless=new", "--disable-gpu", "--hide-scrollbars", f"--user-data-dir={prof}",
+                    "--force-device-scale-factor=1", f"--window-size={W},{H}", f"--screenshot={png_path}",
+                    __import__("pathlib").Path(html_path).as_uri()], check=True, capture_output=True, timeout=300)
+except subprocess.TimeoutExpired:
+    pass
 shutil.rmtree(prof, ignore_errors=True)
 if not os.path.exists(png_path) or os.path.getmtime(png_path) <= before:
-    sys.exit("PNG se nevygeneroval (Chrome)")
+    sys.exit(f"PNG se nevygeneroval (Chrome) – plakát je v {html_path}, otevřete ho v prohlížeči a vytiskněte do PDF")
 print(png_path, len(known), "předků", len(doc), "doc", len(recs), "zápisů", maxg + 1, "generací")
