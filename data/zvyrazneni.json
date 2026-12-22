@@ -2112,5 +2112,29 @@
   ],
   "status": "ok",
   "note": "Rodina Václava Jirkovského (Žichov) a Anny († 12. 8. 1855)"
+ },
+ "zichov_umrti_petr_jirkovsky_1800": {
+  "boxes": [
+   [
+    0.04,
+    0.89,
+    0.96,
+    0.95
+   ]
+  ],
+  "status": "ok",
+  "note": "13. 12. 1800: Peter Girkowsky, Inmann, čp. 14, 45 let"
+ },
+ "zichov_umrti_zuzana_jirkovska_1816": {
+  "boxes": [
+   [
+    0.02,
+    0.82,
+    0.96,
+    0.93
+   ]
+  ],
+  "status": "ok",
+  "note": "12. 12. 1816: Susanna Witwe des + Peter Girkowsky, čp. 14, 60 let"
  }
 }
