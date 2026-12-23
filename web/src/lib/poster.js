@@ -385,86 +385,107 @@ export function renderPosterSvg(rootSlug, peopleMap, options = {}) {
     }
     return m;
   })();
-  const densityScale = minStep < 22 * S ? Math.max(0.55, minStep / (22 * S)) : 1;
+  const densityScale = minStep < 22 * S ? Math.max(0.35, minStep / (22 * S)) : 1;
 
   const NAME_SIZES = { 0: 7.0, 1: 4.7, 2: 4.2, 3: 4.0, 4: 3.5, 5: 2.7, 6: 2.5 };
   const MAXW = { 0: 120, 1: 96, 2: 74, 3: 66, 4: 60 };
 
   function nameSize(g) {
     const base = (NAME_SIZES[g] ?? 2.3) * S;
-    return g >= 4 ? base * densityScale : base;
+    return g >= 4 ? base * Math.max(0.5, densityScale) : base;
   }
 
   function bodySize(g) {
     if (g === 0) return 3.4 * S;
-    if (g >= 5) return 2.15 * S * densityScale;
-    if (g === 4) return 2.45 * S * densityScale;
+    if (g >= 5) return 2.15 * S * Math.max(0.5, densityScale);
+    if (g === 4) return 2.45 * S * Math.max(0.55, densityScale);
     return Math.max(2.6 * S, nameSize(g) * 0.7);
   }
 
-  // Build cards
-  const cards = new Map();
-  for (const [g, list] of rows.entries()) {
-    for (let i = 0; i < list.length; i++) {
-      const n = list[i];
-      const room = [];
-      if (i > 0) room.push(n.x - list[i - 1].x);
-      if (i < list.length - 1) room.push(list[i + 1].x - n.x);
-      const gapX = (g >= 5 ? 1.6 : 2.2) * S * densityScale;
-      let avail = room.length ? Math.min(...room) - gapX : 1e6;
-      avail = Math.min(avail, 2 * (n.x - X0 + 1.5 * S), 2 * (W - MARGIN - n.x));
-      const w = Math.max(10 * S, Math.min((MAXW[g] ?? 52) * S, avail));
-      const d = personInfo(n.person);
-      const ns = nameSize(g);
-      const bs = bodySize(g);
-      const pad = (g >= 5 ? 1.5 : g === 4 ? 2.2 : 3.2) * S * (g >= 4 ? densityScale : 1);
-      const inner = Math.max(4 * S, w - 2 * pad);
-      const lines = [];
+  // Build cards with guaranteed non-overlapping widths and optional vertical scale
+  let cards = new Map();
+  let rowH = new Map();
 
-      for (const t of wrapText(d.name, ns, inner, 'b', g >= 4 ? 3 : 2)) {
-        lines.push({ t, sz: ns, st: 'b', fc: '#2E241C', gap: 0 });
-      }
-      if (d.roz) {
-        for (const t of wrapText(`roz. ${d.roz}`, bs * 1.02, inner, 'i', 2)) {
-          lines.push({ t, sz: bs * 1.02, st: 'i', fc: '#5A4A3E', gap: 0 });
+  function buildCards(vScale = 1) {
+    cards = new Map();
+    rowH = new Map();
+    for (const [g, list] of rows.entries()) {
+      for (let i = 0; i < list.length; i++) {
+        const n = list[i];
+        const room = [];
+        if (i > 0) room.push(n.x - list[i - 1].x);
+        if (i < list.length - 1) room.push(list[i + 1].x - n.x);
+        const minDist = room.length ? Math.min(...room) : 1e6;
+        const baseGap = (g >= 5 ? 1.6 : 2.2) * S * Math.max(0.45, densityScale);
+        const gapX = Math.min(baseGap, minDist * 0.14);
+        let avail = minDist - gapX;
+        avail = Math.min(avail, 2 * (n.x - X0 + 1.5 * S), 2 * (W - MARGIN - n.x));
+        const w = Math.max(1.5 * S, Math.min((MAXW[g] ?? 52) * S, avail));
+
+        const d = personInfo(n.person);
+        const wScale = g >= 4 ? Math.min(1, w / (18 * S)) : 1;
+        const fScale = Math.max(0.32, Math.min(1, wScale) * vScale);
+        const ns = nameSize(g) * fScale;
+        const bs = bodySize(g) * fScale;
+        const pad = Math.min(w * 0.12, (g >= 5 ? 1.5 : g === 4 ? 2.2 : 3.2) * S * fScale);
+        const inner = Math.max(w * 0.65, w - 2 * pad);
+        const compact = g >= 5 && w < 12 * S;
+        const lines = [];
+
+        for (const t of wrapText(d.name, ns, inner, 'b', g >= 4 ? 3 : 2)) {
+          lines.push({ t, sz: ns, st: 'b', fc: '#2E241C', gap: 0 });
         }
-      }
-      let first = true;
-      for (const key of ['birth', 'death']) {
-        if (d[key]) {
-          for (const t of wrapText(d[key], bs, inner, 'r', g >= 5 ? 3 : 2)) {
-            lines.push({ t, sz: bs, st: 'r', fc: '#3D3229', gap: first ? 1.2 * S : 0 });
-            first = false;
+        if (d.roz) {
+          for (const t of wrapText(`roz. ${d.roz}`, bs * 1.02, inner, 'i', compact ? 1 : 2)) {
+            lines.push({ t, sz: bs * 1.02, st: 'i', fc: '#5A4A3E', gap: 0 });
           }
         }
-      }
-      if (d.place) {
-        for (const t of wrapText(d.place, bs, inner, 'r', 2)) {
-          lines.push({ t, sz: bs, st: 'r', fc: '#3D3229', gap: first ? 1.2 * S : 0 });
-          first = false;
+        if (compact) {
+          const yr = n.person.years || '';
+          if (yr) {
+            for (const t of wrapText(yr, bs, inner, 'r', 2)) {
+              lines.push({ t, sz: bs, st: 'r', fc: '#3D3229', gap: 0.7 * S * fScale });
+            }
+          }
+        } else {
+          let first = true;
+          for (const key of ['birth', 'death']) {
+            if (d[key]) {
+              for (const t of wrapText(d[key], bs, inner, 'r', g >= 5 ? 3 : 2)) {
+                lines.push({ t, sz: bs, st: 'r', fc: '#3D3229', gap: first ? 1.2 * S * fScale : 0 });
+                first = false;
+              }
+            }
+          }
+          if (d.place) {
+            for (const t of wrapText(d.place, bs, inner, 'r', 2)) {
+              lines.push({ t, sz: bs, st: 'r', fc: '#3D3229', gap: first ? 1.2 * S * fScale : 0 });
+              first = false;
+            }
+          }
+          if (d.job) {
+            const jobLines = wrapText(d.job, bs, inner, 'i', 3);
+            jobLines.forEach((t, idx) => {
+              lines.push({ t, sz: bs, st: 'i', fc: colorOf(n), gap: idx === 0 ? 1.2 * S * fScale : 0 });
+            });
+          }
         }
+        const accentH = 1.6 * S * Math.min(1, fScale);
+        const h =
+          pad +
+          accentH +
+          lines.reduce((sum, l) => sum + l.sz * 1.22 + l.gap, 0) +
+          pad * 0.7;
+        cards.set(n.id, { w, h, lines, g, pad, accentH });
       }
-      if (d.job) {
-        const jobLines = wrapText(d.job, bs, inner, 'i', 3);
-        jobLines.forEach((t, idx) => {
-          lines.push({ t, sz: bs, st: 'i', fc: colorOf(n), gap: idx === 0 ? 1.2 * S : 0 });
-        });
-      }
-      const h =
-        pad +
-        1.6 * S +
-        lines.reduce((sum, l) => sum + l.sz * 1.22 + l.gap, 0) +
-        pad * 0.7;
-      cards.set(n.id, { w, h, lines, g });
+      rowH.set(g, Math.max(...list.map((n) => cards.get(n.id).h)));
     }
   }
 
+  buildCards(1);
+
   // Vertical layout
   const HEADER = (dedication ? 62 : 54) * S;
-  const rowH = new Map();
-  for (const [g, list] of rows.entries()) {
-    rowH.set(g, Math.max(...list.map((n) => cards.get(n.id).h)));
-  }
 
   // Legend items
   const legendItems = branches.map((bid) => {
@@ -476,14 +497,18 @@ export function renderPosterSvg(rootSlug, peopleMap, options = {}) {
   });
 
   function computeVertical(legendH) {
-    let gap = Math.max(5 * S, Math.min(13 * S, (H - HEADER - legendH - 2 * FRAME) / Math.max(1, NGEN * 3)));
     const availH = H - HEADER - legendH - 2 * FRAME;
-    const totalRowH = Array.from(rowH.values()).reduce((a, b) => a + b, 0);
-    let need = totalRowH + gap * Math.max(0, NGEN - 1);
-    if (need < availH && NGEN > 1) {
-      gap = Math.min(gap + (availH - need) / (NGEN - 1), 18 * S);
+    const minGap = Math.max(2.8 * S, 5 * S * Math.min(1, densityScale));
+    let totalRowH = Array.from(rowH.values()).reduce((a, b) => a + b, 0);
+    const maxRowBudget = Math.max(20 * S, availH - minGap * Math.max(0, NGEN - 1));
+    if (totalRowH > maxRowBudget) {
+      const vScale = Math.max(0.35, (maxRowBudget / totalRowH) * 0.94);
+      buildCards(vScale);
+      totalRowH = Array.from(rowH.values()).reduce((a, b) => a + b, 0);
     }
-    need = totalRowH + gap * Math.max(0, NGEN - 1);
+    let gap = NGEN > 1 ? (availH - totalRowH) / (NGEN - 1) : 0;
+    gap = Math.max(minGap, Math.min(gap, 18 * S));
+    const need = totalRowH + gap * Math.max(0, NGEN - 1);
     const ry = new Map();
     let y = HEADER + FRAME + Math.max(0, (availH - need) / 2);
     for (let g = NGEN - 1; g >= 0; g--) {
@@ -663,18 +688,17 @@ export function renderPosterSvg(rootSlug, peopleMap, options = {}) {
     const c = cards.get(n.id);
     const col = colorOf(n);
     const isRoot = n.id === rootNode.id;
-    const r = 1.6 * S;
+    const r = Math.min(1.6 * S, w / 3, h / 3);
     const fill = isRoot ? '#5B4636' : '#FFFDF8';
     a(
       `<g filter="url(#sh)"><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="${fill}" stroke="${isRoot ? '#3F2F23' : col}" stroke-opacity="0.55" stroke-width="${0.3 * S}"/></g>`
     );
     if (!isRoot) {
       a(
-        `<path d="M${x},${y + r} a${r},${r} 0 0 1 ${r},${-r} h${w - 2 * r} a${r},${r} 0 0 1 ${r},${r} v${0.6 * S} h${-w} z" fill="${col}"/>`
+        `<path d="M${x},${y + r} a${r},${r} 0 0 1 ${r},${-r} h${w - 2 * r} a${r},${r} 0 0 1 ${r},${r} v${Math.min(0.6 * S, h * 0.12)} h${-w} z" fill="${col}"/>`
       );
     }
-    const pad = (c.g >= 5 ? 1.5 : c.g === 4 ? 2.2 : 3.2) * S * (c.g >= 4 ? densityScale : 1);
-    let tyCard = y + pad + 1.6 * S + (h - c.h) / 2;
+    let tyCard = y + c.pad + c.accentH + (h - c.h) / 2;
     for (const line of c.lines) {
       tyCard += line.gap + line.sz * 0.95;
       const attrs =
