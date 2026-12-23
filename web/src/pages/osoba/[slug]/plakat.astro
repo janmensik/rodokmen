@@ -1,0 +1,342 @@
+---
+import { people, href, config } from '../../../lib/data.js';
+import { buildAncestorTree, treeStats, recommendedPaper, renderPosterSvg } from '../../../lib/poster.js';
+
+export function getStaticPaths() {
+  return Object.keys(people).map((slug) => ({ params: { slug } }));
+}
+
+const slug = Astro.params.slug;
+const p = people[slug];
+const siteName = config.nazev || 'Rodokmen';
+
+// Collect minimal ancestor subtree so the page stays lightweight
+const subset = {};
+function collectMinimal(s) {
+  if (!s || subset[s] || !people[s]) return;
+  const x = people[s];
+  subset[s] = {
+    slug: x.slug,
+    name: x.name,
+    roz: x.roz || '',
+    years: x.years || '',
+    facts: x.facts || [],
+    details: {
+      job: x.details?.job || '',
+      home: x.details?.home || '',
+      origin: x.details?.origin || '',
+      roz: x.details?.roz || '',
+    },
+    father: x.father || null,
+    mother: x.mother || null,
+  };
+  if (x.father) collectMinimal(x.father);
+  if (x.mother) collectMinimal(x.mother);
+}
+collectMinimal(slug);
+
+const fullTree = buildAncestorTree(slug, subset);
+const fullStats = treeStats(fullTree);
+const defaultPaper = recommendedPaper(fullStats.leafUnits);
+const defaultMaxGen = fullStats.maxGen > 6 ? 6 : null;
+const initial = renderPosterSvg(slug, subset, {
+  paper: defaultMaxGen ? recommendedPaper(treeStats(buildAncestorTree(slug, subset, defaultMaxGen)).leafUnits) : defaultPaper,
+  maxGen: defaultMaxGen,
+  qrUrl: 'https://rodokmen.mensik.cz',
+});
+
+const payload = JSON.stringify({
+  slug,
+  name: p.name,
+  subset,
+  fullMaxGen: fullStats.maxGen,
+  defaultPaper: initial.paper,
+  defaultMaxGen,
+  qrUrl: 'https://rodokmen.mensik.cz',
+});
+---
+<!doctype html>
+<html lang="cs">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>Plakát předků – {p.name} · {siteName}</title>
+    <style id="page-size-style" set:html={`@page { size: ${initial.widthMm}mm ${initial.heightMm}mm; margin: 0; }`} />
+    <style>
+      :root {
+        --bg: #ede7dc;
+        --bar: #3b2e22;
+        --bar-text: #fbf3e6;
+        --accent: #8a5a2b;
+        --accent-hover: #6c441e;
+        --border: #d8cfc0;
+        --sans: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+      }
+      * { box-sizing: border-box; }
+      html, body {
+        margin: 0;
+        padding: 0;
+        background: var(--bg);
+        font-family: var(--sans);
+        color: #2b2620;
+      }
+      .toolbar {
+        position: sticky;
+        top: 0;
+        z-index: 20;
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 0.6rem 1rem;
+        padding: 0.7rem 1.2rem;
+        background: var(--bar);
+        color: var(--bar-text);
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.22);
+      }
+      .toolbar a.back {
+        color: #efb45f;
+        text-decoration: none;
+        font-size: 0.92rem;
+        white-space: nowrap;
+      }
+      .toolbar a.back:hover { text-decoration: underline; }
+      .toolbar .sep {
+        width: 1px;
+        height: 1.4rem;
+        background: rgba(255, 255, 255, 0.2);
+      }
+      .toolbar label {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.4rem;
+        font-size: 0.85rem;
+        color: #e8dccb;
+      }
+      .toolbar select,
+      .toolbar input[type="text"] {
+        font: inherit;
+        font-size: 0.85rem;
+        padding: 0.3rem 0.55rem;
+        border-radius: 6px;
+        border: 1px solid #6b5847;
+        background: #2b2118;
+        color: #fff;
+      }
+      .toolbar input[type="text"] {
+        width: 170px;
+      }
+      .toolbar .actions {
+        margin-left: auto;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.45rem;
+      }
+      .btn {
+        font: inherit;
+        font-size: 0.88rem;
+        font-weight: 600;
+        padding: 0.42rem 0.9rem;
+        border-radius: 7px;
+        border: 1px solid transparent;
+        cursor: pointer;
+        display: inline-flex;
+        align-items: center;
+        gap: 0.4rem;
+        transition: background 0.15s, border-color 0.15s;
+      }
+      .btn-primary {
+        background: #d99b43;
+        color: #24190f;
+      }
+      .btn-primary:hover { background: #e8ad56; }
+      .btn-secondary {
+        background: rgba(255, 255, 255, 0.1);
+        color: #fbf3e6;
+        border-color: rgba(255, 255, 255, 0.25);
+      }
+      .btn-secondary:hover { background: rgba(255, 255, 255, 0.18); }
+
+      .hint {
+        text-align: center;
+        font-size: 0.84rem;
+        color: #5a4a3e;
+        padding: 0.65rem 1rem 0;
+      }
+      .stage {
+        padding: 1rem 1.25rem 2rem;
+        display: flex;
+        justify-content: center;
+      }
+      .sheet {
+        background: #fff;
+        box-shadow: 0 10px 36px rgba(45, 33, 20, 0.22);
+        border-radius: 4px;
+        overflow: hidden;
+        max-width: 100%;
+        width: 100%;
+      }
+      .sheet :global(svg) {
+        display: block;
+        width: 100%;
+        height: auto;
+      }
+
+      @media print {
+        html, body {
+          background: transparent !important;
+          width: 100%;
+          height: 100%;
+          overflow: hidden;
+        }
+        .toolbar, .hint { display: none !important; }
+        .stage {
+          padding: 0 !important;
+          margin: 0 !important;
+          display: block !important;
+        }
+        .sheet {
+          box-shadow: none !important;
+          border-radius: 0 !important;
+          width: auto !important;
+          max-width: none !important;
+        }
+        .sheet :global(svg) {
+          width: 100vw !important;
+          height: 100vh !important;
+          max-width: none !important;
+          -webkit-print-color-adjust: exact;
+          print-color-adjust: exact;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="toolbar" role="toolbar" aria-label="Nastavení a export plakátu předků">
+      <a class="back" href={href.person(slug)}>← Zpět na profil</a>
+      <span class="sep" aria-hidden="true"></span>
+      <label>
+        Formát:
+        <select id="opt-paper">
+          <option value="A3" selected={initial.paper === 'A3'}>A3 (420 × 297 mm)</option>
+          <option value="A2" selected={initial.paper === 'A2'}>A2 (594 × 420 mm)</option>
+          <option value="A1" selected={initial.paper === 'A1'}>A1 (841 × 594 mm)</option>
+          <option value="A0" selected={initial.paper === 'A0'}>A0 (1189 × 841 mm)</option>
+        </select>
+      </label>
+      {fullStats.maxGen > 3 && (
+        <label>
+          Generace:
+          <select id="opt-maxgen">
+            <option value="" selected={defaultMaxGen === null}>Všechny ({fullStats.maxGen})</option>
+            {[4, 5, 6, 7, 8].filter((g) => g < fullStats.maxGen).map((g) => (
+              <option value={String(g)} selected={defaultMaxGen === g}>Max {g} generací</option>
+            ))}
+          </select>
+        </label>
+      )}
+      <label>
+        Věnování:
+        <input id="opt-dedication" type="text" placeholder="např. Pro babičku Evu" maxlength="80" />
+      </label>
+      <div class="actions">
+        <button id="btn-pdf" class="btn btn-primary" type="button">Uložit jako PDF / Tisk</button>
+        <button id="btn-svg" class="btn btn-secondary" type="button">Stáhnout SVG</button>
+        <button id="btn-png" class="btn btn-secondary" type="button">Stáhnout PNG</button>
+      </div>
+    </div>
+
+    <div class="hint">
+      Pro ostré vektorové PDF klikněte na <strong>Uložit jako PDF / Tisk</strong>, jako tiskárnu zvolte <em>Uložit jako PDF</em> a zapněte <em>Grafika na pozadí</em> (okraje: žádné).
+    </div>
+
+    <div class="stage">
+      <div class="sheet" id="poster-sheet" set:html={initial.svg} />
+    </div>
+
+    <script type="application/json" id="poster-data" set:html={payload} />
+    <script>
+      import { renderPosterSvg } from '../../../lib/poster.js';
+
+      const dataEl = document.getElementById('poster-data');
+      const data = JSON.parse(dataEl.textContent || '{}');
+      const sheet = document.getElementById('poster-sheet');
+      const pageStyle = document.getElementById('page-size-style');
+      const paperSel = document.getElementById('opt-paper') as HTMLSelectElement;
+      const maxGenSel = document.getElementById('opt-maxgen') as HTMLSelectElement | null;
+      const dedInput = document.getElementById('opt-dedication') as HTMLInputElement;
+      const btnPdf = document.getElementById('btn-pdf');
+      const btnSvg = document.getElementById('btn-svg');
+      const btnPng = document.getElementById('btn-png');
+
+      let current = { svg: sheet?.innerHTML || '', widthMm: 594, heightMm: 420, paper: data.defaultPaper || 'A2' };
+
+      function update() {
+        const paper = paperSel?.value || data.defaultPaper;
+        const maxGenVal = maxGenSel?.value ? Number(maxGenSel.value) : null;
+        const dedication = dedInput?.value || '';
+        current = renderPosterSvg(data.slug, data.subset, {
+          paper,
+          maxGen: maxGenVal,
+          dedication,
+          qrUrl: data.qrUrl,
+        });
+        if (sheet) sheet.innerHTML = current.svg;
+        if (pageStyle) {
+          pageStyle.textContent = `@page { size: ${current.widthMm}mm ${current.heightMm}mm; margin: 0; }`;
+        }
+      }
+
+      // Re-render once in browser so canvas font metrics refine word wrapping
+      update();
+
+      paperSel?.addEventListener('change', update);
+      maxGenSel?.addEventListener('change', update);
+      dedInput?.addEventListener('input', update);
+
+      btnPdf?.addEventListener('click', () => {
+        window.print();
+      });
+
+      btnSvg?.addEventListener('click', () => {
+        const blob = new Blob([current.svg], { type: 'image/svg+xml;charset=utf-8' });
+        const url = URL.createObjectURL(blob);
+        const a = document.createElement('a');
+        a.href = url;
+        a.download = `rodokmen_${data.slug}_${current.paper.toLowerCase()}.svg`;
+        a.click();
+        setTimeout(() => URL.revokeObjectURL(url), 1000);
+      });
+
+      btnPng?.addEventListener('click', () => {
+        const svgBlob = new Blob([current.svg], { type: 'image/svg+xml;charset=utf-8' });
+        const url = URL.createObjectURL(svgBlob);
+        const img = new Image();
+        img.onload = () => {
+          const pxW = 2400;
+          const pxH = Math.round((pxW * current.heightMm) / current.widthMm);
+          const canvas = document.createElement('canvas');
+          canvas.width = pxW;
+          canvas.height = pxH;
+          const ctx = canvas.getContext('2d');
+          if (ctx) {
+            ctx.fillStyle = '#F7F1E5';
+            ctx.fillRect(0, 0, pxW, pxH);
+            ctx.drawImage(img, 0, 0, pxW, pxH);
+            canvas.toBlob((pngBlob) => {
+              if (!pngBlob) return;
+              const pngUrl = URL.createObjectURL(pngBlob);
+              const a = document.createElement('a');
+              a.href = pngUrl;
+              a.download = `rodokmen_${data.slug}_${current.paper.toLowerCase()}.png`;
+              a.click();
+              setTimeout(() => URL.revokeObjectURL(pngUrl), 1000);
+            }, 'image/png');
+          }
+          URL.revokeObjectURL(url);
+        };
+        img.src = url;
+      });
+    </script>
+  </body>
+</html>

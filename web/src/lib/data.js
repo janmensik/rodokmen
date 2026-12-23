@@ -20,6 +20,7 @@ export const url = (path) => `${baseUrl}${path.startsWith('/') ? path : '/' + pa
 export const href = {
   to: url,
   person: (slug) => url(`/osoba/${slug}/`),
+  poster: (slug) => url(`/osoba/${slug}/plakat/`),
   family: (id) => url(`/rodina/${id}/`),
   line: (slug) => url(`/rod/${slug}/`),
   record: (key) => url(`/zdroj/${key}/`),

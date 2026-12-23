@@ -24,6 +24,7 @@ const path = [...p.path].reverse().filter(Boolean);
     <span class="chip">{p.rel}</span>
     {line && <a class="chip" href={href.line(line.slug)}><span class="dot" style={`background:${line.color}`}></span>rod {line.name}</a>}
     <span class={`chip ${statusClass(p.st)}`}>{p.status}</span>
+    <a class="chip chip-action" href={href.poster(p.slug)} title="Otevřít tiskový plakát předků (PDF / SVG / PNG)">📄 Exportovat rodokmen (PDF / SVG)</a>
   </div>
 
   {p.also.length > 0 && (

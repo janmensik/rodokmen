@@ -48,6 +48,8 @@ main.wide { max-width: 1400px; }
 .st-prob, .st-mh { background: #f8ecd2; color: var(--prob); }
 .st-fam { background: #e6eef6; color: #3e6488; }
 .st-unk { background: #eeeae3; color: var(--unk); }
+.chip-action { background: #3b2e22; color: #fbf3e6; font-weight: 600; transition: background 0.15s; }
+.chip-action:hover { background: #5a4632; color: #fff; }
 
 .grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1rem; }
 .card { background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); padding: 1rem 1.1rem; }
