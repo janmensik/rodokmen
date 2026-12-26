@@ -8,7 +8,10 @@ Co by šlo zjistit jen v badatelně archivu nebo na matričním úřadě (a pro�
 - **Dotčené osoby:** [Juraj (Jiří) Čáki](/rodokmen/osoba/juraj-jiri-caki-1919/) (* 13. 4. 1919 Dúbrava čp. 42), [Marie Čákiová roz. Bubancová](/rodokmen/osoba/marie-cakiova-1919/) (Šmigovec / Dúbrava), rodiče [Andrej Čáki](/rodokmen/osoba/andrej-caki-1891/) (* 5. 3. 1891 Dúbrava) & [Marya Čákiová](/rodokmen/osoba/marya-cakiova-1896/) (* 21. 10. 1896 Strihovce) a prarodiče [... Čáki](/rodokmen/osoba/caki/) († 5. 10. 1926 Dúbrava) & [Júlia Čákiová](/rodokmen/osoba/julia-cakiova-1868/) (* 15. 9. 1868 Strihovce).
 - **Archivní fondy:**
   - Štátny archív v Prešove (pracovisko Humenné / Snina) – fond Gréckokatolícky farský úrad Dúbrava (matriky narozených, oddaných a zemřelých).
-  - FamilySearch – mikrofilmy fondu 004948512 (řeckokatolická eparchie Prešov, farnost Dúbrava, filiálka Šmigovec).
+  - FamilySearch (ověřeno 26. 12. 2026) – film `004948512` je *Spišské Bystré* (omyl). Skutečné řeckokatolické matriky pro **Dúbravu, Strihovce (Sztriócz) a Šmigovec**:
+    - **Ruský Hrabovec** (`koha:710307`): `DGS 004406875` (`FHL 1793644`, **odemčeno**: N 1826–1877, 1889–1900; O 1831–1877; Z 1831–1883) a `DGS 004407153` (`FHL 1793645`, **odemčeno**: Z 1884–1900; O 1878–1900).
+    - **Ladomirov** (na FamilySearch chybně zařazeno pod *Stropkov > Ladomirová*, `koha:730522`): `DGS 004406735` (`FHL 1792395`, **odemčeno**: N/O/Z 1793–1878) a **`DGS 004406736` (`FHL 1792396`, UZAMČENO – jen v FamilySearch Centru: N 1879–1925, O 1875–1949)** — klíčové pro křest `#24 Andreje Čákiho` (* 5. 3. 1891) a sňatky 1888 / 6. 2. 1890 (`Csákÿ Szimko × Zsiga Illa`, `6N9X-F9DS`, sn. 173) / 15. 5. 1919 (`Csáky András × Hámárics Mária`, `6N9X-8TTM`, sn. 202).
+    - **Uherské sčítání 1869 (Zemplén, odemčeno):** *Dubrava* `FHL 722688` / `DGS 007994319` (sn. 206–289: 0 rodin `Csáky`); *Sztriócz / Strihovce* `FHL 719794` / `DGS 008144668` (sn. 82–166: **3 rodiny `Csáky`**, mj. **sn. 155 dům čp. 35: `Csáki Lázár` & `Anasztázia`, syn `Simeon` * 1867**).
 - **Jazyková a formální specifika:**
   - Do cca roku 1895: církevní slovanština psaná azbukou (staré zápisy) a latina.
   - V letech 1895–1918: maďarština (státní uherské matriky, příjmení často psáno maďarským pravopisem *Csáky*, *Bubanecz*).
