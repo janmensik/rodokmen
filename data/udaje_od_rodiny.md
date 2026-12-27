@@ -67,3 +67,5 @@ Co víme z vyprávění a rodinných dokumentů – kdo to řekl / odkud to je a
 - **Václav Hájek** (* 20. 2. 1983), bratranec Jana.
 - Potvrzena data narození dětí: Kryštof (* 20. 3. 2010), Tea (* 14. 2. 2013), Hynek (* 10. 7. 2015), Jonáš (* 5. 12. 2017).
 
+## 27. 12. 2026 – Jan Menšík (doplnění stopy)
+- **20 – Fridrich (Bedřich) Hůlek** (* asi 1885–1898, lesní inženýr ve Žlebech) by mohl mít vztah k obci **Protivín** nebo blízkému okolí (okres Písek).
