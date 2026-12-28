@@ -126,6 +126,16 @@ const payload = JSON.stringify({
       .toolbar input[type="text"] {
         width: 170px;
       }
+      .toolbar label.chk {
+        cursor: pointer;
+        user-select: none;
+      }
+      .toolbar input[type="checkbox"] {
+        accent-color: #d99b43;
+        width: 1rem;
+        height: 1rem;
+        cursor: pointer;
+      }
       .toolbar .actions {
         margin-left: auto;
         display: flex;
@@ -239,6 +249,10 @@ const payload = JSON.stringify({
         Věnování:
         <input id="opt-dedication" type="text" placeholder="např. Pro babičku Evu" maxlength="80" />
       </label>
+      <label class="chk">
+        <input id="opt-border" type="checkbox" checked />
+        Rámeček
+      </label>
       <div class="actions">
         <button id="btn-pdf" class="btn btn-primary" type="button">Uložit jako PDF / Tisk</button>
         <button id="btn-svg" class="btn btn-secondary" type="button">Stáhnout SVG</button>
@@ -265,6 +279,7 @@ const payload = JSON.stringify({
       const paperSel = document.getElementById('opt-paper') as HTMLSelectElement;
       const maxGenSel = document.getElementById('opt-maxgen') as HTMLSelectElement | null;
       const dedInput = document.getElementById('opt-dedication') as HTMLInputElement;
+      const borderChk = document.getElementById('opt-border') as HTMLInputElement | null;
       const btnPdf = document.getElementById('btn-pdf');
       const btnSvg = document.getElementById('btn-svg');
       const btnPng = document.getElementById('btn-png');
@@ -275,10 +290,12 @@ const payload = JSON.stringify({
         const paper = paperSel?.value || data.defaultPaper;
         const maxGenVal = maxGenSel?.value ? Number(maxGenSel.value) : null;
         const dedication = dedInput?.value || '';
+        const border = borderChk ? borderChk.checked : true;
         current = renderPosterSvg(data.slug, data.subset, {
           paper,
           maxGen: maxGenVal,
           dedication,
+          border,
           qrUrl: data.qrUrl,
         });
         if (sheet) sheet.innerHTML = current.svg;
@@ -293,6 +310,7 @@ const payload = JSON.stringify({
       paperSel?.addEventListener('change', update);
       maxGenSel?.addEventListener('change', update);
       dedInput?.addEventListener('input', update);
+      borderChk?.addEventListener('change', update);
 
       btnPdf?.addEventListener('click', () => {
         window.print();

@@ -560,21 +560,23 @@ export function renderPosterSvg(rootSlug, peopleMap, options = {}) {
   a(`<rect width="${W}" height="${H}" fill="url(#paper)"/>`);
 
   // Ornate border
-  a(
-    `<rect x="${FRAME}" y="${FRAME}" width="${W - 2 * FRAME}" height="${H - 2 * FRAME}" fill="none" stroke="#A88B6A" stroke-width="${0.6 * S}"/>`
-  );
-  a(
-    `<rect x="${FRAME + 1.6 * S}" y="${FRAME + 1.6 * S}" width="${W - 2 * FRAME - 3.2 * S}" height="${H - 2 * FRAME - 3.2 * S}" fill="none" stroke="#A88B6A" stroke-width="${0.25 * S}"/>`
-  );
-  for (const [cx, cy] of [
-    [FRAME, FRAME],
-    [W - FRAME, FRAME],
-    [FRAME, H - FRAME],
-    [W - FRAME, H - FRAME],
-  ]) {
+  if (options.border !== false) {
     a(
-      `<rect x="${cx - 2 * S}" y="${cy - 2 * S}" width="${4 * S}" height="${4 * S}" fill="#F7F1E5" stroke="#A88B6A" stroke-width="${0.4 * S}" transform="rotate(45 ${cx} ${cy})"/>`
+      `<rect x="${FRAME}" y="${FRAME}" width="${W - 2 * FRAME}" height="${H - 2 * FRAME}" fill="none" stroke="#A88B6A" stroke-width="${0.6 * S}"/>`
     );
+    a(
+      `<rect x="${FRAME + 1.6 * S}" y="${FRAME + 1.6 * S}" width="${W - 2 * FRAME - 3.2 * S}" height="${H - 2 * FRAME - 3.2 * S}" fill="none" stroke="#A88B6A" stroke-width="${0.25 * S}"/>`
+    );
+    for (const [cx, cy] of [
+      [FRAME, FRAME],
+      [W - FRAME, FRAME],
+      [FRAME, H - FRAME],
+      [W - FRAME, H - FRAME],
+    ]) {
+      a(
+        `<rect x="${cx - 2 * S}" y="${cy - 2 * S}" width="${4 * S}" height="${4 * S}" fill="#F7F1E5" stroke="#A88B6A" stroke-width="${0.4 * S}" transform="rotate(45 ${cx} ${cy})"/>`
+      );
+    }
   }
 
   // Header
