@@ -2279,16 +2279,16 @@ P = {
               note="Přímá předkyně v 9. generaci (č. 759). Manželka domkaře Františka Kasala v Krucemburku a matka Apoleny Kasalové (* 1784, č. 379). Doložena jako matka Anna v křestním zápisu dcery Apoleny roku 1784 a výslovně celým rodným příjmením v křestním zápisu vnučky Josefy roku 1817 ('matky Anny Krupkowý z Krucember.')."),
 
 
-    746: dict(n="Jan Lepeník", y="před 1773 – ?", st="doc",
+    746: dict(n="Jan Lepeník", y="cca 1763 – ?", st="doc",
               f=["sedlák v Hluboké čp. 34 (též psán Losenický)", "× Kateřina Cimplová", "otec Marie Lepeníkové (* 1791)"],
               zam="sedlák v Hluboké", bydl="Hluboká čp. 34", puvod="Hluboká čp. 34",
               r=["hluboka_krest_marie_lepenikova_1791", "hluboka_oddani_josef_prochazka_1813", "hluboka_krest_frantisek_prochazka_1816", "hluboka_oddani_frantisek_prochazka_1846"],
               note="Přímý předek v 9. generaci (č. 746), sedlák v Hluboké čp. 34 (v matrikách psán jako Lepeník i Losenický). Manžel Kateřiny roz. Cimplové a otec Marie provdané Procházkové (* 28. 6. 1791)."),
 
-    747: dict(n="Kateřina Cimplová", y="před 1775 – ?", st="doc",
+    747: dict(n="Kateřina Cimplová", y="cca 1768 – ?", st="doc",
               f=["× Jan Lepeník (Losenický)", "matka Marie Lepeníkové (* 1791)"],
               roz="Cimplová", bydl="Hluboká čp. 34", puvod="Hluboká",
-              r=["hluboka_krest_marie_lepenikova_1791"],
+              r=["hluboka_oddani_jan_losenicky_1789", "hluboka_krest_marie_lepenikova_1791"],
               note="Přímá předkyně v 9. generaci (č. 747), manželka Jana Losenického (Lepeníka) v Hluboké čp. 34 a matka Marie (* 28. 6. 1791)."),
 
     748: dict(n="Matěj Křesťan", y="cca 1762 – ?", st="doc",
