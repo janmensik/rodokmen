@@ -471,3 +471,7 @@ Konvence: každý řádek = jedno hledání, i neúspěšné. Negativní výsled
 | 458 | 2027-01-01 | Krucemburk 705 (`8c975af7`) sn. 125 (`pag. 252–253`, `O` 11. 1770 – 2. 1771) | 5 párů (Procházka, Bislavský, Pátek, Rejný, Pospíchal) | **Kalibrace oddílu `O`:** přesná poloha svateb (`11. 1770 – 2. 1771`), bez našich 5 hledaných párů. | kalibrováno |
 | 459 | 2027-01-01 | Krucemburk 705 (`8c975af7`) sn. 131 (`pag. 264–265`, `O` 9. 1773 – 2. 1774) | 5 párů | **Negativní** (pozn.: 25. 1. 1774 Chlum čp. 67 `Podraužek Josephus` vdovec). | negativní |
 | 460 | 2027-01-01 | Krucemburk 705 (`8c975af7`) sn. 133 (`pag. 268–269`, `O` 9. 1774 – 1. 1775) | 5 párů | **Negativní** (pozn.: 18. 9. 1774 Benátky čp. 8 `Patek Lucas`; 17. 1. 1775 Ždírec čp. 9 `Pospichal Bernardus`). | negativní |
+| 461 | 2027-01-01 | Krucemburk 705 (`8c975af7`) sn. 132 (`pag. 266–267`, `O` 4.–8. 1774) | 5 párů (Procházka, Bislavský, Pátek, Rejný, Pospíchal) | **Negativní.** | negativní |
+| 462 | 2027-01-01 | Krucemburk 705 (`8c975af7`) sn. 134 (`pag. 270–271`, `O` 1.–11. 1775) | 5 párů | **Negativní** (pozn.: 19. 11. 1775 Sobíňov čp. 24 `Henzel Adalbertus`). | negativní |
+| 463 | 2027-01-01 | Krucemburk 705 (`8c975af7`) sn. 129 (`pag. 260–261`, `O` 11. 1772 – 2. 1773) | 5 párů | **Negativní** (pozn.: 17. 1. 1773 Chlum čp. 15 `Podraužek Georgius` vdovec). | negativní |
+| 464 | 2027-01-01 | Krucemburk 705 (`8c975af7`) sn. 130 (`pag. 262–263`, `O` 2.–8. 1773) | 5 párů | **Negativní** — celý souvislý úsek `Krucemburk 705 O` (**11. 1772 – 11. 1775**, `sn. 129–134`) vyčerpán. | negativní |
