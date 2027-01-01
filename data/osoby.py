@@ -2174,12 +2174,12 @@ P = {
               r=["hluboka_krest_marie_lepenikova_1791", "hluboka_oddani_josef_prochazka_1813", "hluboka_krest_frantisek_prochazka_1816", "hluboka_oddani_frantisek_prochazka_1846", "hluboka_krest_marie_prochazkova_1846"],
               note="Přímá předkyně v 8. generaci (č. 373), pokřtěna 28. 6. 1791 v Hluboké čp. 34 jako Marie Anna, dcera Jana Losenického (Lepeníka) a Kateřiny roz. Cimplové. Dne 24. 5. 1813 se (udána jako 20letá) v Hluboké provdala za sedláka Josefa Procházku z čp. 26; matka Františka Procházky (* 1816). V úmrtní matrice Hluboké za roky 1847–1880 nenalezena."),
 
-    374: dict(n="Jan Křesťan", y="* cca 1788 – † 23. 3. 1861", st="doc",
+    374: dict(n="Jan Křesťan", y="23. 12. 1788 – 23. 3. 1861", st="doc",
               otec=748, matka=749,
               f=["chalupník, čtvrtník a obecník v Hluboké čp. 7", "× Kateřina Panská",
                  "syn Matěje Křesťana a Anny Vávrové z Chlumětína", "† 23. 3. 1861 Hluboká čp. 7 (73 let)"],
               zam="chalupník, čtvrtník a obecník v Hluboké čp. 7", bydl="Hluboká čp. 7", puvod="Hluboká",
-              r=["hluboka_krest_frantiska_krestanova_1829", "hluboka_oddani_frantisek_prochazka_1846", "hluboka_krest_marie_prochazkova_1846", "hluboka_umrti_jan_krestan_1861"],
+              r=["hluboka_krest_jan_krestan_1788", "hluboka_krest_frantiska_krestanova_1829", "hluboka_oddani_frantisek_prochazka_1846", "hluboka_krest_marie_prochazkova_1846", "hluboka_umrti_jan_krestan_1861"],
               note="Přímý předek v 8. generaci (č. 374), chalupník, čtvrtník a obecník v Hluboké čp. 7 (panství Polná). Syn Matěje Křesťana a Anny roz. Vávrové z Chlumětína. Manžel Kateřiny roz. Panské ze Slavětína a otec Františky (* 1829), které roku 1846 osobně udělil souhlas k sňatku v 17 letech stvrzený třemi křížky. Zemřel náhle 23. 3. 1861 v Hluboké čp. 7 jako výměnkář ve věku 73 let."),
 
     375: dict(n="Kateřina Panská", y="* cca 1790 – † 5. 11. 1856", st="doc",
@@ -2246,16 +2246,16 @@ P = {
               r=["chlum_umrti_anna_rehakova_1855", "chlum_oddani_jan_podrouzek_1855", "chlum_krest_frantiska_podrouzkova_1854"],
               note="Přímý předek v 9. generaci (č. 766), mlynář z Dlouhého mlýna u Studnic (v krucemburských matrikách z let 1854–1855 uváděn jako mlynář z Dlouhé čp. 2 okresu poličského). Otec Anny Bártové provdané Řehákové (č. 383) a Kateřiny Bártové († 14. 12. 1855 v Chlumu čp. 120 jako dcera již zemřelého Františka Bárty)."),
 
-    756: dict(n="Václav Kasal", y="před 1772 – ?", st="doc",
+    756: dict(n="Václav Kasal", y="cca 1759 – ?", st="doc",
               f=["domkař a familiant v Krucemburku", "manžel Magdaleny Vytiskové", "otec Jana Kasala (* 1792)"],
               zam="domkař a familiant v Krucemburku", bydl="Krucemburk", puvod="Krucemburk",
-              r=["krucemburk_oddani_jan_kasal_apolena_kasalova_1816", "krucemburk_krest_jan_kasal_1792", "krucemburk_krest_josefa_kasalova_1817"],
+              r=["krucemburk_oddani_vaclav_kasal_1785", "krucemburk_krest_jan_kasal_1792", "krucemburk_oddani_jan_kasal_apolena_kasalova_1816", "krucemburk_krest_josefa_kasalova_1817"],
               note="Přímý předek v 9. generaci (č. 756), domkař a familiant v Krucemburku (panství Polná). Manžel Magdaleny rozené Vytiskové (č. 757), otec domkaře Jana Kasala (* 1792, č. 378) a dědeček Josefy Kasalové (* 1817). Výslovně doložen v křestním zápisu syna Jana roku 1792 ('Wácslaw Kasal'), v oddacím zápisu syna Jana roku 1816 ('Jan Kasal syn Waclawa Kasala familianta') i v křestním zápisu vnučky Josefy roku 1817."),
 
-    757: dict(n="Magdalena Kasalová", y="před 1774 – ?", st="doc",
+    757: dict(n="Magdalena Kasalová", y="cca 1767 – ?", st="doc",
               f=["manželka Václava Kasala z Krucemburku", "matka Jana Kasala (* 1792)"],
               roz="Vytisková", bydl="Krucemburk", puvod="Krucemburk",
-              r=["krucemburk_krest_jan_kasal_1792"],
+              r=["krucemburk_oddani_vaclav_kasal_1785", "krucemburk_krest_jan_kasal_1792"],
               note="Přímá předkyně v 9. generaci (č. 757), manželka domkaře Václava Kasala z Krucemburku. Matka Jana Kasala (* 3. 5. 1792 Krucemburk, č. 378) a prababička Jana Pospíchala (* 1847). Doložena v křestním zápisu syna Jana roku 1792 v Krucemburku ('Magdalena dcera Wytiskowa')."),
 
     758: dict(n="František Kasal", y="23. 4. 1760 – 4. 9. 1839", st="doc",
@@ -2286,13 +2286,13 @@ P = {
     748: dict(n="Matěj Křesťan", y="cca 1762 – ?", st="doc",
               f=["× Anna Vávrová", "otec Jana Křesťana"],
               bydl="Hluboká", puvod="Hluboká",
-              r=["hluboka_krest_frantiska_krestanova_1829"],
+              r=["hluboka_oddani_matej_krestan_1784", "hluboka_krest_jan_krestan_1788", "hluboka_krest_frantiska_krestanova_1829"],
               note="Přímý předek v 9. generaci (č. 748), manžel Anny roz. Vávrové z Chlumětína a otec chalupníka Jana Křesťana. Doložen v křestním zápisu vnučky Františky roku 1829."),
 
     749: dict(n="Anna Vávrová", y="cca 1761 – ?", st="doc",
               f=["* Chlumětín", "× Matěj Křesťan", "matka Jana Křesťana"],
               roz="Vávrová", bydl="Hluboká", puvod="Chlumětín",
-              r=["hluboka_krest_frantiska_krestanova_1829"],
+              r=["hluboka_oddani_matej_krestan_1784", "hluboka_krest_jan_krestan_1788", "hluboka_krest_frantiska_krestanova_1829"],
               note="Přímá předkyně v 9. generaci (č. 749), pocházela z Chlumětína. Manželka Matěje Křesťana a matka Jana Křesťana. Doložena v křestním zápisu vnučky Františky roku 1829."),
 
     740: dict(n="Jan Novák", y="před 1760 – ?", st="doc",
@@ -2322,7 +2322,7 @@ P = {
     751: dict(n="Rozálie Šalamounová", y="před 1793 – ?", st="doc",
               f=["* Ždírec", "× Jakub Panský", "matka Kateřiny Panské"],
               roz="Šalamounová", bydl="Slavětín", puvod="Ždírec",
-              r=["hluboka_krest_frantiska_krestanova_1829"],
+              r=["hluboka_oddani_matej_krestan_1784", "hluboka_krest_jan_krestan_1788", "hluboka_krest_frantiska_krestanova_1829"],
               note="Přímá předkyně v 9. generaci (č. 751), pocházela ze Ždírce. Manželka Jakuba Panského ze Slavětína a matka Kateřiny Panské. Doložena v křestním zápisu vnučky Františky roku 1829."),
 
     752: dict(n="Vojtěch Pospíchal", y="před 1745 – před 1810", st="doc",

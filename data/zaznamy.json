@@ -4149,5 +4149,32 @@
       1516,
       1517
     ]
+  },
+  {
+    "klic": "krucemburk_oddani_vaclav_kasal_1785",
+    "typ": "O",
+    "datum": "17. 1. 1785",
+    "misto": "Krucemburk čp. 49",
+    "svazek": "b8605253",
+    "snimek": "pag. 28, sn. 19",
+    "odkaz": "https://aron.vychodoceskearchivy.cz/apu/b8605253-e266-4c17-bc33-bbc3777b0704/dao/b8605253-e266-4c17-bc33-bbc3777b0704/file/76445013-3c65-4237-853a-8b243abcf406",
+    "osoby": [
+      756,
+      757
+    ]
+  },
+  {
+    "klic": "hluboka_krest_jan_krestan_1788",
+    "typ": "N",
+    "datum": "23. 12. 1788",
+    "misto": "Hluboká čp. 43",
+    "svazek": "1f20d56e",
+    "snimek": "pag. 6, sn. 7",
+    "odkaz": "https://aron.vychodoceskearchivy.cz/apu/1f20d56e-892f-4efb-81f6-fd49b33fc0c2/dao/1f20d56e-892f-4efb-81f6-fd49b33fc0c2/file/8ce315bd-5507-4389-8514-f6025950c6db",
+    "osoby": [
+      374,
+      748,
+      749
+    ]
   }
 ]
