@@ -2153,6 +2153,14 @@ P = {
               r=["hluboka_krest_josef_prochazka_1776"],
               note="Kolář (rotarius) v Hluboké čp. 26, poddaný panství Polná. Doložen jako otec Josefa Procházky (#372, ~ 17. 2. 1776)."),
 
+    1516: dict(n="Jiří Kasal", y="před 1740 – † před 15. 10. 1782", st="doc",
+        f="otec #758 Františka Kasala", zam="domkář (casarius)", bydl="Krucemburk", puvod="Krucemburk",
+        r=["krucemburk_krest_frantisek_kasal_1760", "krucemburk_oddani_frantisek_kasal_1783"],
+        note="Přímý předek v 10. generaci (č. 1516), domkář v Krucemburku. Doložen při křtu syna Františka dne 23./24. 4. 1760 (Krucemburk 704, pag. 231) a jako zemřelý při druhém sňatku vdovy Alžběty s Václavem Kalibkou dne 15. 10. 1782 (Krucemburk 2975, pag. 20) i při sňatku syna dne 7. 1. 1783 (pag. 21)."),
+    1517: dict(n="Alžběta Kasalová", y="před 1742 – po 15. 10. 1782", st="doc",
+        f="matka #758 Františka Kasala", zam="", bydl="Krucemburk", puvod="Krucemburk",
+        r=["krucemburk_krest_frantisek_kasal_1760"],
+        note="Přímá předkyně v 10. generaci (č. 1517), manželka domkáře Jiřího Kasala v Krucemburku. Doložena jako matka Františka (* 23. 4. 1760, pokřtěn 24. 4. 1760, Krucemburk 704, pag. 231); dne 15. 10. 1782 se jako vdova po Jiřímu Kasalovi provdala za ševce Václava Kalibku (Krucemburk 2975, pag. 20)."),
     745: dict(n="Magdalena Procházková", y="před 1758–?", st="doc",
               f=["× Josef Procházka st.", "matka Josefa Procházky (~ 17. 2. 1776)"],
               bydl="Hluboká čp. 26",
@@ -2250,7 +2258,7 @@ P = {
               r=["krucemburk_krest_jan_kasal_1792"],
               note="Přímá předkyně v 9. generaci (č. 757), manželka domkaře Václava Kasala z Krucemburku. Matka Jana Kasala (* 3. 5. 1792 Krucemburk, č. 378) a prababička Jana Pospíchala (* 1847). Doložena v křestním zápisu syna Jana roku 1792 v Krucemburku ('Magdalena dcera Wytiskowa')."),
 
-    758: dict(n="František Kasal", y="* cca 1754 – † 4. 9. 1839", st="doc",
+    758: dict(n="František Kasal", y="23. 4. 1760 – 4. 9. 1839", st="doc",
               f=["* cca 1754, Krucemburk čp. 23", "domkař, chalupník a familiant v Krucemburku čp. 23 a 43", "× Anna Krupková", "otec Apoleny Kasalové (* 1784)", "† 4. 9. 1839 Krucemburk čp. 43 (85 let)"],
               zam="chalupník, domkař a familiant v Krucemburku", bydl="Krucemburk čp. 43", puvod="Krucemburk čp. 23",
               r=["krucemburk_oddani_jan_kasal_apolena_kasalova_1816", "krucemburk_krest_apolena_kasalova_1784", "krucemburk_krest_josefa_kasalova_1817", "krucemburk_oddani_pospichal_kasalova_1836", "krucemburk_umrti_frantisek_kasal_1839"],
@@ -2275,13 +2283,13 @@ P = {
               r=["hluboka_krest_marie_lepenikova_1791"],
               note="Přímá předkyně v 9. generaci (č. 747), manželka Jana Losenického (Lepeníka) v Hluboké čp. 34 a matka Marie (* 28. 6. 1791)."),
 
-    748: dict(n="Matěj Křesťan", y="před 1789 – ?", st="doc",
+    748: dict(n="Matěj Křesťan", y="cca 1762 – ?", st="doc",
               f=["× Anna Vávrová", "otec Jana Křesťana"],
               bydl="Hluboká", puvod="Hluboká",
               r=["hluboka_krest_frantiska_krestanova_1829"],
               note="Přímý předek v 9. generaci (č. 748), manžel Anny roz. Vávrové z Chlumětína a otec chalupníka Jana Křesťana. Doložen v křestním zápisu vnučky Františky roku 1829."),
 
-    749: dict(n="Anna Vávrová", y="před 1791 – ?", st="doc",
+    749: dict(n="Anna Vávrová", y="cca 1761 – ?", st="doc",
               f=["* Chlumětín", "× Matěj Křesťan", "matka Jana Křesťana"],
               roz="Vávrová", bydl="Hluboká", puvod="Chlumětín",
               r=["hluboka_krest_frantiska_krestanova_1829"],
@@ -2804,10 +2812,6 @@ LINES = {
     13: ("Bubancovi", "Východoslovenská větev – prababička Marie Čákiová roz. Bubancová z podhorské obce Šmigovec pod Vihorlatem (okres Snina)."),
     14: ("Krejzkovi a Sýsovi", "Vysočinská větev – pradědeček MUDr. Miroslav Krejzek (1914–1978, Bystřice nad Pernštejnem / Žamberk), mistr kolářský Otakar Krejzek a hajný Leopold Sýs z Borovníka."),
     15: ("Černí a Měšťánkovi", "Polabská větev – prababička MUDr. Věra Krejzková roz. Černá (1917–2005), mistři kovářští Černí z Poděbrad a mistři tesařští Měšťánkovi z Končic."),
-    1516: dict(n="Jiří Kasal", y="před 1735 – † před 7. 1. 1783", st="doc",
-        f="otec #758 Františka Kasala", zam="domkář (casarius)", bydl="Krucemburk", puvod="Krucemburk",
-        r=["krucemburk_oddani_frantisek_kasal_1783"],
-        note="Přímý předek v 10. generaci (č. 1516), domkář v Krucemburku. Doložen jako zemřelý otec ženicha Františka Kasala dne 7. 1. 1783 (Krucemburk 2975, pag. 21)."),
 }
 
 
