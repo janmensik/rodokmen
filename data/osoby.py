@@ -2141,11 +2141,23 @@ P = {
               r=["svratouch_oddani_frantisek_novak_1805", "chlumetin_krest_anna_novakova_1814", "hluboka_oddani_jan_henzl_1836", "hluboka_krest_vaclav_henzl_1844"],
               note="Přímá předkyně v 8. generaci (č. 371), dcera Jiřího Teplého (invalidy / výměnkáře ze Svratoucha) a Mariany Teplé. Helvetského vyznání. Dne 6. 2. 1805 oddána ve Svratouchu čp. 65 s Františkem Novákem."),
 
-    372: dict(n="Josef Procházka", y="* cca 1771–1775 – † 8. 6. 1847", st="doc",
-              f=["* cca 1771–1775", "× 24. 5. 1813 Marie Lepeníková/Losenická (Hluboká čp. 26)", "sedlák v Hluboké čp. 26", "† 8. 6. 1847, Hluboká čp. 26 (76 let)"],
-              zam="sedlák v Hluboké čp. 26", bydl="Hluboká čp. 26", puvod="Hluboká čp. 26",
-              r=["hluboka_oddani_josef_prochazka_1813", "hluboka_krest_frantisek_prochazka_1816", "hluboka_oddani_frantisek_prochazka_1846", "hluboka_krest_marie_prochazkova_1846", "hluboka_umrti_josef_prochazka_1847"],
-              note="Přímý předek v 8. generaci (č. 372), sedlák v Hluboké čp. 26 (panství Polná). Dne 24. 5. 1813 se v Hluboké (udán jako 38letý) oženil s Marií roz. Losenickou (Lepeníkovou); otec Františka Procházky (* 1816). Zemřel 8. 6. 1847 v Hluboké čp. 26 ve věku 76 let (* cca 1771–1775)."),
+    372: dict(n="Josef Procházka", y="1776–1847", st="doc",
+              f=["* 17. 2. 1776 Hluboká čp. 26", "× 24. 5. 1813 Marie Lepeníková/Losenická (Hluboká čp. 26)", "sedlák v Hluboké čp. 26", "† 8. 6. 1847, Hluboká čp. 26 (76 let)"],
+              zam="sedlák", bydl="Hluboká čp. 26",
+              r=["hluboka_krest_josef_prochazka_1776", "hluboka_oddani_josef_prochazka_1813", "hluboka_krest_frantisek_prochazka_1816", "hluboka_oddani_frantisek_prochazka_1846", "hluboka_krest_marie_prochazkova_1846", "hluboka_umrti_josef_prochazka_1847"],
+              note="Sedlák v Hluboké čp. 26. Pokřtěn 17. 2. 1776 v Hluboké čp. 26 jako syn koláře Josefa Procházky (#744) a Magdaleny (#745). Při sňatku r. 1813 uveden věk 38 let (* ~1775), při úmrtí r. 1847 uveden zaokrouhlený věk 76 let (* ~1771)."),
+
+    744: dict(n="Josef Procházka st.", y="před 1758–?", st="doc",
+              f=["kolář (rotarius) v Hluboké čp. 26", "× Magdalena"],
+              zam="kolář", bydl="Hluboká čp. 26", puvod="Hluboká čp. 26",
+              r=["hluboka_krest_josef_prochazka_1776"],
+              note="Kolář (rotarius) v Hluboké čp. 26, poddaný panství Polná. Doložen jako otec Josefa Procházky (#372, ~ 17. 2. 1776)."),
+
+    745: dict(n="Magdalena Procházková", y="před 1758–?", st="doc",
+              f=["× Josef Procházka st.", "matka Josefa Procházky (~ 17. 2. 1776)"],
+              bydl="Hluboká čp. 26",
+              r=["hluboka_krest_josef_prochazka_1776"],
+              note="Manželka koláře Josefa Procházky st. v Hluboké čp. 26; doložena v křestním zápisu syna Josefa dne 17. 2. 1776."),
 
     373: dict(n="Marie Lepeníková", y="28. 6. 1791 – po 1847", st="doc",
               otec=746, matka=747,
