@@ -2804,6 +2804,10 @@ LINES = {
     13: ("Bubancovi", "Východoslovenská větev – prababička Marie Čákiová roz. Bubancová z podhorské obce Šmigovec pod Vihorlatem (okres Snina)."),
     14: ("Krejzkovi a Sýsovi", "Vysočinská větev – pradědeček MUDr. Miroslav Krejzek (1914–1978, Bystřice nad Pernštejnem / Žamberk), mistr kolářský Otakar Krejzek a hajný Leopold Sýs z Borovníka."),
     15: ("Černí a Měšťánkovi", "Polabská větev – prababička MUDr. Věra Krejzková roz. Černá (1917–2005), mistři kovářští Černí z Poděbrad a mistři tesařští Měšťánkovi z Končic."),
+    1516: dict(n="Jiří Kasal", y="před 1735 – † před 7. 1. 1783", st="doc",
+        f="otec #758 Františka Kasala", zam="domkář (casarius)", bydl="Krucemburk", puvod="Krucemburk",
+        r=["krucemburk_oddani_frantisek_kasal_1783"],
+        note="Přímý předek v 10. generaci (č. 1516), domkář v Krucemburku. Doložen jako zemřelý otec ženicha Františka Kasala dne 7. 1. 1783 (Krucemburk 2975, pag. 21)."),
 }
 
 

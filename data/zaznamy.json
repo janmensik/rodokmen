@@ -4108,5 +4108,32 @@
     "nazev": "Křest Josefa Procházky (Hluboká čp. 26)",
     "shrnuti": "Dne 17. 2. 1776 pokřtěn v Hluboké čp. 26 Josef Procházka (#372), syn koláře Josefa Procházky (#744) a Magdaleny (#745), poddaných panství Polná. Kmotři Martin Stehno a Tomáš Smejkal, sedláci z Hluboké.",
     "odkaz": "https://aron.vychodoceskearchivy.cz/apu/8c975af7-bea8-40d9-af0f-f6f9c0da49dd/dao/8c975af7-bea8-40d9-af0f-f6f9c0da49dd/file/15c62806-5ed0-4ed0-85bf-39f2418ad5f5"
+  },
+  {
+    "klic": "krucemburk_oddani_frantisek_kasal_1783",
+    "typ": "O",
+    "datum": "7. 1. 1783",
+    "misto": "Krucemburk čp. 23",
+    "svazek": "b8605253",
+    "snimek": "pag. 21, sn. 15",
+    "odkaz": "https://aron.vychodoceskearchivy.cz/apu/b8605253-e266-4c17-bc33-bbc3777b0704/dao/b8605253-e266-4c17-bc33-bbc3777b0704/file/d4da52db-1995-4f53-9fdb-f8c428352b98",
+    "osoby": [
+      758,
+      759,
+      1516
+    ]
+  },
+  {
+    "klic": "hluboka_oddani_matej_krestan_1784",
+    "typ": "O",
+    "datum": "19. 10. 1784",
+    "misto": "Hluboká čp. 43",
+    "svazek": "1f20d56e",
+    "snimek": "pag. 117, sn. 62",
+    "odkaz": "https://aron.vychodoceskearchivy.cz/apu/1f20d56e-892f-4efb-81f6-fd49b33fc0c2/dao/1f20d56e-892f-4efb-81f6-fd49b33fc0c2/file/4671f0f9-e7b4-409e-8d0c-e5cccbff825c",
+    "osoby": [
+      748,
+      749
+    ]
   }
 ]
